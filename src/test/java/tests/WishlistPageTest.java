@@ -1,5 +1,5 @@
 package tests;
 
-public class WishlistTests {
+public class WishlistPageTest {
 
 }
