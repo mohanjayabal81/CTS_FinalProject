@@ -1,5 +1,65 @@
 package base;
 
-public class BaseTest {
+import java.time.Duration;
 
+import org.openqa.selenium.WebDriver;
+import org.testng.annotations.AfterTest;
+import org.testng.annotations.BeforeTest;
+import org.testng.annotations.Parameters;
+import pages.*;
+import config.ConfigReader; 
+
+public class BaseTest extends BasePage {
+    
+    protected WebDriver driver;
+    
+    // Page Objects Reference
+    protected HomePage homePage;
+    protected LoginPage loginPage;
+    protected ProductListPage plp;
+    protected ProductPage pdp;
+    protected CartPage cartPage;
+    protected WishlistPage wishlistPage;
+    protected CheckoutPage checkoutPage;
+
+    @Parameters({"browser"})
+    @BeforeTest
+    public void setUp(String browserName) {
+        
+        // Use static ConfigReader if XML parameter is missing
+        if (browserName == null || browserName.isEmpty()) {
+            browserName = ConfigReader.getProperty("browser");
+        }
+        
+        // Initialize driver via BasePage logic
+        this.driver = setupDriver(browserName); 
+        
+        int timeout = Integer.parseInt(ConfigReader.getProperty("timeout"));
+        driver.manage().deleteAllCookies();
+        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(timeout));
+        driver.manage().timeouts().pageLoadTimeout(Duration.ofSeconds(timeout));
+        
+        driver.manage().window().maximize();
+        driver.get(ConfigReader.getProperty("url"));
+        
+        // Initialize Page Objects
+//        initializePages();
+    }
+//
+//    private void initializePages() {
+//        homePage = new HomePage(driver);
+//        loginPage = new LoginPage(driver);
+//        plp = new ProductListPage(driver);
+//        pdp = new ProductPage(driver);
+//        wishlistPage = new WishlistPage(driver);
+//        cartPage = new CartPage(driver);
+//        checkoutPage = new CheckoutPage(driver);
+//    }
+
+    @AfterTest
+    public void tearDown() {
+        if (driver != null) {
+            driver.quit();
+        }
+    }
 }

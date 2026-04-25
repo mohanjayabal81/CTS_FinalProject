@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="0" passed="0" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-25T15:15:55 IST" name="Suite" finished-at="2026-04-25T15:16:19 IST" duration-ms="23817">
+    <groups>
+    </groups>
+    <test started-at="2026-04-25T15:15:55 IST" name="Test" finished-at="2026-04-25T15:16:19 IST" duration-ms="23817">
+      <class name="base.BaseTest">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:base.BaseTest@73a1e9a9]" started-at="2026-04-25T15:15:56 IST" name="setUp" finished-at="2026-04-25T15:16:15 IST" duration-ms="19221" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:base.BaseTest@73a1e9a9]" started-at="2026-04-25T15:16:15 IST" name="tearDown" finished-at="2026-04-25T15:16:19 IST" duration-ms="4567" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- base.BaseTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
