@@ -40,7 +40,7 @@ public class BaseTest extends BasePage {
         driver.manage().timeouts().pageLoadTimeout(Duration.ofSeconds(timeout));
         
         driver.manage().window().maximize();
-        driver.get(ConfigReader.getBaseURL("url"));
+        driver.get(ConfigReader.getBaseURL("baseURL"));
         
         // Initialize Page Objects
 //        initializePages();
