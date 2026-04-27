@@ -3,8 +3,8 @@ package listeners;
 import org.testng.ITestListener;
 import org.testng.ITestResult;
 
+
 public class TestListerner implements ITestListener{
-	
 	@Override
 	public void onTestSuccess(ITestResult result){
 		System.out.println("test pass:- " + result.getName());
