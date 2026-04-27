@@ -15,17 +15,17 @@ public class DriverFactory {
         System.out.println("Launching browser: " + browserName);
 
         if (browserName.equalsIgnoreCase("chrome")) {
-            
+        	
             ChromeOptions options = new ChromeOptions();
             
             // Your required stealth/disable settings
+//            options.addArguments("--remote-allow-origins=*");
             options.addArguments("--disable-extensions");
             options.addArguments("--disable-notifications");
             options.addArguments("--disable-blink-features=AutomationControlled");
-            options.setExperimentalOption("excludeSwitches", Collections.singletonList("enable-automation"));
-            options.setExperimentalOption("useAutomationExtension", false);
             
-            driver = new ChromeDriver();
+            
+            driver = new ChromeDriver(options);
 
         } else if (browserName.equalsIgnoreCase("edge")) {
             

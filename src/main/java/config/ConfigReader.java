@@ -23,8 +23,39 @@ public class ConfigReader {
             throw new RuntimeException("Failed to load Config.properties");
         }
     }
-
-    public static String getProperty(String key) {
-        return properties.getProperty(key);
+    
+    //getting browser Name
+    public static String getBrowserName(String browser) {
+        return properties.getProperty(browser);
     }
+    
+    //base url
+    public static String getBaseURL(String baseURL) {
+    	return properties.getProperty(baseURL);
+    	
+    }
+    
+    //timeout
+    
+    public static String getTimeout(String timeout) {
+    	return properties.getProperty(timeout);
+    	
+    }
+    
+    // login page URL
+    public static String getLoginPageURL(String loginPageUrl) {
+    	return properties.getProperty(loginPageUrl);
+    }
+    
+    //login page title
+    public static String getLoginPageTitle(String loginPageTitle) {
+    	return properties.getProperty(loginPageTitle);
+    }
+    
+    //home page title
+    public static String getHomePageTitle(String homePageTitle) {
+    	return properties.getProperty(homePageTitle);
+    }
+    
+    
 }
