@@ -15,7 +15,7 @@ public class HomePage {
 
     public HomePage(WebDriver driver) {
         this.driver = driver;
-        this.timeout = Integer.parseInt(ConfigReader.getProperty("timeout"));
+        this.timeout = Integer.parseInt(ConfigReader.getTimeout("timeout"));
         PageFactory.initElements(driver, this);
     }
 
