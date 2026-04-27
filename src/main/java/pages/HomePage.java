@@ -41,10 +41,18 @@ public class HomePage {
     
 
     // 3. Action Methods using the new Wait model
-
-    public boolean isLogoDisplayed() {
-        return WaitUtils.waitForElement(driver, logo, timeout).isDisplayed();
+    
+    public boolean verifyHomePage(){
+    	String currTitle = driver.getTitle();
+    	String expectedTitle = ConfigReader.getHomePageTitle("site.homePage.title");
+    	
+    	boolean titleMatch = currTitle.equals(expectedTitle);
+    	boolean logoPresent = isLogoDisplayed();
+    	
+    	return (titleMatch && logoPresent);
     }
+
+
 
     public void searchForProduct(String product) {
         WebElement searchInput = WaitUtils.waitForElement(driver, searchBar, timeout);
@@ -65,6 +73,9 @@ public class HomePage {
         return WaitUtils.waitForElement(driver, wishlistCount, timeout).getText();
     }
 
+    public boolean isLogoDisplayed() {
+        return WaitUtils.waitForElement(driver, logo, timeout).isDisplayed();
+    }
     
     public WebElement getLogo() { return logo; }
 }
