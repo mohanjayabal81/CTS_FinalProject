@@ -14,13 +14,13 @@ public class BaseTest extends BasePage {
     protected WebDriver driver;
     
     // Page Objects Reference
-    protected HomePage homePage;
-    protected LoginPage loginPage;
-    protected ProductListPage plp;
-    protected ProductPage pdp;
-    protected CartPage cartPage;
-    protected WishlistPage wishlistPage;
-    protected CheckoutPage checkoutPage;
+//    protected HomePage homePage;
+//    protected LoginPage loginPage;
+//    protected ProductListPage plp;
+//    protected ProductPage pdp;
+//    protected CartPage cartPage;
+//    protected WishlistPage wishlistPage;
+//    protected CheckoutPage checkoutPage;
 
     @Parameters({"browser"})
     @BeforeTest
