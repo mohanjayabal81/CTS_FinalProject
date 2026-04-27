@@ -28,19 +28,19 @@ public class BaseTest extends BasePage {
         
         // Use static ConfigReader if XML parameter is missing
         if (browserName == null || browserName.isEmpty()) {
-            browserName = ConfigReader.getProperty("browser");
+            browserName = ConfigReader.getBrowserName("browser");
         }
         
         // Initialize driver via BasePage logic
         this.driver = setupDriver(browserName); 
         
-        int timeout = Integer.parseInt(ConfigReader.getProperty("timeout"));
+        int timeout = Integer.parseInt(ConfigReader.getTimeout("timeout"));
         driver.manage().deleteAllCookies();
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(timeout));
         driver.manage().timeouts().pageLoadTimeout(Duration.ofSeconds(timeout));
         
         driver.manage().window().maximize();
-        driver.get(ConfigReader.getProperty("url"));
+        driver.get(ConfigReader.getBaseURL("url"));
         
         // Initialize Page Objects
 //        initializePages();
