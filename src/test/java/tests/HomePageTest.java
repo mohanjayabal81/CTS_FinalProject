@@ -7,7 +7,7 @@ import org.testng.annotations.Test;
 import base.BaseTest;
 import config.ConfigReader;
 import pages.HomePage;
- 
+
 public class HomePageTest extends BaseTest {
 	
 	private HomePage homePage;
