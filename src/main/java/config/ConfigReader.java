@@ -36,7 +36,6 @@ public class ConfigReader {
     }
     
     //timeout
-    
     public static String getTimeout(String timeout) {
     	return properties.getProperty(timeout);
     	

@@ -19,13 +19,9 @@ public class ScreenshotUtils {
 
     public static String takeScreenshot(WebDriver driver, String screenshotName) {
 
-        String timestamp = new SimpleDateFormat("yyyyMMdd_HHmmss")
-                .format(new Date());
+        String timestamp = new SimpleDateFormat("yyyyMMdd_HHmmss").format(new Date());
 
-        String filePath = System.getProperty("user.dir")
-                + "/screenshots/"
-                + screenshotName + "_" + timestamp + ".png";
-
+        String filePath = System.getProperty("user.dir")+ "/screenshots/"+ screenshotName + "_" + timestamp + ".png";
         try {
             TakesScreenshot ts = (TakesScreenshot) driver;
             File source = ts.getScreenshotAs(OutputType.FILE);
