@@ -3,14 +3,15 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="tests.HomePageTest">
+      <class name="tests.LoginPageTest">
         <methods>
+          <include name="LoginPageVerification"/>
           <include name="setUp"/>
           <include name="tearDown"/>
           <include name="basic_setup"/>
-          <include name="verifyHomePageLogo"/>
+          <include name="login" invocation-numbers="0"/>
         </methods>
-      </class> <!-- tests.HomePageTest -->
+      </class> <!-- tests.LoginPageTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

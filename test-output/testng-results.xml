@@ -1,29 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-04-27T17:38:35 IST" name="Default suite" finished-at="2026-04-27T17:38:42 IST" duration-ms="6198">
+  <suite started-at="2026-04-28T09:38:06 IST" name="Suite" finished-at="2026-04-28T09:38:25 IST" duration-ms="19137">
     <groups>
     </groups>
-    <test started-at="2026-04-27T17:38:35 IST" name="Default test" finished-at="2026-04-27T17:38:42 IST" duration-ms="6198">
-      <class name="tests.HomePageTest">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.HomePageTest@5b12b668]" started-at="2026-04-27T17:38:29 IST" name="setUp" finished-at="2026-04-27T17:38:35 IST" duration-ms="6077" status="PASS">
+    <test started-at="2026-04-28T09:38:06 IST" name="Test" finished-at="2026-04-28T09:38:25 IST" duration-ms="19137">
+      <class name="tests.LoginPageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginPageTest@815b41f]" started-at="2026-04-28T09:38:00 IST" name="setUp" finished-at="2026-04-28T09:38:06 IST" duration-ms="6105" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="basic_setup()[pri:0, instance:tests.HomePageTest@5b12b668]" started-at="2026-04-27T17:38:35 IST" name="basic_setup" finished-at="2026-04-27T17:38:41 IST" duration-ms="5775" status="PASS">
+        <test-method is-config="true" signature="basic_setup()[pri:0, instance:tests.LoginPageTest@815b41f]" started-at="2026-04-28T09:38:06 IST" name="basic_setup" finished-at="2026-04-28T09:38:12 IST" duration-ms="5966" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- basic_setup -->
-        <test-method signature="verifyHomePageLogo()[pri:1, instance:tests.HomePageTest@5b12b668]" started-at="2026-04-27T17:38:41 IST" name="verifyHomePageLogo" finished-at="2026-04-27T17:38:41 IST" duration-ms="290" status="PASS">
+        <test-method signature="LoginPageVerification()[pri:0, instance:tests.LoginPageTest@815b41f]" started-at="2026-04-28T09:38:12 IST" name="LoginPageVerification" finished-at="2026-04-28T09:38:12 IST" duration-ms="130" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- verifyHomePageLogo -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.HomePageTest@5b12b668]" started-at="2026-04-27T17:38:42 IST" name="tearDown" finished-at="2026-04-27T17:38:47 IST" duration-ms="5447" status="PASS">
+        </test-method> <!-- LoginPageVerification -->
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@815b41f]" started-at="2026-04-28T09:38:12 IST" name="login" data-provider="loginData" finished-at="2026-04-28T09:38:25 IST" duration-ms="12815" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[prabhatsingh27112001@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Asdf@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginPageTest@815b41f]" started-at="2026-04-28T09:38:25 IST" name="tearDown" finished-at="2026-04-28T09:38:34 IST" duration-ms="8517" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-      </class> <!-- tests.HomePageTest -->
-    </test> <!-- Default test -->
-  </suite> <!-- Default suite -->
+      </class> <!-- tests.LoginPageTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
 </testng-results>
