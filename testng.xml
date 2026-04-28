@@ -9,7 +9,8 @@
 		<parameter name="browser" value="chrome" />
 
 		<classes>
-			<class name="base.BaseTest" />
+			<!--<class name="base.BaseTest" />-->
+			<class name = "tests.LoginPageTest"/>
 		</classes>
 	</test> <!-- Test -->
 </suite> <!--
