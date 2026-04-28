@@ -3,12 +3,13 @@ package base;
 import java.time.Duration;
 
 import org.openqa.selenium.WebDriver;
-import org.testng.annotations.AfterTest;
-import org.testng.annotations.BeforeTest;
-import org.testng.annotations.Parameters;
-import pages.*;
+import org.testng.annotations.AfterSuite;
+import org.testng.annotations.BeforeSuite;
+import org.testng.annotations.Listeners;
+
 import config.ConfigReader; 
 
+@Listeners(listeners.TestListerner.class)
 public class BaseTest extends BasePage {
     
     protected WebDriver driver;
@@ -22,14 +23,15 @@ public class BaseTest extends BasePage {
 //    protected WishlistPage wishlistPage;
 //    protected CheckoutPage checkoutPage;
 
-    @Parameters({"browser"})
-    @BeforeTest
-    public void setUp(String browserName) {
+//    @Parameters({"browser"})
+    @BeforeSuite
+    public void setUp() {
         
         // Use static ConfigReader if XML parameter is missing
-        if (browserName == null || browserName.isEmpty()) {
-            browserName = ConfigReader.getBrowserName("browser");
-        }
+//        if (browserName == null || browserName.isEmpty()) {
+//            browserName = ConfigReader.getBrowserName("browser");
+//        }
+          String browserName = ConfigReader.getBrowserName("browser");
         
         // Initialize driver via BasePage logic
         this.driver = setupDriver(browserName); 
@@ -40,7 +42,6 @@ public class BaseTest extends BasePage {
         driver.manage().timeouts().pageLoadTimeout(Duration.ofSeconds(timeout));
         
         driver.manage().window().maximize();
-        driver.get(ConfigReader.getBaseURL("baseURL"));
         
         // Initialize Page Objects
 //        initializePages();
@@ -56,7 +57,7 @@ public class BaseTest extends BasePage {
 //        checkoutPage = new CheckoutPage(driver);
 //    }
 
-    @AfterTest
+    @AfterSuite
     public void tearDown() {
         if (driver != null) {
             driver.quit();

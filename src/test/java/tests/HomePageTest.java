@@ -1,5 +1,43 @@
 package tests;
+ 
+import org.testng.Assert;
+import org.testng.annotations.BeforeClass;
+import org.testng.annotations.Test;
 
-public class HomePageTest {
+import base.BaseTest;
+import config.ConfigReader;
+import pages.HomePage;
 
+public class HomePageTest extends BaseTest {
+	
+	private HomePage homePage;
+	
+	@BeforeClass
+	public void basic_setup() {
+		homePage = new HomePage(driver);
+		String url = ConfigReader.getBaseURL("site.homePage.url");
+		driver.get(url);
+	}
+	
+ 
+ 
+	    @Test(priority = 1)
+	    public void verifyHomePageLogo() {
+	      
+	        boolean homePageVerified = homePage.verifyHomePage();
+	        Assert.assertTrue(homePageVerified , "Home page logo is not displayed!");
+	    }
+ 
+	    @Test(priority = 2)
+	    public void verifySearchFunctionality() {
+	        String searchItem = "Study Chair";
+	        homePage.searchForProduct(searchItem);
+	        Assert.assertTrue(driver.getTitle().contains(searchItem),"Search result page title does not contain the search term.");
+	    }
+ 
+	    @Test(priority = 3)
+	    public void verifyLoginNavigation() {
+	        homePage.clickLoginIcon();
+	        
+	    }
 }
