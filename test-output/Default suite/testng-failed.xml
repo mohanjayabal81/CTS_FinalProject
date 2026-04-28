@@ -5,11 +5,10 @@
     <classes>
       <class name="tests.LoginPageTest">
         <methods>
-          <include name="LoginPageVerification"/>
           <include name="setUp"/>
           <include name="tearDown"/>
           <include name="basic_setup"/>
-          <include name="login" invocation-numbers="0"/>
+          <include name="login"/>
         </methods>
       </class> <!-- tests.LoginPageTest -->
     </classes>
