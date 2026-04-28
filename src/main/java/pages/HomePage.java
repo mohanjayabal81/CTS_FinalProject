@@ -11,7 +11,6 @@ public class HomePage {
 
     private WebDriver driver;
     private int timeout;
-    
 
     public HomePage(WebDriver driver) {
         this.driver = driver;
@@ -38,7 +37,6 @@ public class HomePage {
     @FindBy(xpath = "//span[contains(@class, 'iWishCount')]")
     private WebElement wishlistCount;
 
-    
 
     // 3. Action Methods using the new Wait model
     
@@ -65,13 +63,13 @@ public class HomePage {
         WaitUtils.waitForClickableElement(driver, loginIcon, timeout).click();
     }
 
-    public String getCartCountText() {
-        return WaitUtils.waitForElement(driver, cartCount, timeout).getText();
-    }
-    
-    public String getWishlistCountText() {
-        return WaitUtils.waitForElement(driver, wishlistCount, timeout).getText();
-    }
+//    public String getCartCountText() {
+//        return WaitUtils.waitForElement(driver, cartCount, timeout).getText();
+//    }
+//
+//    public String getWishlistCountText() {
+//        return WaitUtils.waitForElement(driver, wishlistCount, timeout).getText();
+//    }
 
     public boolean isLogoDisplayed() {
         return WaitUtils.waitForElement(driver, logo, timeout).isDisplayed();

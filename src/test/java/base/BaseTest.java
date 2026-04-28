@@ -6,7 +6,10 @@ import org.openqa.selenium.WebDriver;
 import org.testng.annotations.AfterSuite;
 import org.testng.annotations.BeforeSuite;
 
-import config.ConfigReader; 
+import config.ConfigReader;
+import pages.CartPage;
+import pages.ProductListPage;
+import pages.ProductPage;
 
 public class BaseTest extends BasePage {
     
@@ -15,9 +18,9 @@ public class BaseTest extends BasePage {
     // Page Objects Reference
 //    protected HomePage homePage;
 //    protected LoginPage loginPage;
-//    protected ProductListPage plp;
-//    protected ProductPage pdp;
-//    protected CartPage cartPage;
+    protected ProductListPage plp;
+    protected ProductPage pdp;
+    protected CartPage cartPage;
 //    protected WishlistPage wishlistPage;
 //    protected CheckoutPage checkoutPage;
 
@@ -42,18 +45,18 @@ public class BaseTest extends BasePage {
         driver.manage().window().maximize();
         
         // Initialize Page Objects
-//        initializePages();
+        initializePages();
     }
 //
-//    private void initializePages() {
+    private void initializePages() {
 //        homePage = new HomePage(driver);
 //        loginPage = new LoginPage(driver);
-//        plp = new ProductListPage(driver);
-//        pdp = new ProductPage(driver);
+        plp = new ProductListPage(driver);
+        pdp = new ProductPage(driver);
 //        wishlistPage = new WishlistPage(driver);
-//        cartPage = new CartPage(driver);
+        cartPage = new CartPage(driver);
 //        checkoutPage = new CheckoutPage(driver);
-//    }
+    }
 
     @AfterSuite
     public void tearDown() {

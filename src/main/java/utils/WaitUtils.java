@@ -11,7 +11,7 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 public class WaitUtils {
 
     private WaitUtils() {
-       
+
     }
 
     // ============================================================
@@ -70,5 +70,12 @@ public class WaitUtils {
     public static boolean waitForText(WebDriver driver, By locator, String text, int timeoutInSeconds) {
         return getWait(driver, timeoutInSeconds)
                 .until(ExpectedConditions.textToBePresentInElementLocated(locator, text));
+    }
+
+    public static WebElement waitForClickable(WebDriver driver,
+                                              By locator,
+                                              int timeout) {
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(timeout));
+        return wait.until(ExpectedConditions.elementToBeClickable(locator));
     }
 }

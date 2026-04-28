@@ -18,9 +18,7 @@ public class HomePageTest extends BaseTest {
 		String url = ConfigReader.getBaseURL("site.homePage.url");
 		driver.get(url);
 	}
-	
- 
- 
+
 	    @Test(priority = 1)
 	    public void verifyHomePageLogo() {
 	      

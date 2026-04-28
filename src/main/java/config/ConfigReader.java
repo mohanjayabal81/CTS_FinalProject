@@ -56,6 +56,10 @@ public class ConfigReader {
     public static String getHomePageTitle(String homePageTitle) {
     	return properties.getProperty(homePageTitle);
     }
-    
+
+    //filter sorter
+    public static String getFilterSorter(String filter){
+        return properties.getProperty(filter);
+    }
     
 }
