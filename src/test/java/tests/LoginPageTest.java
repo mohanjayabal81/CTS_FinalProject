@@ -34,30 +34,10 @@ public class LoginPageTest extends BaseTest {
 		Assert.assertTrue(verifyPage);
 	}
 
-//	@Test(priority = 1, dataProvider = "loginData")
-//	public void login(String email_address, String password) {
-//		try {
-////			email_address = "prabhatsingh27112001@gmail.com";
-////			password = "Asdf@123";
-//			try {
-//				Thread.sleep(4000);
-//				lp.loginWithData(email_address, password);
-//				Thread.sleep(4000);
-//			} catch (InterruptedException e) {
-//				e.printStackTrace();
-//			}
-//
-//			Assert.assertTrue(true);
-//		} catch (Exception e) {
-//			throw new AssertionError();
-//		}
-//	}
-	
 
 	@Test(priority = 1, dataProvider = "loginData")
-	public void login(String email, String password) throws InterruptedException {
+	public void login(String email, String password){
 		   lp.loginWithData(email, password);
-		   Thread.sleep(4000);
 		   Assert.assertTrue(driver.getCurrentUrl().contains("account"));
 	}
 
