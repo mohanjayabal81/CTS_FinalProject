@@ -9,19 +9,11 @@ import org.testng.annotations.Listeners;
 
 import config.ConfigReader; 
 
-@Listeners(listeners.TestListerner.class)
+@Listeners(listeners.TestListener.class)
 public class BaseTest extends BasePage {
     
     protected WebDriver driver;
     
-    // Page Objects Reference
-//    protected HomePage homePage;
-//    protected LoginPage loginPage;
-//    protected ProductListPage plp;
-//    protected ProductPage pdp;
-//    protected CartPage cartPage;
-//    protected WishlistPage wishlistPage;
-//    protected CheckoutPage checkoutPage;
 
 //    @Parameters({"browser"})
     @BeforeSuite
@@ -43,19 +35,7 @@ public class BaseTest extends BasePage {
         
         driver.manage().window().maximize();
         
-        // Initialize Page Objects
-//        initializePages();
     }
-//
-//    private void initializePages() {
-//        homePage = new HomePage(driver);
-//        loginPage = new LoginPage(driver);
-//        plp = new ProductListPage(driver);
-//        pdp = new ProductPage(driver);
-//        wishlistPage = new WishlistPage(driver);
-//        cartPage = new CartPage(driver);
-//        checkoutPage = new CheckoutPage(driver);
-//    }
 
     @AfterSuite
     public void tearDown() {

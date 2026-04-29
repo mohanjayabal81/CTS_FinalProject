@@ -2,7 +2,7 @@
 <suite name="Suite" useDefaultListeners="false">
 
 	<listeners>
-		<listener class-name="listeners.TestListerner" />
+		<listener class-name="listeners.TestListener" />
 	</listeners>
 	<test thread-count="5" name="Test">
 

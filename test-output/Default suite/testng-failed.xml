@@ -6,9 +6,9 @@
       <class name="tests.LoginPageTest">
         <methods>
           <include name="setUp"/>
+          <include name="LoginPageVerification"/>
           <include name="tearDown"/>
           <include name="basic_setup"/>
-          <include name="login"/>
         </methods>
       </class> <!-- tests.LoginPageTest -->
     </classes>
