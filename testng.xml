@@ -6,11 +6,12 @@
 	</listeners>
 	<test thread-count="5" name="Test">
 
-		<parameter name="browser" value="chrome" />
+		<parameter name="browser" value="firefox" />
 
 		<classes>
 			<!--<class name="base.BaseTest" />-->
 			<class name = "tests.LoginPageTest"/>
+			<class name="tests.CheckoutPageTest"/>
 		</classes>
 	</test> <!-- Test -->
 </suite> <!--
