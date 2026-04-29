@@ -8,6 +8,7 @@ import org.testng.annotations.Test;
 
 public class CartPageTest extends BaseTest {
 
+	private CartPage cartPage;
     @Test(priority=8)
     public void verifyCartPage(){
     	cartPage = new CartPage(driver);

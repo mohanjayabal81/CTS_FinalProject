@@ -8,6 +8,7 @@ import pages.ProductPage;
 
 public class ProductPageTest extends BaseTest {
 
+	private ProductPage pdp;
 @Test(priority=6)
     public void verifyProductPage(){
 		pdp = new ProductPage(driver);
