@@ -106,42 +106,38 @@ public class ExcelUtility {
 
 	public void write(String testName, String status) throws IOException {
 
-	    int currRowIndex = sheet.getLastRowNum() + 1;
-	    Row row = sheet.createRow(currRowIndex);
+		int currRowIndex = sheet.getLastRowNum() + 1;
+		Row row = sheet.createRow(currRowIndex);
 
-	    row.createCell(0).setCellValue(currRowIndex);
-	    row.createCell(1).setCellValue(testName);
-	    
-	    Cell statusCell = row.createCell(2);
-	    statusCell.setCellValue(status);
+		row.createCell(0).setCellValue(currRowIndex);
+		row.createCell(1).setCellValue(testName);
 
-	    // Apply color
-	    applyStatusColor(statusCell, status);
+		Cell statusCell = row.createCell(2);
+		statusCell.setCellValue(status);
 
-	    fos = new FileOutputStream(filePath);
-	    workbook.write(fos);
-	    fos.flush();
+		// Apply color
+		applyStatusColor(statusCell, status);
+
+		fos = new FileOutputStream(filePath);
+		workbook.write(fos);
+		fos.flush();
 	}
 
-	
 	private void applyStatusColor(Cell cell, String status) {
 
-	    CellStyle style = workbook.createCellStyle();
-	    style.setFillPattern(FillPatternType.SOLID_FOREGROUND);
+		CellStyle style = workbook.createCellStyle();
+		style.setFillPattern(FillPatternType.SOLID_FOREGROUND);
 
-	    if (status.contains("PASS")) {
-	        style.setFillForegroundColor(IndexedColors.GREEN.getIndex());
-	    } else if (status.contains("SKIP")) {
-	        style.setFillForegroundColor(IndexedColors.YELLOW.getIndex());
-	    } else {
-	        style.setFillForegroundColor(IndexedColors.RED.getIndex());
-	    }
-	    cell.setCellStyle(style);
+		if (status.contains("PASS")) {
+			style.setFillForegroundColor(IndexedColors.GREEN.getIndex());
+		} else if (status.contains("SKIP")) {
+			style.setFillForegroundColor(IndexedColors.YELLOW.getIndex());
+		} else {
+			style.setFillForegroundColor(IndexedColors.RED.getIndex());
+		}
+		cell.setCellStyle(style);
 	}
-	
-	
-	
-	
+
 	// function for closing the open files
 	public void closeExcelFile() throws IOException {
 		if (fos != null)
