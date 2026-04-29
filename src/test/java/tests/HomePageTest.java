@@ -1,7 +1,6 @@
 package tests;
  
 import org.testng.Assert;
-import org.testng.annotations.BeforeClass;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
 
@@ -11,14 +10,14 @@ import pages.HomePage;
 
 public class HomePageTest extends BaseTest {
 	
-//	private HomePage homePage;
-//	
-//	@BeforeMethod
-//	public void basic_setup() {
-//		homePage = new HomePage(driver);
-//		String url = ConfigReader.getBaseURL("site.homePage.url");
-//		driver.get(url);
-//	}
+	private HomePage homePage;
+	
+	@BeforeMethod
+	public void basic_setup() {
+		homePage = new HomePage(driver);
+		String url = ConfigReader.getBaseURL("site.homePage.url");
+		driver.get(url);
+	}
 	
  
  

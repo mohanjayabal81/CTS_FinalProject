@@ -10,17 +10,16 @@ import org.testng.annotations.Test;
 import base.BaseTest;
 import config.ConfigReader;
 import pages.LoginPage;
-import utils.ExcelReadUtility;
+import utils.ExcelUtility;
 
 public class LoginPageTest extends BaseTest {
 
 	private LoginPage lp;
-	private ExcelReadUtility excelRead;
-
+	private ExcelUtility excelRead;
 	@BeforeClass
 	public void basic_setup() throws IOException {
 		lp = new LoginPage(driver);
-		excelRead = new ExcelReadUtility("LoginData");
+		excelRead = new ExcelUtility("LoginData");
 		String currUrl = driver.getCurrentUrl();
 		if (!currUrl.contains("login")) {
 			String url = ConfigReader.getLoginPageURL("site.loginPage.url");
@@ -32,9 +31,7 @@ public class LoginPageTest extends BaseTest {
 	public String[][] getLoginData() throws IOException {
 		String[][] data = excelRead.getData();
 		return data;
-//		return new String[][] { { "prabhatsingh27112001@gmail.com" , "Asdf@123" }};
-		
-		
+//		return new String[][] { { "prabhatsingh27112001@gmail.com" , "Asdf@123" }};	
 	}
 
 	@Test(priority = 0)

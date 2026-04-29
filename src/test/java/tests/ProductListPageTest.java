@@ -9,7 +9,7 @@ import org.testng.annotations.Test;
 
 public class ProductListPageTest extends BaseTest {
 	
-	
+	private ProductListPage plp;
 	
 	
     @Test(priority=3)

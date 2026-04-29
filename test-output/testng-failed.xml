@@ -10,8 +10,13 @@
       <class name="tests.CartPageTest">
         <methods>
           <include name="setUp"/>
+          <include name="LoginPageVerification"/>
           <include name="tearDown"/>
+<<<<<<< HEAD
           <include name="PriceValidation"/>
+=======
+          <include name="basic_setup"/>
+>>>>>>> master
         </methods>
       </class> <!-- tests.CartPageTest -->
     </classes>
