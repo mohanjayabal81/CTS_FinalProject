@@ -9,7 +9,7 @@ import org.testng.annotations.Listeners;
 
 import config.ConfigReader; 
 
-@Listeners(listeners.TestListerner.class)
+//@Listeners(listeners.TestListerner.class)
 public class BaseTest extends BasePage {
     
     protected WebDriver driver;
@@ -56,6 +56,10 @@ public class BaseTest extends BasePage {
 //        cartPage = new CartPage(driver);
 //        checkoutPage = new CheckoutPage(driver);
 //    }
+    
+    public WebDriver getDriver() {
+    	return driver;
+    }
 
     @AfterSuite
     public void tearDown() {
@@ -63,4 +67,6 @@ public class BaseTest extends BasePage {
             driver.quit();
         }
     }
+    
+    
 }

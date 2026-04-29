@@ -5,14 +5,14 @@
     <listener class-name="listeners.TestListerner"/>
   </listeners>
   <test thread-count="5" name="Test(failed)">
-    <parameter name="browser" value="chrome"/>
+    <parameter name="browser" value="firefox"/>
     <classes>
       <class name="tests.LoginPageTest">
         <methods>
           <include name="setUp"/>
+          <include name="LoginPageVerification"/>
           <include name="tearDown"/>
           <include name="basic_setup"/>
-          <include name="login" invocation-numbers="0"/>
         </methods>
       </class> <!-- tests.LoginPageTest -->
     </classes>

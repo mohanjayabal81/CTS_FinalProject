@@ -9,60 +9,33 @@ import org.apache.commons.io.FileUtils;
 import org.openqa.selenium.OutputType;
 import org.openqa.selenium.TakesScreenshot;
 import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.WebElement;
 
 public class ScreenshotUtils {
 
-    private static final String SCREENSHOT_DIR = "target/screenshots";
-
-    private ScreenshotUtils() {
+    private static String getTimeStamp() {
+        return new SimpleDateFormat("yyyyMMdd_HHmmss").format(new Date());
     }
 
-    private static String getTimestamp() {
-        return new SimpleDateFormat("yyyy-MM-dd_HH-mm-ss").format(new Date());
-    }
+    public static void takeScreenshot(WebDriver driver, String screenshotName) {
 
-    public static String takeScreenshot(WebDriver driver, String screenshotName) {
-        String timestamp = getTimestamp();
-        String filePath = SCREENSHOT_DIR + screenshotName + "_" + timestamp + ".png";
-
-        try {
-            TakesScreenshot ts = (TakesScreenshot) driver;
-            File source = ts.getScreenshotAs(OutputType.FILE);
-            File destination = new File(filePath);
-            FileUtils.copyFile(source, destination);
-            return destination.getAbsolutePath();
-        } catch (IOException | ClassCastException e) {
-            System.err.println("Failed to capture screenshot: " + e.getMessage());
-            e.printStackTrace();
-            return null;
+        if (driver == null) {
+            System.out.println("Driver is null. Screenshot cannot be taken.");
+            return;
         }
-    }
 
-    public static String takeElementScreenshot(WebElement element, String screenshotName) {
-        String timestamp = getTimestamp();
-        String filePath = SCREENSHOT_DIR + screenshotName + "_" + timestamp + ".png";
+ 
+        TakesScreenshot ts = (TakesScreenshot) driver;
+        File src = ts.getScreenshotAs(OutputType.FILE);
+
+
+        String destPath = System.getProperty("user.dir")
+                + "/screenshots/" + screenshotName + "_" + getTimeStamp() + ".png";
 
         try {
-            File source = element.getScreenshotAs(OutputType.FILE);
-            File destination = new File(filePath);
-            FileUtils.copyFile(source, destination);
-            return destination.getAbsolutePath();
+           
+            FileUtils.copyFile(src, new File(destPath));
         } catch (IOException e) {
-            System.err.println("Failed to capture element screenshot: " + e.getMessage());
             e.printStackTrace();
-            return null;
-        }
-    }
-
-    public static String takeScreenshot(WebDriver driver) {
-        try {
-            TakesScreenshot ts = (TakesScreenshot) driver;
-            return ts.getScreenshotAs(OutputType.BASE64);
-        } catch (ClassCastException e) {
-            System.err.println("Driver does not support taking screenshots: " + e.getMessage());
-            e.printStackTrace();
-            return null;
         }
     }
 }

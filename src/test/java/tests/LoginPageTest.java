@@ -39,7 +39,7 @@ public class LoginPageTest extends BaseTest {
 	@Test(priority = 0)
 	public void LoginPageVerification() {
 		boolean verifyPage = lp.verifyLoginPage();
-		Assert.assertTrue(verifyPage);
+		Assert.assertFalse(verifyPage);
 		
 	}
 

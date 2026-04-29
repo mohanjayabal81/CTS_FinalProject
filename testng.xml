@@ -11,7 +11,7 @@
 		<classes>
 			<!--<class name="base.BaseTest" />-->
 			<class name = "tests.LoginPageTest"/>
-			<class name="tests.CheckoutPageTest"/>
+			<!--<class name="tests.CheckoutPageTest"/>-->
 		</classes>
 	</test> <!-- Test -->
 </suite> <!--
