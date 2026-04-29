@@ -1,4 +1,3 @@
-
 package utils;
 
 import java.io.File;
@@ -13,28 +12,24 @@ import org.openqa.selenium.WebDriver;
 
 public class ScreenshotUtils {
 
+    private static final String SCREENSHOT_DIR = "target/screenshots/";
+
     private ScreenshotUtils() {
-        // Prevent instantiation
     }
 
     public static String takeScreenshot(WebDriver driver, String screenshotName) {
-
-        String timestamp = new SimpleDateFormat("yyyyMMdd_HHmmss")
-                .format(new Date());
-
-        String filePath = System.getProperty("user.dir")
-                + "/screenshots/"
-                + screenshotName + "_" + timestamp + ".png";
+        String timestamp = new SimpleDateFormat("yyyy-MM-dd_HH-mm-ss").format(new Date());
+        String filePath = SCREENSHOT_DIR + screenshotName + "_" + timestamp + ".png";
 
         try {
             TakesScreenshot ts = (TakesScreenshot) driver;
             File source = ts.getScreenshotAs(OutputType.FILE);
             File destination = new File(filePath);
             FileUtils.copyFile(source, destination);
-        } catch (IOException e) {
+            return destination.getPath();
+        } catch (IOException | ClassCastException e) {
             e.printStackTrace();
+            return null;
         }
-
-        return filePath;
     }
 }

@@ -22,12 +22,12 @@ public class CheckoutPageTest extends BaseTest {
     @Test(priority = 1)
     public void testFillShippingInformation() {
         checkoutPage.selectCountry("India");
-        checkoutPage.enterFirstName("John");
-        checkoutPage.enterLastName("Doe");
-        checkoutPage.enterAddress("123 Test Street");
-        checkoutPage.enterApartment("Apt 4B");
-        checkoutPage.enterCity("Mumbai");
-        checkoutPage.selectState("Maharashtra");
+        checkoutPage.enterFirstName("Gowtham");
+        checkoutPage.enterLastName("Reddy");
+        checkoutPage.enterAddress("Cogniant Office");
+        checkoutPage.enterApartment("Sdb 2");
+        checkoutPage.enterCity("Chennai");
+        checkoutPage.selectState("Tamil nadu");
         checkoutPage.enterPincode("400001");
         checkoutPage.enterPhone("9876543210");
         
@@ -56,7 +56,7 @@ public class CheckoutPageTest extends BaseTest {
         // Select Razorpay as payment method
         checkoutPage.selectRazorpayPayment();
         
-        // Intentionally NOT calling clickPayNow() as requested
+        // NOT calling clickPayNow() as requested
         // checkoutPage.clickPayNow();
         Assert.assertTrue(true, "Payment method selected successfully.");
     }
