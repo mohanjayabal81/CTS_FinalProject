@@ -26,18 +26,20 @@ public class LoginPageTest extends BaseTest {
 			driver.get(url);
 		}
 	}
-	
+
 	@DataProvider(name = "loginData")
 	public String[][] getLoginData() throws IOException {
 		String[][] data = excelRead.getData();
 		return data;
-//		return new String[][] { { "prabhatsingh27112001@gmail.com" , "Asdf@123" }};	
+//		return new String[][] { { "prabhatsingh27112001@gmail.com" , "Asdf@123" }};
+		
+		
 	}
 
 	@Test(priority = 0)
 	public void LoginPageVerification() {
 		boolean verifyPage = lp.verifyLoginPage();
-		Assert.assertFalse(verifyPage);
+		Assert.assertTrue(verifyPage);
 		
 	}
 
