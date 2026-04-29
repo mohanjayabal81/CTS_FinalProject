@@ -1,63 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="11" passed="11" failed="0" skipped="0">
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-<<<<<<< HEAD
-  <suite started-at="2026-04-29T13:58:17 IST" name="Suite" finished-at="2026-04-29T13:58:42 IST" duration-ms="25104">
+  <suite started-at="2026-04-29T16:29:35 IST" name="Suite" finished-at="2026-04-29T16:30:00 IST" duration-ms="24514">
     <groups>
     </groups>
-    <test started-at="2026-04-29T13:58:17 IST" name="Test" finished-at="2026-04-29T13:58:42 IST" duration-ms="25104">
-      <class name="tests.CartPageTest">
-        <test-method signature="verifyCartPage()[pri:8, instance:tests.CartPageTest@6a6cb05c]" started-at="2026-04-29T13:58:36 IST" name="verifyCartPage" finished-at="2026-04-29T13:58:37 IST" duration-ms="380" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyCartPage -->
-        <test-method signature="verifyProductCount()[pri:9, instance:tests.CartPageTest@6a6cb05c]" started-at="2026-04-29T13:58:37 IST" name="verifyProductCount" finished-at="2026-04-29T13:58:37 IST" duration-ms="81" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyProductCount -->
-        <test-method signature="PriceValidation()[pri:10, instance:tests.CartPageTest@6a6cb05c]" started-at="2026-04-29T13:58:37 IST" name="PriceValidation" finished-at="2026-04-29T13:58:37 IST" duration-ms="189" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- PriceValidation -->
-        <test-method signature="clickCheckOut()[pri:11, instance:tests.CartPageTest@6a6cb05c]" started-at="2026-04-29T13:58:37 IST" name="clickCheckOut" finished-at="2026-04-29T13:58:42 IST" duration-ms="5327" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- clickCheckOut -->
-      </class> <!-- tests.CartPageTest -->
+    <test started-at="2026-04-29T16:29:35 IST" name="Test" finished-at="2026-04-29T16:30:00 IST" duration-ms="24514">
       <class name="tests.HomePageTest">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.HomePageTest@36ebc363]" started-at="2026-04-29T13:57:33 IST" name="setUp" finished-at="2026-04-29T13:58:17 IST" duration-ms="43869" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.HomePageTest@6150c3ec]" started-at="2026-04-29T16:29:27 IST" name="setUp" finished-at="2026-04-29T16:29:35 IST" duration-ms="8157" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="verifyHomePageLogo()[pri:1, instance:tests.HomePageTest@36ebc363]" started-at="2026-04-29T13:58:17 IST" name="verifyHomePageLogo" finished-at="2026-04-29T13:58:18 IST" duration-ms="376" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyHomePageLogo -->
-        <test-method signature="verifySearchFunctionality()[pri:2, instance:tests.HomePageTest@36ebc363]" started-at="2026-04-29T13:58:18 IST" name="verifySearchFunctionality" finished-at="2026-04-29T13:58:21 IST" duration-ms="3763" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifySearchFunctionality -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.HomePageTest@36ebc363]" started-at="2026-04-29T13:58:42 IST" name="tearDown" finished-at="2026-04-29T13:59:07 IST" duration-ms="24918" status="PASS">
-=======
-  <suite started-at="2026-04-29T15:56:37 IST" name="Default suite" finished-at="2026-04-29T15:56:56 IST" duration-ms="19378">
-    <groups>
-    </groups>
-    <test started-at="2026-04-29T15:56:37 IST" name="Default test" finished-at="2026-04-29T15:56:56 IST" duration-ms="19378">
-      <class name="tests.LoginPageTest">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginPageTest@31190526]" started-at="2026-04-29T15:56:33 IST" name="setUp" finished-at="2026-04-29T15:56:37 IST" duration-ms="4511" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="basic_setup()[pri:0, instance:tests.LoginPageTest@31190526]" started-at="2026-04-29T15:56:38 IST" name="basic_setup" finished-at="2026-04-29T15:56:43 IST" duration-ms="4832" status="PASS">
+        <test-method is-config="true" signature="basic_setup()[pri:0, instance:tests.HomePageTest@6150c3ec]" started-at="2026-04-29T16:29:36 IST" name="basic_setup" finished-at="2026-04-29T16:29:38 IST" duration-ms="1482" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- basic_setup -->
-        <test-method signature="LoginPageVerification()[pri:0, instance:tests.LoginPageTest@31190526]" started-at="2026-04-29T15:56:43 IST" name="LoginPageVerification" finished-at="2026-04-29T15:56:43 IST" duration-ms="42" status="PASS">
+        <test-method signature="verifyHomePageLogo()[pri:1, instance:tests.HomePageTest@6150c3ec]" started-at="2026-04-29T16:29:38 IST" name="verifyHomePageLogo" finished-at="2026-04-29T16:29:38 IST" duration-ms="164" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHomePageLogo -->
+        <test-method signature="verifySearchFunctionality()[pri:2, instance:tests.HomePageTest@6150c3ec]" started-at="2026-04-29T16:29:38 IST" name="verifySearchFunctionality" finished-at="2026-04-29T16:29:42 IST" duration-ms="3653" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySearchFunctionality -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.HomePageTest@6150c3ec]" started-at="2026-04-29T16:30:00 IST" name="tearDown" finished-at="2026-04-29T16:30:07 IST" duration-ms="7466" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.HomePageTest -->
+      <class name="tests.LoginPageTest">
+        <test-method is-config="true" signature="basic_setup()[pri:0, instance:tests.LoginPageTest@1f2586d6]" started-at="2026-04-29T16:29:42 IST" name="basic_setup" finished-at="2026-04-29T16:29:45 IST" duration-ms="3154" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- basic_setup -->
+        <test-method signature="LoginPageVerification()[pri:0, instance:tests.LoginPageTest@1f2586d6]" started-at="2026-04-29T16:29:45 IST" name="LoginPageVerification" finished-at="2026-04-29T16:29:45 IST" duration-ms="38" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- LoginPageVerification -->
-        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@31190526]" started-at="2026-04-29T15:56:43 IST" name="login" data-provider="loginData" finished-at="2026-04-29T15:56:48 IST" duration-ms="4579" status="PASS">
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@1f2586d6]" started-at="2026-04-29T16:29:45 IST" name="login" data-provider="loginData" finished-at="2026-04-29T16:29:50 IST" duration-ms="4725" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -73,7 +53,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- login -->
-        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@31190526]" started-at="2026-04-29T15:56:48 IST" name="login" data-provider="loginData" finished-at="2026-04-29T15:56:48 IST" duration-ms="557" status="PASS">
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@1f2586d6]" started-at="2026-04-29T16:29:50 IST" name="login" data-provider="loginData" finished-at="2026-04-29T16:29:51 IST" duration-ms="699" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -89,7 +69,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- login -->
-        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@31190526]" started-at="2026-04-29T15:56:48 IST" name="login" data-provider="loginData" finished-at="2026-04-29T15:56:53 IST" duration-ms="4605" status="PASS">
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@1f2586d6]" started-at="2026-04-29T16:29:51 IST" name="login" data-provider="loginData" finished-at="2026-04-29T16:29:55 IST" duration-ms="4395" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -105,7 +85,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- login -->
-        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@31190526]" started-at="2026-04-29T15:56:53 IST" name="login" data-provider="loginData" finished-at="2026-04-29T15:56:56 IST" duration-ms="3603" status="PASS">
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@1f2586d6]" started-at="2026-04-29T16:29:55 IST" name="login" data-provider="loginData" finished-at="2026-04-29T16:30:00 IST" duration-ms="4301" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -121,36 +101,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- login -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginPageTest@31190526]" started-at="2026-04-29T15:56:57 IST" name="tearDown" finished-at="2026-04-29T15:57:03 IST" duration-ms="6188" status="PASS">
->>>>>>> master
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- tests.HomePageTest -->
-      <class name="tests.ProductListPageTest">
-        <test-method signature="verifyProductList()[pri:3, instance:tests.ProductListPageTest@43bc63a3]" started-at="2026-04-29T13:58:21 IST" name="verifyProductList" finished-at="2026-04-29T13:58:21 IST" duration-ms="150" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyProductList -->
-        <test-method signature="verifySorting()[pri:4, instance:tests.ProductListPageTest@43bc63a3]" started-at="2026-04-29T13:58:21 IST" name="verifySorting" finished-at="2026-04-29T13:58:22 IST" duration-ms="489" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifySorting -->
-        <test-method signature="addProduct()[pri:5, instance:tests.ProductListPageTest@43bc63a3]" started-at="2026-04-29T13:58:22 IST" name="addProduct" finished-at="2026-04-29T13:58:34 IST" duration-ms="12031" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- addProduct -->
-      </class> <!-- tests.ProductListPageTest -->
-      <class name="tests.ProductPageTest">
-        <test-method signature="verifyProductPage()[pri:6, instance:tests.ProductPageTest@702657cc]" started-at="2026-04-29T13:58:34 IST" name="verifyProductPage" finished-at="2026-04-29T13:58:34 IST" duration-ms="141" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyProductPage -->
-        <test-method signature="verifyAddToCart()[pri:7, instance:tests.ProductPageTest@702657cc]" started-at="2026-04-29T13:58:34 IST" name="verifyAddToCart" finished-at="2026-04-29T13:58:36 IST" duration-ms="1971" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyAddToCart -->
-      </class> <!-- tests.ProductPageTest -->
+      </class> <!-- tests.LoginPageTest -->
     </test> <!-- Test -->
   </suite> <!-- Suite -->
 </testng-results>

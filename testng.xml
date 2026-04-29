@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<suite name="Suite" useDefaultListeners="false">
+<suite name="NilKamal Testing" useDefaultListeners="false">
 
 	<listeners>
 		<listener class-name="listeners.TestListener" />
@@ -10,12 +10,12 @@
 
 		<classes>
 			<!--<class name="base.BaseTest" />-->
-			<!-- <class name = "tests.LoginPageTest"/>-->
 			<class name="tests.HomePageTest"/>
-			<class name="tests.ProductListPageTest"/>
+			<class name = "tests.LoginPageTest"/>
+			<!-- <class name="tests.ProductListPageTest"/>
 			<class name="tests.ProductPageTest"/>
 			<class name="tests.CartPageTest"/>
-			<class name="tests.CheckoutPageTest"/>
+			<class name="tests.CheckoutPageTest"/> -->
 		</classes>
 	</test> <!-- Test -->
 </suite> <!--

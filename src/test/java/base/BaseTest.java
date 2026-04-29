@@ -31,7 +31,6 @@ public class BaseTest extends BasePage {
         driver.manage().deleteAllCookies();
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(timeout));
         driver.manage().timeouts().pageLoadTimeout(Duration.ofSeconds(timeout));
-        
         driver.manage().window().maximize();
 
     }
