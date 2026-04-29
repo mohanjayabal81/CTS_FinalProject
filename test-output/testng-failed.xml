@@ -5,16 +5,27 @@
     <listener class-name="listeners.TestListerner"/>
   </listeners>
   <test thread-count="5" name="Test(failed)">
+<<<<<<< HEAD
     <parameter name="browser" value="firefox"/>
+=======
+    <parameter name="browser" value="chrome"/>
+>>>>>>> 9ad98b32cd0b37cf31928a1e9ef27c10c24fb912
     <classes>
-      <class name="tests.LoginPageTest">
+      <class name="tests.CartPageTest">
         <methods>
           <include name="setUp"/>
           <include name="LoginPageVerification"/>
           <include name="tearDown"/>
+<<<<<<< HEAD
+          <include name="PriceValidation"/>
+=======
           <include name="basic_setup"/>
+<<<<<<< HEAD
+=======
+>>>>>>> master
+>>>>>>> 9ad98b32cd0b37cf31928a1e9ef27c10c24fb912
         </methods>
-      </class> <!-- tests.LoginPageTest -->
+      </class> <!-- tests.CartPageTest -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->

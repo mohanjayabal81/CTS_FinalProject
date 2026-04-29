@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<<<<<<< HEAD
 <testng-results ignored="0" total="5" passed="4" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
@@ -60,6 +61,47 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           </reporter-output>
         </test-method> <!-- LoginPageVerification -->
         <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@4c12331b]" started-at="2026-04-29T16:50:11 IST" name="login" data-provider="loginData" finished-at="2026-04-29T16:50:15 IST" duration-ms="3904" status="PASS">
+=======
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-29T16:33:43 IST" name="NilKamal Testing" finished-at="2026-04-29T16:34:09 IST" duration-ms="25848">
+    <groups>
+    </groups>
+    <test started-at="2026-04-29T16:33:43 IST" name="Test" finished-at="2026-04-29T16:34:09 IST" duration-ms="25848">
+      <class name="tests.HomePageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.HomePageTest@6150c3ec]" started-at="2026-04-29T16:33:34 IST" name="setUp" finished-at="2026-04-29T16:33:43 IST" duration-ms="8642" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="basic_setup()[pri:0, instance:tests.HomePageTest@6150c3ec]" started-at="2026-04-29T16:33:45 IST" name="basic_setup" finished-at="2026-04-29T16:33:47 IST" duration-ms="2105" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- basic_setup -->
+        <test-method signature="verifyHomePageLogo()[pri:1, instance:tests.HomePageTest@6150c3ec]" started-at="2026-04-29T16:33:47 IST" name="verifyHomePageLogo" finished-at="2026-04-29T16:33:47 IST" duration-ms="136" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHomePageLogo -->
+        <test-method signature="verifySearchFunctionality()[pri:2, instance:tests.HomePageTest@6150c3ec]" started-at="2026-04-29T16:33:47 IST" name="verifySearchFunctionality" finished-at="2026-04-29T16:33:50 IST" duration-ms="2890" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySearchFunctionality -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.HomePageTest@6150c3ec]" started-at="2026-04-29T16:34:09 IST" name="tearDown" finished-at="2026-04-29T16:34:16 IST" duration-ms="7283" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.HomePageTest -->
+      <class name="tests.LoginPageTest">
+        <test-method is-config="true" signature="basic_setup()[pri:0, instance:tests.LoginPageTest@1f2586d6]" started-at="2026-04-29T16:33:50 IST" name="basic_setup" finished-at="2026-04-29T16:33:53 IST" duration-ms="3166" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- basic_setup -->
+        <test-method signature="LoginPageVerification()[pri:0, instance:tests.LoginPageTest@1f2586d6]" started-at="2026-04-29T16:33:53 IST" name="LoginPageVerification" finished-at="2026-04-29T16:33:54 IST" duration-ms="38" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginPageVerification -->
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@1f2586d6]" started-at="2026-04-29T16:33:54 IST" name="login" data-provider="loginData" finished-at="2026-04-29T16:33:58 IST" duration-ms="4294" status="PASS">
+>>>>>>> 9ad98b32cd0b37cf31928a1e9ef27c10c24fb912
           <params>
             <param index="0">
               <value>
@@ -75,7 +117,11 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- login -->
+<<<<<<< HEAD
         <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@4c12331b]" started-at="2026-04-29T16:50:15 IST" name="login" data-provider="loginData" finished-at="2026-04-29T16:50:15 IST" duration-ms="495" status="PASS">
+=======
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@1f2586d6]" started-at="2026-04-29T16:33:58 IST" name="login" data-provider="loginData" finished-at="2026-04-29T16:33:58 IST" duration-ms="452" status="PASS">
+>>>>>>> 9ad98b32cd0b37cf31928a1e9ef27c10c24fb912
           <params>
             <param index="0">
               <value>
@@ -91,7 +137,11 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- login -->
+<<<<<<< HEAD
         <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@4c12331b]" started-at="2026-04-29T16:50:15 IST" name="login" data-provider="loginData" finished-at="2026-04-29T16:50:20 IST" duration-ms="4820" status="PASS">
+=======
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@1f2586d6]" started-at="2026-04-29T16:33:58 IST" name="login" data-provider="loginData" finished-at="2026-04-29T16:34:03 IST" duration-ms="4828" status="PASS">
+>>>>>>> 9ad98b32cd0b37cf31928a1e9ef27c10c24fb912
           <params>
             <param index="0">
               <value>
@@ -107,7 +157,11 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- login -->
+<<<<<<< HEAD
         <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@4c12331b]" started-at="2026-04-29T16:50:20 IST" name="login" data-provider="loginData" finished-at="2026-04-29T16:50:24 IST" duration-ms="4327" status="PASS">
+=======
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@1f2586d6]" started-at="2026-04-29T16:34:03 IST" name="login" data-provider="loginData" finished-at="2026-04-29T16:34:09 IST" duration-ms="5619" status="PASS">
+>>>>>>> 9ad98b32cd0b37cf31928a1e9ef27c10c24fb912
           <params>
             <param index="0">
               <value>
@@ -123,6 +177,7 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- login -->
+<<<<<<< HEAD
         <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginPageTest@4c12331b]" started-at="2026-04-29T16:50:24 IST" name="tearDown" finished-at="2026-04-29T16:50:32 IST" duration-ms="7498" status="PASS">
           <reporter-output>
           </reporter-output>
@@ -130,4 +185,9 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
       </class> <!-- tests.LoginPageTest -->
     </test> <!-- Test -->
   </suite> <!-- Suite -->
+=======
+      </class> <!-- tests.LoginPageTest -->
+    </test> <!-- Test -->
+  </suite> <!-- NilKamal Testing -->
+>>>>>>> 9ad98b32cd0b37cf31928a1e9ef27c10c24fb912
 </testng-results>

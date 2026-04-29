@@ -1,3 +1,7 @@
 target/
 test-output/
+<<<<<<< HEAD
 screenshots/
+=======
+excel_test_output/
+>>>>>>> 9ad98b32cd0b37cf31928a1e9ef27c10c24fb912

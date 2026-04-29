@@ -57,8 +57,15 @@ public class ConfigReader {
     	return properties.getProperty(homePageTitle);
     }
     
-    public static String getExcelFilePath() {
-    	return properties.getProperty("excelFilePath");
+    public static String getExcelFilePath(String readOrWrite) {
+    	if(readOrWrite.equals("read"))
+    		return properties.getProperty("excelFilePath");
+    	else
+    		return properties.getProperty("excelWriteFilePath");
+    }
+    
+    public static String getFilterSorter(String filter){
+        return properties.getProperty(filter);
     }
     
 }
