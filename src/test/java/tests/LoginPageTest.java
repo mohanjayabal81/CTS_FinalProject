@@ -16,6 +16,7 @@ public class LoginPageTest extends BaseTest {
 
 	private LoginPage lp;
 	private ExcelReadUtility excelRead;
+
 	@BeforeClass
 	public void basic_setup() throws IOException {
 		lp = new LoginPage(driver);
@@ -26,7 +27,7 @@ public class LoginPageTest extends BaseTest {
 			driver.get(url);
 		}
 	}
-
+	
 	@DataProvider(name = "loginData")
 	public String[][] getLoginData() throws IOException {
 		String[][] data = excelRead.getData();

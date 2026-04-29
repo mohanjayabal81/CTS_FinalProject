@@ -11,7 +11,7 @@ import org.openqa.selenium.edge.EdgeOptions;
 public class DriverFactory {
 
     public WebDriver initDriver(String browserName) {
-        WebDriver driver = null;
+        WebDriver driver = null ;
         System.out.println("Launching browser: " + browserName);
 
         if (browserName.equalsIgnoreCase("chrome")) {
@@ -26,6 +26,7 @@ public class DriverFactory {
             
             
             driver = new ChromeDriver(options);
+            driver.get("https://www.nilkamalfurniture.com/");
 
         } else if (browserName.equalsIgnoreCase("edge")) {
             

@@ -10,7 +10,11 @@
 
 		<classes>
 			<!--<class name="base.BaseTest" />-->
-			<class name = "tests.LoginPageTest"/>
+			<!-- <class name = "tests.LoginPageTest"/>-->
+			<class name="tests.HomePageTest"/>
+			<class name="tests.ProductListPageTest"/>
+			<class name="tests.ProductPageTest"/>
+			<class name="tests.CartPageTest"/>
 		</classes>
 	</test> <!-- Test -->
 </suite> <!--

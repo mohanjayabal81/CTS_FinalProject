@@ -7,19 +7,23 @@ import org.testng.annotations.AfterSuite;
 import org.testng.annotations.BeforeSuite;
 import org.testng.annotations.Listeners;
 
-import config.ConfigReader; 
+import config.ConfigReader;
+import pages.CartPage;
+import pages.HomePage;
+import pages.ProductListPage;
+import pages.ProductPage; 
 
 @Listeners(listeners.TestListerner.class)
 public class BaseTest extends BasePage {
     
-    protected WebDriver driver;
+    protected static WebDriver driver;
     
     // Page Objects Reference
-//    protected HomePage homePage;
+    protected HomePage homePage;
 //    protected LoginPage loginPage;
-//    protected ProductListPage plp;
-//    protected ProductPage pdp;
-//    protected CartPage cartPage;
+    protected ProductListPage plp;
+    protected ProductPage pdp;
+    protected CartPage cartPage;
 //    protected WishlistPage wishlistPage;
 //    protected CheckoutPage checkoutPage;
 
@@ -34,7 +38,7 @@ public class BaseTest extends BasePage {
           String browserName = ConfigReader.getBrowserName("browser");
         
         // Initialize driver via BasePage logic
-        this.driver = setupDriver(browserName); 
+        BaseTest.driver = setupDriver(browserName); 
         
         int timeout = Integer.parseInt(ConfigReader.getTimeout("timeout"));
         driver.manage().deleteAllCookies();
@@ -44,10 +48,10 @@ public class BaseTest extends BasePage {
         driver.manage().window().maximize();
         
         // Initialize Page Objects
-//        initializePages();
+        initializePages();
     }
 //
-//    private void initializePages() {
+    private void initializePages() {
 //        homePage = new HomePage(driver);
 //        loginPage = new LoginPage(driver);
 //        plp = new ProductListPage(driver);
@@ -55,7 +59,7 @@ public class BaseTest extends BasePage {
 //        wishlistPage = new WishlistPage(driver);
 //        cartPage = new CartPage(driver);
 //        checkoutPage = new CheckoutPage(driver);
-//    }
+    }
 
     @AfterSuite
     public void tearDown() {

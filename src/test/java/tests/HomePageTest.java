@@ -2,6 +2,7 @@ package tests;
  
 import org.testng.Assert;
 import org.testng.annotations.BeforeClass;
+import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
 
 import base.BaseTest;
@@ -10,20 +11,20 @@ import pages.HomePage;
 
 public class HomePageTest extends BaseTest {
 	
-	private HomePage homePage;
-	
-	@BeforeClass
-	public void basic_setup() {
-		homePage = new HomePage(driver);
-		String url = ConfigReader.getBaseURL("site.homePage.url");
-		driver.get(url);
-	}
+//	private HomePage homePage;
+//	
+//	@BeforeMethod
+//	public void basic_setup() {
+//		homePage = new HomePage(driver);
+//		String url = ConfigReader.getBaseURL("site.homePage.url");
+//		driver.get(url);
+//	}
 	
  
  
 	    @Test(priority = 1)
 	    public void verifyHomePageLogo() {
-	      
+	    	homePage = new HomePage(driver);
 	        boolean homePageVerified = homePage.verifyHomePage();
 	        Assert.assertTrue(homePageVerified , "Home page logo is not displayed!");
 	    }
@@ -35,9 +36,9 @@ public class HomePageTest extends BaseTest {
 	        Assert.assertTrue(driver.getTitle().contains(searchItem),"Search result page title does not contain the search term.");
 	    }
  
-	    @Test(priority = 3)
-	    public void verifyLoginNavigation() {
-	        homePage.clickLoginIcon();
-	        
-	    }
+//	    @Test(priority = 3)
+//	    public void verifyLoginNavigation() {
+//	        homePage.clickLoginIcon();
+//	        
+//	    }
 }

@@ -61,4 +61,8 @@ public class ConfigReader {
     	return properties.getProperty("excelFilePath");
     }
     
+    public static String getFilterSorter(String filter){
+        return properties.getProperty(filter);
+    }
+    
 }
