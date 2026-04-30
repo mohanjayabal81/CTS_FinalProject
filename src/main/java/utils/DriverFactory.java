@@ -13,7 +13,7 @@ import org.openqa.selenium.firefox.FirefoxOptions;
 public class DriverFactory {
 
     public WebDriver initDriver(String browserName) {
-        WebDriver driver = null;
+        WebDriver driver = null ;
         System.out.println("Launching browser: " + browserName);
 
         if (browserName.equalsIgnoreCase("chrome")) {
