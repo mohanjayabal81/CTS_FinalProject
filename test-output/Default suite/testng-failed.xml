@@ -3,22 +3,14 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="tests.CartPageTest">
+      <class name="tests.ScenarioTest">
         <methods>
           <include name="setUp"/>
-<<<<<<< HEAD
-          <include name="clickCheckOut"/>
-          <include name="tearDown"/>
-          <include name="verifyProductCount"/>
-          <include name="verifyCartPage"/>
-          <include name="PriceValidation"/>
-=======
-          <include name="LoginPageVerification"/>
           <include name="tearDown"/>
           <include name="basic_setup"/>
->>>>>>> master
+          <include name="authorizationScenerio"/>
         </methods>
-      </class> <!-- tests.CartPageTest -->
+      </class> <!-- tests.ScenarioTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

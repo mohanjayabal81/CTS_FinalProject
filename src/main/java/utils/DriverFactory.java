@@ -28,7 +28,6 @@ public class DriverFactory {
             
             
             driver = new ChromeDriver(options);
-            driver.get("https://www.nilkamalfurniture.com/");
 
         } else if (browserName.equalsIgnoreCase("edge")) {
             

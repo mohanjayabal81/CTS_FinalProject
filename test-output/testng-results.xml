@@ -1,107 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-04-29T16:33:43 IST" name="NilKamal Testing" finished-at="2026-04-29T16:34:09 IST" duration-ms="25848">
+  <suite started-at="2026-04-30T15:00:30 IST" name="Default suite" finished-at="2026-04-30T15:01:28 IST" duration-ms="58561">
     <groups>
     </groups>
-    <test started-at="2026-04-29T16:33:43 IST" name="Test" finished-at="2026-04-29T16:34:09 IST" duration-ms="25848">
-      <class name="tests.HomePageTest">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.HomePageTest@6150c3ec]" started-at="2026-04-29T16:33:34 IST" name="setUp" finished-at="2026-04-29T16:33:43 IST" duration-ms="8642" status="PASS">
+    <test started-at="2026-04-30T15:00:30 IST" name="Default test" finished-at="2026-04-30T15:01:28 IST" duration-ms="58561">
+      <class name="tests.ScenarioTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.ScenarioTest@40a4337a]" started-at="2026-04-30T15:00:24 IST" name="setUp" finished-at="2026-04-30T15:00:30 IST" duration-ms="5646" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="basic_setup()[pri:0, instance:tests.HomePageTest@6150c3ec]" started-at="2026-04-29T16:33:45 IST" name="basic_setup" finished-at="2026-04-29T16:33:47 IST" duration-ms="2105" status="PASS">
+        <test-method is-config="true" signature="basic_setup()[pri:0, instance:tests.ScenarioTest@40a4337a]" started-at="2026-04-30T15:00:32 IST" name="basic_setup" finished-at="2026-04-30T15:00:39 IST" duration-ms="6448" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- basic_setup -->
-        <test-method signature="verifyHomePageLogo()[pri:1, instance:tests.HomePageTest@6150c3ec]" started-at="2026-04-29T16:33:47 IST" name="verifyHomePageLogo" finished-at="2026-04-29T16:33:47 IST" duration-ms="136" status="PASS">
+        <test-method signature="authorizationScenerio()[pri:0, instance:tests.ScenarioTest@40a4337a]" started-at="2026-04-30T15:00:39 IST" name="authorizationScenerio" finished-at="2026-04-30T15:01:28 IST" duration-ms="48927" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- verifyHomePageLogo -->
-        <test-method signature="verifySearchFunctionality()[pri:2, instance:tests.HomePageTest@6150c3ec]" started-at="2026-04-29T16:33:47 IST" name="verifySearchFunctionality" finished-at="2026-04-29T16:33:50 IST" duration-ms="2890" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifySearchFunctionality -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.HomePageTest@6150c3ec]" started-at="2026-04-29T16:34:09 IST" name="tearDown" finished-at="2026-04-29T16:34:16 IST" duration-ms="7283" status="PASS">
+        </test-method> <!-- authorizationScenerio -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ScenarioTest@40a4337a]" started-at="2026-04-30T15:01:28 IST" name="tearDown" finished-at="2026-04-30T15:01:37 IST" duration-ms="8616" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-      </class> <!-- tests.HomePageTest -->
-      <class name="tests.LoginPageTest">
-        <test-method is-config="true" signature="basic_setup()[pri:0, instance:tests.LoginPageTest@1f2586d6]" started-at="2026-04-29T16:33:50 IST" name="basic_setup" finished-at="2026-04-29T16:33:53 IST" duration-ms="3166" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- basic_setup -->
-        <test-method signature="LoginPageVerification()[pri:0, instance:tests.LoginPageTest@1f2586d6]" started-at="2026-04-29T16:33:53 IST" name="LoginPageVerification" finished-at="2026-04-29T16:33:54 IST" duration-ms="38" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- LoginPageVerification -->
-        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@1f2586d6]" started-at="2026-04-29T16:33:54 IST" name="login" data-provider="loginData" finished-at="2026-04-29T16:33:58 IST" duration-ms="4294" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[abc@yahho.com]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[thisisthepassword]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- login -->
-        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@1f2586d6]" started-at="2026-04-29T16:33:58 IST" name="login" data-provider="loginData" finished-at="2026-04-29T16:33:58 IST" duration-ms="452" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[wrongusername]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[Asdf@123]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- login -->
-        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@1f2586d6]" started-at="2026-04-29T16:33:58 IST" name="login" data-provider="loginData" finished-at="2026-04-29T16:34:03 IST" duration-ms="4828" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[prabhatsingh27112001@gmail.com]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[Wrongpassword]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- login -->
-        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@1f2586d6]" started-at="2026-04-29T16:34:03 IST" name="login" data-provider="loginData" finished-at="2026-04-29T16:34:09 IST" duration-ms="5619" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[prabhatsingh27112001@gmail.com]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[Asdf@123]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- login -->
-      </class> <!-- tests.LoginPageTest -->
-    </test> <!-- Test -->
-  </suite> <!-- NilKamal Testing -->
+      </class> <!-- tests.ScenarioTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
 </testng-results>
