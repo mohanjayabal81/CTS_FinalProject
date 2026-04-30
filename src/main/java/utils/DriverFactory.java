@@ -22,6 +22,7 @@ public class DriverFactory {
             
             // Your required stealth/disable settings
 //            options.addArguments("--remote-allow-origins=*");
+//            options.addArguments("--incognito");
             options.addArguments("--disable-extensions");
             options.addArguments("--disable-notifications");
             options.addArguments("--disable-blink-features=AutomationControlled");

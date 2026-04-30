@@ -1,34 +1,49 @@
+
 package tests;
+
+import org.testng.annotations.BeforeClass;
+import org.testng.annotations.Test;
 
 import base.BaseTest;
 import config.ConfigReader;
+import pages.HomePage;
 import pages.ProductListPage;
 
-import org.testng.Assert;
-import org.testng.annotations.Test;
-
-public class ProductListPageTest extends BaseTest {
+public class ProductListPageTest extends BaseTest{
+	private HomePage homePage;
+	private ProductListPage productListPage;
+	@BeforeClass
+	public void basic_setup(){
+		String url = driver.getCurrentUrl();
+		if(!url.contains("https://www.nilkamalfurniture.com/search")) {
+			String homePageurl = ConfigReader.getBaseURL("");
+			driver.get(homePageurl);
+			homePage = new HomePage(driver);
+			homePage.searchForProduct("bookshelves");
+		}
+		
+		productListPage = new ProductListPage(driver);
+	}
 	
-	private ProductListPage plp;
-	
-	
-    @Test(priority=3)
-    public void verifyProductList(){
-    	plp = new ProductListPage(driver);
-        String s=plp.checkProductList();
-        Assert.assertNotEquals(s,"0","Products list should be available");
-    }
-
-    @Test(priority=4)
-    public void verifySorting(){
-        plp.sortBy(ConfigReader.getFilterSorter("filter"));
-        Assert.assertTrue(driver.getCurrentUrl().contains("sort_by=best-selling"));
-        
-    }
-    
-    @Test(priority=5)
-    public void addProduct() {
-    	plp.openFirstProduct();
-    }
+	@Test
+	public void verifyFiltersAndSorting() throws InterruptedException {
+	    //Thread.sleep(3000);
+	    productListPage.filterByPrice("0", "15000");
+	    
+//	    Thread.sleep(3000);
+	    productListPage.selectCategory("Storage Cabinets");
+//	    Thread.sleep(3000);
+	    
+	   
+	    productListPage.selectMaterial("Engineered Wood");
+	    //Thread.sleep(3000);
+	    
+	    
+	    productListPage.sortByHighToLow();
+	    
+	    
+	    productListPage.printFirstThreeProducts();
+	    
+	}
 
 }

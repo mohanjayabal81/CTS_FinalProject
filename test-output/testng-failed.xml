@@ -16,13 +16,27 @@
 >>>>>>> 9ad98b32cd0b37cf31928a1e9ef27c10c24fb912
 >>>>>>> c6240372c195a1dd45f13a130502799566c09907
     <classes>
+<<<<<<< HEAD
+<<<<<<< HEAD
+      <class name="tests.ProductListPageTest">
+=======
+      <class name="tests.CartPageTest">
+>>>>>>> origin
+=======
       <class name="tests.ScenarioTest">
+>>>>>>> 45f2accf62eab1ff9eefd0deae8907416609ff5e
         <methods>
           <include name="setUp"/>
           <include name="tearDown"/>
           <include name="basic_setup"/>
 <<<<<<< HEAD
+<<<<<<< HEAD
+          <include name="verifyFiltersAndSorting"/>
+        </methods>
+      </class> <!-- tests.ProductListPageTest -->
+=======
           <include name="authorizationScenerio"/>
+>>>>>>> 45f2accf62eab1ff9eefd0deae8907416609ff5e
 =======
 <<<<<<< HEAD
 =======
@@ -30,7 +44,12 @@
 >>>>>>> 9ad98b32cd0b37cf31928a1e9ef27c10c24fb912
 >>>>>>> c6240372c195a1dd45f13a130502799566c09907
         </methods>
+<<<<<<< HEAD
+      </class> <!-- tests.CartPageTest -->
+>>>>>>> origin
+=======
       </class> <!-- tests.ScenarioTest -->
+>>>>>>> 45f2accf62eab1ff9eefd0deae8907416609ff5e
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

@@ -10,6 +10,11 @@
 
 		<classes>
 			<!--<class name="base.BaseTest" />-->
+<<<<<<< HEAD
+			<!--<class name = "tests.LoginPageTest"/>-->
+			<class name = "tests.HomePageTest"/>
+			<class name = "tests.ProductListPageTest"/>
+=======
 			<class name="tests.HomePageTest"/>
 			<!--<class name = "tests.LoginPageTest"/>-->
 
@@ -20,6 +25,7 @@
 			<class name="tests.CartPageTest"/>
 			<!--<class name="tests.CheckoutPageTest"/> -->
 
+>>>>>>> origin
 		</classes>
 	</test> <!-- Test -->
 </suite> <!--

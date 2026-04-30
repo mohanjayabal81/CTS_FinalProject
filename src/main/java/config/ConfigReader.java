@@ -31,7 +31,7 @@ public class ConfigReader {
     
     //base url
     public static String getBaseURL(String baseURL) {
-    	return properties.getProperty(baseURL);
+    	return properties.getProperty("site.homePage.url");
     	
     }
     
