@@ -26,8 +26,7 @@ public class BaseTest extends BasePage {
 //        if (browserName == null || browserName.isEmpty()) {
 //            browserName = ConfigReader.getBrowserName("browser");
 //        }
-          String browserName = ConfigReader.getBrowserName("browser");
-        
+        String browserName = ConfigReader.getBrowserName("browser");
         // Initialize driver via BasePage logic
         BaseTest.driver = setupDriver(browserName); 
         
