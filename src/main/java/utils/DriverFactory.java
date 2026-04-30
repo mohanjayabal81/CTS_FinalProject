@@ -25,7 +25,9 @@ public class DriverFactory {
             options.addArguments("--disable-extensions");
             options.addArguments("--disable-notifications");
             options.addArguments("--disable-blink-features=AutomationControlled");
-            
+            String userAgent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 " +
+                    "(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36";
+            options.addArguments("user-agent=" + userAgent);
             
             driver = new ChromeDriver(options);
 
