@@ -41,7 +41,7 @@ public class TestListener implements ITestListener {
     @Override
     public void onTestFailure(ITestResult result) {
     	Object testClass = result.getInstance();
-        WebDriver driver = ((BaseTest) testClass);
+        WebDriver driver = ((BaseTest) testClass).getDriver();
 
 
             if (driver != null) {

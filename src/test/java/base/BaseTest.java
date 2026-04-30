@@ -38,7 +38,10 @@ public class BaseTest extends BasePage {
 //        driver.get("https://www.nilkamalfurniture.com/");
         
     }
-
+    
+    public WebDriver getDriver(){
+    	return driver;
+    }
 
 
     @AfterSuite
