@@ -12,8 +12,7 @@ import config.ConfigReader;
 @Listeners(listeners.TestListener.class)
 public class BaseTest extends BasePage {
     
-    protected WebDriver driver;
-    
+    protected static WebDriver driver;
 
 //    @Parameters({"browser"})
     @BeforeSuite
@@ -23,18 +22,16 @@ public class BaseTest extends BasePage {
 //        if (browserName == null || browserName.isEmpty()) {
 //            browserName = ConfigReader.getBrowserName("browser");
 //        }
-          String browserName = ConfigReader.getBrowserName("browser");
-        
+        String browserName = ConfigReader.getBrowserName("browser");
         // Initialize driver via BasePage logic
-        this.driver = setupDriver(browserName); 
+        BaseTest.driver = setupDriver(browserName); 
         
         int timeout = Integer.parseInt(ConfigReader.getTimeout("timeout"));
         driver.manage().deleteAllCookies();
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(timeout));
         driver.manage().timeouts().pageLoadTimeout(Duration.ofSeconds(timeout));
-        
         driver.manage().window().maximize();
-        
+
     }
 
     @AfterSuite

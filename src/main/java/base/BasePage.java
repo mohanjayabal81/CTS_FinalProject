@@ -5,7 +5,7 @@ import org.openqa.selenium.WebDriver;
 import utils.DriverFactory;
 
 public class BasePage {
-    public WebDriver driver;
+    public static WebDriver driver;
 
     
     public WebDriver setupDriver(String browserName) {

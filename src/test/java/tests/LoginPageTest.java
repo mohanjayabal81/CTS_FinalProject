@@ -26,7 +26,7 @@ public class LoginPageTest extends BaseTest {
 			driver.get(url);
 		}
 	}
-
+	
 	@DataProvider(name = "loginData")
 	public String[][] getLoginData() throws IOException {
 		String[][] data = excelRead.getData();

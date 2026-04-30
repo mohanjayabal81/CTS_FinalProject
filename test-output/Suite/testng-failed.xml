@@ -7,14 +7,13 @@
   <test thread-count="5" name="Test(failed)">
     <parameter name="browser" value="chrome"/>
     <classes>
-      <class name="tests.LoginPageTest">
+      <class name="tests.CartPageTest">
         <methods>
           <include name="setUp"/>
           <include name="tearDown"/>
-          <include name="basic_setup"/>
-          <include name="login" invocation-numbers="0"/>
+          <include name="PriceValidation"/>
         </methods>
-      </class> <!-- tests.LoginPageTest -->
+      </class> <!-- tests.CartPageTest -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->
