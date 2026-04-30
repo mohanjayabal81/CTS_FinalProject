@@ -9,33 +9,62 @@ import org.apache.commons.io.FileUtils;
 import org.openqa.selenium.OutputType;
 import org.openqa.selenium.TakesScreenshot;
 import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
 
 public class ScreenshotUtils {
 
-    private static String getTimeStamp() {
-        return new SimpleDateFormat("yyyyMMdd_HHmmss").format(new Date());
-    }
-
-    public static void takeScreenshot(WebDriver driver, String screenshotName) {
-        if (driver == null) {
-            System.out.println("Driver is null. Screenshot cannot be taken.");
-            return;
-        }
-
- 
-        TakesScreenshot ts = (TakesScreenshot) driver;
-        File src = ts.getScreenshotAs(OutputType.FILE);
+	private static final String SCREENSHOT_DIR = "screenshots";
 
 
-        String destPath = System.getProperty("user.dir")
-                + "/screenshots/" + screenshotName + "_" + getTimeStamp() + ".png";
+	private static String getTimestamp() {
+		return new SimpleDateFormat("yyyy-MM-dd_HH-mm-ss").format(new Date());
+	}
 
-        String filePath = System.getProperty("user.dir")+ "/screenshots/"+ screenshotName + "_" + timestamp + ".png";
-        try {
-           
-            FileUtils.copyFile(src, new File(destPath));
-        } catch (IOException e) {
-            e.printStackTrace();
-        }
-    }
+	private static String sanitizeFileName(String name) {
+		return name.replaceAll("[^a-zA-Z0-9-_]", "_");
+	}
+	
+	private static File getScreenshotDir() {
+		File dir = new File(SCREENSHOT_DIR);
+		if (dir.exists()) {
+			dir.mkdirs();
+		}
+
+		return dir;
+	}
+
+	public static String takeScreenshot(WebDriver driver, String screenshotName) {
+		try {
+			File dir = getScreenshotDir();
+			String timestamp = getTimestamp();
+            String safeName = sanitizeFileName(screenshotName);
+
+			File source = ((TakesScreenshot) driver).getScreenshotAs(OutputType.FILE);
+
+			File destination = new File(dir, safeName + "_" + timestamp + ".png");
+
+			FileUtils.copyFile(source, destination);
+			return destination.getAbsolutePath();
+
+		} catch (Exception e) {
+			throw new RuntimeException("Screenshot capture failed", e);
+		}
+	}
+
+	public static String takeElementScreenshot(WebElement element, String screenshotName) {
+		try {
+			File dir = getScreenshotDir();
+			String timestamp = getTimestamp();
+			String safeName = sanitizeFileName(screenshotName);
+
+			File source = element.getScreenshotAs(OutputType.FILE);
+			File destination = new File(dir, safeName + "_" + timestamp + ".png");
+
+			FileUtils.copyFile(source, destination);
+			return destination.getAbsolutePath();
+
+		} catch (IOException e) {
+			throw new RuntimeException("Element screenshot failed", e);
+		}
+	}
 }
