@@ -15,8 +15,7 @@ public class ScreenshotUtils {
 
 	private static final String SCREENSHOT_DIR = "screenshots";
 
-	private ScreenshotUtils() {
-	}
+
 
 	private static String getTimestamp() {
 		return new SimpleDateFormat("yyyy-MM-dd_HH-mm-ss").format(new Date());
@@ -25,20 +24,7 @@ public class ScreenshotUtils {
 	private static String sanitizeFileName(String name) {
 		return name.replaceAll("[^a-zA-Z0-9-_]", "_");
 	}
-
-	public static void prepareScreenshotDirectory() {
-		File dir = new File(SCREENSHOT_DIR);
-
-		try {
-			if (dir.exists()) {
-				FileUtils.deleteDirectory(dir); //delete old screenshots
-			}
-			dir.mkdirs(); //fresh folder
-		} catch (IOException e) {
-			throw new RuntimeException("Failed to prepare screenshots directory", e);
-		}
-	}
-
+	
 	private static File getScreenshotDir() {
 		File dir = new File(SCREENSHOT_DIR);
 		if (dir.exists()) {
@@ -82,9 +68,4 @@ public class ScreenshotUtils {
 			throw new RuntimeException("Element screenshot failed", e);
 		}
 	}
-
-	public static String takeScreenshotBase64(WebDriver driver) {
-		return ((TakesScreenshot) driver).getScreenshotAs(OutputType.BASE64);
-	}
-
 }
