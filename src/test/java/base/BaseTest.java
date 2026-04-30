@@ -12,16 +12,7 @@ import config.ConfigReader;
 @Listeners(listeners.TestListerner.class)
 public class BaseTest extends BasePage {
     
-    protected WebDriver driver;
-    
-    // Page Objects Reference
-//    protected HomePage homePage;
-//    protected LoginPage loginPage;
-//    protected ProductListPage plp;
-//    protected ProductPage pdp;
-//    protected CartPage cartPage;
-//    protected WishlistPage wishlistPage;
-//    protected CheckoutPage checkoutPage;
+    protected static WebDriver driver;
 
 //    @Parameters({"browser"})
     @BeforeSuite
@@ -34,7 +25,7 @@ public class BaseTest extends BasePage {
           String browserName = ConfigReader.getBrowserName("browser");
         
         // Initialize driver via BasePage logic
-        this.driver = setupDriver(browserName); 
+        BaseTest.driver = setupDriver(browserName); 
         
         int timeout = Integer.parseInt(ConfigReader.getTimeout("timeout"));
         driver.manage().deleteAllCookies();
@@ -42,20 +33,10 @@ public class BaseTest extends BasePage {
         driver.manage().timeouts().pageLoadTimeout(Duration.ofSeconds(timeout));
         
         driver.manage().window().maximize();
+//        driver.get("https://www.nilkamalfurniture.com/");
         
-        // Initialize Page Objects
-//        initializePages();
     }
-//
-//    private void initializePages() {
-//        homePage = new HomePage(driver);
-//        loginPage = new LoginPage(driver);
-//        plp = new ProductListPage(driver);
-//        pdp = new ProductPage(driver);
-//        wishlistPage = new WishlistPage(driver);
-//        cartPage = new CartPage(driver);
-//        checkoutPage = new CheckoutPage(driver);
-//    }
+
 
     @AfterSuite
     public void tearDown() {
