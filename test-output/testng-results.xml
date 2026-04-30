@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<<<<<<< HEAD
 <testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
@@ -93,4 +94,79 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
       </class> <!-- tests.ProductListPageTest -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
+=======
+<testng-results ignored="0" total="11" passed="11" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-29T17:15:31 IST" name="NilKamal Testing" finished-at="2026-04-29T17:15:56 IST" duration-ms="24599">
+    <groups>
+    </groups>
+    <test started-at="2026-04-29T17:15:31 IST" name="Test" finished-at="2026-04-29T17:15:56 IST" duration-ms="24599">
+      <class name="tests.CartPageTest">
+        <test-method signature="verifyCartPage()[pri:8, instance:tests.CartPageTest@6a6cb05c]" started-at="2026-04-29T17:15:47 IST" name="verifyCartPage" finished-at="2026-04-29T17:15:48 IST" duration-ms="300" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCartPage -->
+        <test-method signature="verifyProductCount()[pri:9, instance:tests.CartPageTest@6a6cb05c]" started-at="2026-04-29T17:15:48 IST" name="verifyProductCount" finished-at="2026-04-29T17:15:48 IST" duration-ms="80" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductCount -->
+        <test-method signature="PriceValidation()[pri:10, instance:tests.CartPageTest@6a6cb05c]" started-at="2026-04-29T17:15:48 IST" name="PriceValidation" finished-at="2026-04-29T17:15:48 IST" duration-ms="99" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- PriceValidation -->
+        <test-method signature="clickCheckOut()[pri:11, instance:tests.CartPageTest@6a6cb05c]" started-at="2026-04-29T17:15:48 IST" name="clickCheckOut" finished-at="2026-04-29T17:15:56 IST" duration-ms="7941" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickCheckOut -->
+      </class> <!-- tests.CartPageTest -->
+      <class name="tests.HomePageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.HomePageTest@36ebc363]" started-at="2026-04-29T17:15:23 IST" name="setUp" finished-at="2026-04-29T17:15:31 IST" duration-ms="7978" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="basic_setup()[pri:0, instance:tests.HomePageTest@36ebc363]" started-at="2026-04-29T17:15:33 IST" name="basic_setup" finished-at="2026-04-29T17:15:35 IST" duration-ms="2605" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- basic_setup -->
+        <test-method signature="verifyHomePageLogo()[pri:1, instance:tests.HomePageTest@36ebc363]" started-at="2026-04-29T17:15:35 IST" name="verifyHomePageLogo" finished-at="2026-04-29T17:15:36 IST" duration-ms="185" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHomePageLogo -->
+        <test-method signature="verifySearchFunctionality()[pri:2, instance:tests.HomePageTest@36ebc363]" started-at="2026-04-29T17:15:36 IST" name="verifySearchFunctionality" finished-at="2026-04-29T17:15:39 IST" duration-ms="3310" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySearchFunctionality -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.HomePageTest@36ebc363]" started-at="2026-04-29T17:15:56 IST" name="tearDown" finished-at="2026-04-29T17:16:04 IST" duration-ms="7920" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.HomePageTest -->
+      <class name="tests.ProductListPageTest">
+        <test-method signature="verifyProductList()[pri:3, instance:tests.ProductListPageTest@43bc63a3]" started-at="2026-04-29T17:15:39 IST" name="verifyProductList" finished-at="2026-04-29T17:15:39 IST" duration-ms="103" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductList -->
+        <test-method signature="verifySorting()[pri:4, instance:tests.ProductListPageTest@43bc63a3]" started-at="2026-04-29T17:15:40 IST" name="verifySorting" finished-at="2026-04-29T17:15:40 IST" duration-ms="328" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySorting -->
+        <test-method signature="addProduct()[pri:5, instance:tests.ProductListPageTest@43bc63a3]" started-at="2026-04-29T17:15:40 IST" name="addProduct" finished-at="2026-04-29T17:15:43 IST" duration-ms="3180" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProduct -->
+      </class> <!-- tests.ProductListPageTest -->
+      <class name="tests.ProductPageTest">
+        <test-method signature="verifyProductPage()[pri:6, instance:tests.ProductPageTest@702657cc]" started-at="2026-04-29T17:15:43 IST" name="verifyProductPage" finished-at="2026-04-29T17:15:43 IST" duration-ms="89" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductPage -->
+        <test-method signature="verifyAddToCart()[pri:7, instance:tests.ProductPageTest@702657cc]" started-at="2026-04-29T17:15:43 IST" name="verifyAddToCart" finished-at="2026-04-29T17:15:47 IST" duration-ms="4074" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAddToCart -->
+      </class> <!-- tests.ProductPageTest -->
+    </test> <!-- Test -->
+  </suite> <!-- NilKamal Testing -->
+>>>>>>> origin
 </testng-results>

@@ -1,0 +1,64 @@
+package listeners;
+
+import java.io.IOException;
+
+import org.openqa.selenium.WebDriver;
+import org.testng.ITestContext;
+import org.testng.ITestListener;
+import org.testng.ITestResult;
+
+import base.BaseTest;
+import utils.ExcelUtility;
+import utils.ScreenshotUtils;
+
+public class TestListener implements ITestListener {
+
+    private ExcelUtility ex;
+
+    @Override
+    public void onStart(ITestContext context) {
+        try {
+            ex = new ExcelUtility();
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
+    }
+
+    private void write(String testName, String status) {
+        try {
+            ex.write(testName, status);
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
+    }
+
+    @Override
+    public void onTestSuccess(ITestResult result) {
+        System.out.println("test pass:- " + result.getName());
+        write(result.getName(), "PASS");
+    }
+
+    @Override
+    public void onTestFailure(ITestResult result) {
+    	Object testClass = result.getInstance();
+        WebDriver driver = ((BaseTest) testClass);
+
+
+            if (driver != null) {
+                ScreenshotUtils.takeScreenshot(driver, result.getName());
+                System.out.println("Screenshot captured for failed test: " + result.getName());
+            } else {
+                System.out.println("Driver is null. Screenshot not captured.");
+            }
+        write(result.getName(), "FAIL");
+    }
+
+    @Override
+    public void onFinish(ITestContext context) {
+        try {
+            ex.closeExcelFile();
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
+    }
+}

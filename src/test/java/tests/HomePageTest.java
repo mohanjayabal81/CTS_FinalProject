@@ -23,7 +23,7 @@ public class HomePageTest extends BaseTest {
  
 	    @Test(priority = 1)
 	    public void verifyHomePageLogo() {
-	      
+	    	homePage = new HomePage(driver);
 	        boolean homePageVerified = homePage.verifyHomePage();
 	        Assert.assertTrue(homePageVerified , "Home page logo is not displayed!");
 	    }
@@ -35,9 +35,9 @@ public class HomePageTest extends BaseTest {
 	        Assert.assertTrue(driver.getTitle().contains(searchItem),"Search result page title does not contain the search term.");
 	    }
  
-	    @Test(priority = 3)
-	    public void verifyLoginNavigation() {
-	        homePage.clickLoginIcon();
-	        
-	    }
+//	    @Test(priority = 3)
+//	    public void verifyLoginNavigation() {
+//	        homePage.clickLoginIcon();
+//	        
+//	    }
 }

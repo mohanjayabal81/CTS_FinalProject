@@ -10,16 +10,16 @@ import org.testng.annotations.Test;
 import base.BaseTest;
 import config.ConfigReader;
 import pages.LoginPage;
-import utils.ExcelReadUtility;
+import utils.ExcelUtility;
 
 public class LoginPageTest extends BaseTest {
 
 	private LoginPage lp;
-	private ExcelReadUtility excelRead;
+	private ExcelUtility excelRead;
 	@BeforeClass
 	public void basic_setup() throws IOException {
 		lp = new LoginPage(driver);
-		excelRead = new ExcelReadUtility("LoginData");
+		excelRead = new ExcelUtility("LoginData");
 		String currUrl = driver.getCurrentUrl();
 		if (!currUrl.contains("login")) {
 			String url = ConfigReader.getLoginPageURL("site.loginPage.url");

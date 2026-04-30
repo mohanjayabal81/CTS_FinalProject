@@ -1,18 +1,15 @@
 package pages;
 
-import java.time.Duration;
-
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
-import org.openqa.selenium.support.ui.WebDriverWait;
 
 import config.ConfigReader;
 
 public class LoginPage {
 	private WebDriver driver;
-	private WebDriverWait wait;
+//	private WebDriverWait wait;
 	public LoginPage(WebDriver driver){
 		this.driver = driver;
 		PageFactory.initElements(driver, this);
@@ -43,8 +40,9 @@ public class LoginPage {
 	
 	public void loginWithData(String email_address , String password) {
 
-		
+		email_area.clear();
 		email_area.sendKeys(email_address);
+		password_area.clear();
 		password_area.sendKeys(password);
 		loginBtn.click();
 		

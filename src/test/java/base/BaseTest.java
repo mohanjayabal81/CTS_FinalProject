@@ -9,7 +9,11 @@ import org.testng.annotations.Listeners;
 
 import config.ConfigReader; 
 
-@Listeners(listeners.TestListerner.class)
+
+//@Listeners(listeners.TestListerner.class)
+
+//@Listeners(listeners.TestListener.class)
+
 public class BaseTest extends BasePage {
     
     protected static WebDriver driver;
@@ -31,11 +35,11 @@ public class BaseTest extends BasePage {
         driver.manage().deleteAllCookies();
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(timeout));
         driver.manage().timeouts().pageLoadTimeout(Duration.ofSeconds(timeout));
-        
         driver.manage().window().maximize();
 //        driver.get("https://www.nilkamalfurniture.com/");
         
     }
+
 
 
     @AfterSuite
@@ -44,4 +48,6 @@ public class BaseTest extends BasePage {
             driver.quit();
         }
     }
+    
+    
 }

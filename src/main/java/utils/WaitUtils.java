@@ -76,6 +76,7 @@ public class WaitUtils {
         return getWait(driver, timeoutInSeconds)
                 .until(ExpectedConditions.visibilityOfElementLocated(locator));
     }
+    
 
     public static WebElement waitForClickability(WebDriver driver, By locator, int timeoutInSeconds) {
         return getWait(driver, timeoutInSeconds)
@@ -106,4 +107,16 @@ public class WaitUtils {
         return getWait(driver, timeoutInSeconds)
                 .until(ExpectedConditions.textToBePresentInElementLocated(locator, text));
     }
+    
+    public static WebElement waitForClickable(WebDriver driver,
+            By locator,
+            int timeout) {
+WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(timeout));
+return wait.until(ExpectedConditions.elementToBeClickable(locator));
+}
+
+	public static List<WebElement> waitForVisibilityOfElements(WebDriver driver, By locator, int timeout) {
+		return getWait(driver, timeout)
+                .until(ExpectedConditions.visibilityOfAllElementsLocatedBy(locator));
+	}
 }
