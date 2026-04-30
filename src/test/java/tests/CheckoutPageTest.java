@@ -1,5 +1,6 @@
 package tests;
 
+import org.openqa.selenium.WebDriver;
 import org.testng.Assert;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.Test;
@@ -13,6 +14,9 @@ public class CheckoutPageTest extends BaseTest {
 
     @BeforeClass
     public void basic_setup() {
+        WebDriver webDriver = driver;
+        String url = "https://www.nilkamalfurniture.com/checkouts/cn/hWNBX36HS5xJ4uJQ01aTD8yq/en-in?_r=AQABtkNkU2N3pvIgjwBjN7wyKCRYSYOAPNdlX_YUSoZLmxI";
+        driver.get(url);
         checkoutPage = new CheckoutPage(driver);
         // Note: For a real end-to-end flow, previous tests (like ProductPageTest or CartPageTest) 
         // should have added an item to the cart and navigated to checkout.

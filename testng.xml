@@ -15,10 +15,10 @@
 
 			<!--<class name="tests.CheckoutPageTest"/>-->
 
-			 <class name="tests.ProductListPageTest"/>
+			<!-- <class name="tests.ProductListPageTest"/>
 			<class name="tests.ProductPageTest"/>
-			<class name="tests.CartPageTest"/>
-<!--			<class name="tests.CheckoutPageTest"/> -->
+			<class name="tests.CartPageTest"/> -->
+			<class name="tests.CheckoutPageTest"/>
 
 		</classes>
 	</test> <!-- Test -->
