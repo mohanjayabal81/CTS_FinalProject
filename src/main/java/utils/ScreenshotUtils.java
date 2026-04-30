@@ -86,4 +86,5 @@ public class ScreenshotUtils {
 	public static String takeScreenshotBase64(WebDriver driver) {
 		return ((TakesScreenshot) driver).getScreenshotAs(OutputType.BASE64);
 	}
+
 }

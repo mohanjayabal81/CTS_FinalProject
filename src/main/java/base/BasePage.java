@@ -5,12 +5,10 @@ import org.openqa.selenium.WebDriver;
 import utils.DriverFactory;
 
 public class BasePage {
-    public static WebDriver driver;
 
     
     public WebDriver setupDriver(String browserName) {
-        DriverFactory df = new DriverFactory();
-        driver = df.initDriver(browserName);
-        return driver;
+        DriverFactory df = new DriverFactory(); 
+        return df.initDriver(browserName);
     }
 }

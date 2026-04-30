@@ -2,6 +2,7 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
+<<<<<<< HEAD
   <suite started-at="2026-04-30T15:00:30 IST" name="Default suite" finished-at="2026-04-30T15:01:28 IST" duration-ms="58561">
     <groups>
     </groups>
@@ -26,4 +27,108 @@
       </class> <!-- tests.ScenarioTest -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
+=======
+  <suite started-at="2026-04-29T17:05:36 IST" name="NilKamal Testing" finished-at="2026-04-29T17:06:02 IST" duration-ms="25685">
+    <groups>
+    </groups>
+    <test started-at="2026-04-29T17:05:36 IST" name="Test" finished-at="2026-04-29T17:06:02 IST" duration-ms="25685">
+      <class name="tests.HomePageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.HomePageTest@815b41f]" started-at="2026-04-29T17:05:23 IST" name="setUp" finished-at="2026-04-29T17:05:36 IST" duration-ms="13062" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="basic_setup()[pri:0, instance:tests.HomePageTest@815b41f]" started-at="2026-04-29T17:05:38 IST" name="basic_setup" finished-at="2026-04-29T17:05:40 IST" duration-ms="2057" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- basic_setup -->
+        <test-method signature="verifyHomePageLogo()[pri:1, instance:tests.HomePageTest@815b41f]" started-at="2026-04-29T17:05:40 IST" name="verifyHomePageLogo" finished-at="2026-04-29T17:05:40 IST" duration-ms="219" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHomePageLogo -->
+        <test-method signature="verifySearchFunctionality()[pri:2, instance:tests.HomePageTest@815b41f]" started-at="2026-04-29T17:05:41 IST" name="verifySearchFunctionality" finished-at="2026-04-29T17:05:44 IST" duration-ms="3184" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySearchFunctionality -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.HomePageTest@815b41f]" started-at="2026-04-29T17:06:02 IST" name="tearDown" finished-at="2026-04-29T17:06:09 IST" duration-ms="7319" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.HomePageTest -->
+      <class name="tests.LoginPageTest">
+        <test-method is-config="true" signature="basic_setup()[pri:0, instance:tests.LoginPageTest@dd05255]" started-at="2026-04-29T17:05:44 IST" name="basic_setup" finished-at="2026-04-29T17:05:47 IST" duration-ms="2859" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- basic_setup -->
+        <test-method signature="LoginPageVerification()[pri:0, instance:tests.LoginPageTest@dd05255]" started-at="2026-04-29T17:05:47 IST" name="LoginPageVerification" finished-at="2026-04-29T17:05:47 IST" duration-ms="44" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginPageVerification -->
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@dd05255]" started-at="2026-04-29T17:05:47 IST" name="login" data-provider="loginData" finished-at="2026-04-29T17:05:51 IST" duration-ms="4067" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[abc@yahho.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[thisisthepassword]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@dd05255]" started-at="2026-04-29T17:05:51 IST" name="login" data-provider="loginData" finished-at="2026-04-29T17:05:52 IST" duration-ms="611" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[wrongusername]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Asdf@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@dd05255]" started-at="2026-04-29T17:05:52 IST" name="login" data-provider="loginData" finished-at="2026-04-29T17:05:52 IST" duration-ms="427" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[prabhatsingh27112001@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Wrongpassword]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@dd05255]" started-at="2026-04-29T17:05:52 IST" name="login" data-provider="loginData" finished-at="2026-04-29T17:06:02 IST" duration-ms="9652" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[prabhatsingh27112001@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Asdf@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+      </class> <!-- tests.LoginPageTest -->
+    </test> <!-- Test -->
+  </suite> <!-- NilKamal Testing -->
+>>>>>>> c6240372c195a1dd45f13a130502799566c09907
 </testng-results>

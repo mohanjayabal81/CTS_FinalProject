@@ -2,11 +2,14 @@ package listeners;
 
 import java.io.IOException;
 
+import org.openqa.selenium.WebDriver;
 import org.testng.ITestContext;
 import org.testng.ITestListener;
 import org.testng.ITestResult;
 
+import base.BaseTest;
 import utils.ExcelUtility;
+import utils.ScreenshotUtils;
 
 public class TestListener implements ITestListener {
 
@@ -37,7 +40,16 @@ public class TestListener implements ITestListener {
 
     @Override
     public void onTestFailure(ITestResult result) {
-        System.out.println("test failed:- " + result.getName());
+    	Object testClass = result.getInstance();
+        WebDriver driver = ((BaseTest) testClass).getDriver();
+
+
+            if (driver != null) {
+                ScreenshotUtils.takeScreenshot(driver, result.getName());
+                System.out.println("Screenshot captured for failed test: " + result.getName());
+            } else {
+                System.out.println("Driver is null. Screenshot not captured.");
+            }
         write(result.getName(), "FAIL");
     }
 

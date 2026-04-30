@@ -1,14 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<<<<<<< HEAD
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
+=======
+<suite name="Failed suite [Suite]">
+  <listeners>
+    <listener class-name="listeners.TestListerner"/>
+  </listeners>
+  <test thread-count="5" name="Test(failed)">
+<<<<<<< HEAD
+    <parameter name="browser" value="firefox"/>
+=======
+    <parameter name="browser" value="chrome"/>
+>>>>>>> 9ad98b32cd0b37cf31928a1e9ef27c10c24fb912
+>>>>>>> c6240372c195a1dd45f13a130502799566c09907
     <classes>
       <class name="tests.ScenarioTest">
         <methods>
           <include name="setUp"/>
           <include name="tearDown"/>
           <include name="basic_setup"/>
+<<<<<<< HEAD
           <include name="authorizationScenerio"/>
+=======
+<<<<<<< HEAD
+=======
+>>>>>>> master
+>>>>>>> 9ad98b32cd0b37cf31928a1e9ef27c10c24fb912
+>>>>>>> c6240372c195a1dd45f13a130502799566c09907
         </methods>
       </class> <!-- tests.ScenarioTest -->
     </classes>

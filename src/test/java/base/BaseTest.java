@@ -9,7 +9,11 @@ import org.testng.annotations.Listeners;
 
 import config.ConfigReader; 
 
-@Listeners(listeners.TestListener.class)
+
+//@Listeners(listeners.TestListerner.class)
+
+//@Listeners(listeners.TestListener.class)
+
 public class BaseTest extends BasePage {
     
     protected static WebDriver driver;
@@ -33,6 +37,21 @@ public class BaseTest extends BasePage {
         driver.manage().window().maximize();
 
     }
+//
+//    private void initializePages() {
+//        homePage = new HomePage(driver);
+//        loginPage = new LoginPage(driver);
+//        plp = new ProductListPage(driver);
+//        pdp = new ProductPage(driver);
+//        wishlistPage = new WishlistPage(driver);
+//        cartPage = new CartPage(driver);
+//        checkoutPage = new CheckoutPage(driver);
+//    }
+    
+    public WebDriver getDriver() {
+    	return driver;
+    }
+
 
     @AfterSuite
     public void tearDown() {
@@ -40,4 +59,6 @@ public class BaseTest extends BasePage {
             driver.quit();
         }
     }
+    
+    
 }
