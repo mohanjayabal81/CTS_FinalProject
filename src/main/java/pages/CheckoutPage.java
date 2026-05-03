@@ -64,7 +64,7 @@ public class CheckoutPage {
 
             System.out.println(" Email entered: " + email);
         } else {
-            System.out.println(" User already logged in");
+            System.out.println("⚡ User already logged in");
         }
     }
 
@@ -72,48 +72,47 @@ public class CheckoutPage {
 
     public void selectCountry(String country) {
         wait.until(ExpectedConditions.visibilityOf(countryDropdown)).sendKeys(country);
-
     }
 
     public void enterFirstName(String name) {
-        WebElement ks = wait.until(ExpectedConditions.visibilityOf(firstNameInput));
-        ks.clear();ks.sendKeys(name);
+        WebElement el = wait.until(ExpectedConditions.visibilityOf(firstNameInput));
+        el.sendKeys(Keys.CONTROL + "a", Keys.DELETE);
+        el.sendKeys(name);
     }
 
     public void enterLastName(String name) {
-        WebElement ks =wait.until(ExpectedConditions.visibilityOf(lastNameInput));
-        ks.clear();
-        ks.sendKeys(name);
+        WebElement el = wait.until(ExpectedConditions.visibilityOf(lastNameInput));
+        el.sendKeys(Keys.CONTROL + "a", Keys.DELETE);
+        el.sendKeys(name);
     }
 
     public void enterAddress(String address) {
-        WebElement ks =  wait.until(ExpectedConditions.visibilityOf(addressInput));
-        ks.sendKeys(Keys.CONTROL + "a", Keys.DELETE);
-        ks.clear();
-        ks.sendKeys(address);
-
+        WebElement el = wait.until(ExpectedConditions.visibilityOf(addressInput));
+        el.sendKeys(Keys.CONTROL + "a", Keys.DELETE);
+        el.sendKeys(address);
+        el.sendKeys(Keys.TAB);
     }
 
     public void enterApartment(String apartment) {
         if (apartment != null && !apartment.isEmpty()) {
-            WebElement ks = wait.until(ExpectedConditions.visibilityOf(apartmentInput));
-            ks.clear();
-            ks.sendKeys(apartment);
+            WebElement el = wait.until(ExpectedConditions.visibilityOf(apartmentInput));
+            el.sendKeys(Keys.CONTROL + "a", Keys.DELETE);
+            el.sendKeys(apartment);
         }
     }
 
     public void enterCity(String city) {
-       WebElement ks =  wait.until(ExpectedConditions.visibilityOf(cityInput));
-       ks.clear();
-       ks.sendKeys(city);
+        WebElement el = wait.until(ExpectedConditions.visibilityOf(cityInput));
+        el.sendKeys(Keys.CONTROL + "a", Keys.DELETE);
+        el.sendKeys(city);
+        el.sendKeys(Keys.TAB);
     }
 
     public void selectState(String state) {
         wait.until(ExpectedConditions.visibilityOf(stateDropdown)).sendKeys(state);
-
     }
 
-    // ========= PIN (FAST RETRY) =========
+    // ========= PIN =========
 
     public boolean enterPincodeWithRetry(String... pincodes) {
 
@@ -123,18 +122,25 @@ public class CheckoutPage {
 
         for (String code : pincodes) {
             try {
+                pin.click();
                 pin.sendKeys(Keys.CONTROL + "a", Keys.DELETE);
+
+                Thread.sleep(100);
+
                 pin.sendKeys(code);
                 pin.sendKeys(Keys.TAB);
 
-                Thread.sleep(300);
+                Thread.sleep(200);
 
+                String value = pin.getAttribute("value");
                 String invalid = pin.getAttribute("aria-invalid");
 
-                System.out.println("PIN: " + code + " | status=" + invalid);
+                System.out.println(" PIN: " + code + " | field=" + value + " | status=" + invalid);
+
+                if (!value.equals(code)) continue;
 
                 if (invalid == null || invalid.equals("false")) {
-                    System.out.println("PIN VALID: " + code);
+                    System.out.println(" PIN VALID: " + code);
                     return true;
                 }
 
@@ -143,11 +149,11 @@ public class CheckoutPage {
             }
         }
 
-        System.out.println(" No valid PIN found");
+        System.out.println("❌ No valid PIN found");
         return false;
     }
 
-    // ========= PHONE (FAST RETRY) =========
+    // ========= PHONE =========
 
     public boolean enterPhoneWithRetry(String... phones) {
 
@@ -157,34 +163,41 @@ public class CheckoutPage {
 
         for (String ph : phones) {
             try {
+                phone.click();
                 phone.sendKeys(Keys.CONTROL + "a", Keys.DELETE);
+
+                Thread.sleep(100);
+
                 phone.sendKeys(ph);
                 phone.sendKeys(Keys.TAB);
 
-                Thread.sleep(300);
+                Thread.sleep(200);
 
+                String value = phone.getAttribute("value");
                 String invalid = phone.getAttribute("aria-invalid");
 
-                System.out.println(" Phone: " + ph + " | status=" + invalid);
+                System.out.println("👉 Phone: " + ph + " | field=" + value + " | status=" + invalid);
+
+                if (!value.equals(ph)) continue;
 
                 if (invalid == null || invalid.equals("false")) {
-                    System.out.println(" Phone VALID: " + ph);
+                    System.out.println("✅ Phone VALID: " + ph);
                     return true;
                 }
 
             } catch (Exception e) {
-                System.out.println(" Phone error: " + ph);
+                System.out.println("⚠ Phone error: " + ph);
             }
         }
 
-        System.out.println(" No valid phone found");
+        System.out.println("❌ No valid phone found");
         return false;
     }
 
     // ========= SAVE =========
 
     public void clickSave() {
-       // wait.until(ExpectedConditions.elementToBeClickable(saveButton)).click();
+        wait.until(ExpectedConditions.elementToBeClickable(saveButton)).click();
         System.out.println("Shipping info saved");
     }
 }
