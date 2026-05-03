@@ -19,7 +19,7 @@ public class CheckoutPageTest extends BaseTest {
     @BeforeClass
     public void setup() {
         checkoutPage = new CheckoutPage(driver);
-        driver.get("https://www.nilkamalfurniture.com/checkouts/cn/hWNBcZVTfdDA1mPDrDT9Kt8c/en-in?_r=AQABO6gvz5yEZWxqDRfODas0YTnr0ScL4Zxjkqusygug14I");
+        driver.get("https://www.nilkamalfurniture.com/checkouts/cn/hWNBcZVTfdDA1mPDrDT9Kt8c/en-in?_r=AQABxVwq793YjgtUiH8-cNqNDsBPQVs-1FbkMWPe3tESu3M");
     }
 
     @DataProvider(name = "checkoutData")
@@ -31,7 +31,7 @@ public class CheckoutPageTest extends BaseTest {
     public void testCheckoutFlow(String email, String country, String firstName,
                                  String lastName, String address, String apartment,
                                  String city, String state, String pincode,
-                                 String phone) {
+                                 String phone,String Promo) {
 
         System.out.println("\n--------------------------------");
 
@@ -43,10 +43,9 @@ public class CheckoutPageTest extends BaseTest {
         checkoutPage.enterApartment(apartment);
         checkoutPage.enterCity(city);
         checkoutPage.selectState(state);
-
         checkoutPage.enterPincodeWithRetry(pincode.split(","));
         checkoutPage.enterPhoneWithRetry(phone.split(","));
-
+        checkoutPage.applyPromoCode(Promo);
         checkoutPage.clickSave();
 
         System.out.println("TEST COMPLETED\n");

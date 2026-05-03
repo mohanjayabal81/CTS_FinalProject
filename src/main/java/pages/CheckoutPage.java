@@ -19,17 +19,23 @@ public class CheckoutPage {
         PageFactory.initElements(driver, this);
     }
 
-    // ========= LOCATORS =========
 
     private By emailField = By.id("email");
     private By pincodeField = By.name("postalCode");
     private By phoneField = By.xpath("//input[@name='phone']");
+    private By appliedPromo = By.id("reduction-tags");
 
     @FindBy(name = "countryCode")
     private WebElement countryDropdown;
 
     @FindBy(name = "firstName")
     private WebElement firstNameInput;
+
+    @FindBy(name = "reductions")
+    private WebElement reductions;
+
+    @FindBy(xpath = "//*[@id=\"Form2810\"]/div[1]/div/button")
+    private WebElement applyDiscount;
 
     @FindBy(name = "lastName")
     private WebElement lastNameInput;
@@ -73,6 +79,35 @@ public class CheckoutPage {
     public void selectCountry(String country) {
         wait.until(ExpectedConditions.visibilityOf(countryDropdown)).sendKeys(country);
     }
+
+    public boolean applyPromoCode(String code) {
+
+        WebElement el = wait.until(ExpectedConditions.visibilityOf(reductions));
+
+        el.sendKeys(Keys.CONTROL + "a", Keys.DELETE);
+        el.sendKeys(code);
+        el.sendKeys(Keys.ENTER);
+
+        try {
+            By applied = By.xpath("//span[text()='" + code + "']");
+
+            wait.until(ExpectedConditions.visibilityOfElementLocated(applied));
+
+            System.out.println("✅ Promo applied: " + code);
+            return true;
+
+        } catch (TimeoutException e) {
+            System.out.println("❌ Promo failed: " + code);
+            return false;
+        }
+    }
+
+//    public void reductions(String code) {
+//        WebElement el = wait.until(ExpectedConditions.visibilityOf(reductions));
+//        el.sendKeys(Keys.CONTROL + "a", Keys.DELETE);
+//        el.sendKeys(code);
+//        el.sendKeys(Keys.ENTER); try{Thread.sleep(10000);}catch (Exception e){}
+//    }
 
     public void enterFirstName(String name) {
         WebElement el = wait.until(ExpectedConditions.visibilityOf(firstNameInput));
