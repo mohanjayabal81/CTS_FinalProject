@@ -6,16 +6,20 @@
 	</listeners>
 	<test thread-count="5" name="Test">
 
-		<parameter name="browser" value="firefox" />
+		<parameter name="browser" value="chrome" />
 
 		<classes>
-			<!--<class name="base.BaseTest" />-->
-			<class name="tests.HomePageTest"/>
+			<class name="base.BaseTest" />
+		 <!--	<class name="tests.HomePageTest"/> -->
 <!--			<class name = "tests.LoginPageTest"/>-->
 
+<<<<<<< HEAD
 			<!--<class name="tests.CheckoutPageTest"/>-->
 
 			<!-- <class name="tests.ProductListPageTest"/>
+=======
+		<!--	<class name="tests.ProductListPageTest"/>
+>>>>>>> bb0ccf6 (fixed checkout issues)
 			<class name="tests.ProductPageTest"/>
 			<class name="tests.CartPageTest"/> -->
 			<class name="tests.CheckoutPageTest"/>

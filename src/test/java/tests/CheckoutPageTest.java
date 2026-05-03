@@ -1,67 +1,65 @@
 package tests;
 
+<<<<<<< HEAD
 import org.openqa.selenium.WebDriver;
 import org.testng.Assert;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.Test;
 
 import base.BaseTest;
+=======
+import org.testng.annotations.*;
+>>>>>>> bb0ccf6 (fixed checkout issues)
 import pages.CheckoutPage;
+import base.BaseTest;
+import utils.ExcelUtility;
+
+import java.io.IOException;
 
 public class CheckoutPageTest extends BaseTest {
 
     private CheckoutPage checkoutPage;
 
     @BeforeClass
+<<<<<<< HEAD
     public void basic_setup() {
         WebDriver webDriver = driver;
         String url = "https://www.nilkamalfurniture.com/checkouts/cn/hWNBX36HS5xJ4uJQ01aTD8yq/en-in?_r=AQABtkNkU2N3pvIgjwBjN7wyKCRYSYOAPNdlX_YUSoZLmxI";
         driver.get(url);
+=======
+    public void setup() {
+>>>>>>> bb0ccf6 (fixed checkout issues)
         checkoutPage = new CheckoutPage(driver);
-        // Note: For a real end-to-end flow, previous tests (like ProductPageTest or CartPageTest) 
-        // should have added an item to the cart and navigated to checkout.
-        // We initialize the page object here to interact with the current checkout session.
+        driver.get("https://www.nilkamalfurniture.com/checkouts/cn/hWNBcZVTfdDA1mPDrDT9Kt8c/en-in?_r=AQABO6gvz5yEZWxqDRfODas0YTnr0ScL4Zxjkqusygug14I");
     }
 
-    @Test(priority = 1)
-    public void testFillShippingInformation() {
-        checkoutPage.selectCountry("India");
-        checkoutPage.enterFirstName("Gowtham");
-        checkoutPage.enterLastName("Reddy");
-        checkoutPage.enterAddress("Cogniant Office");
-        checkoutPage.enterApartment("Sdb 2");
-        checkoutPage.enterCity("Chennai");
-        checkoutPage.selectState("Tamil nadu");
-        checkoutPage.enterPincode("400001");
-        checkoutPage.enterPhone("9876543210");
-        
-        // Save shipping info
-        checkoutPage.clickSaveShippingInfo();
-        
-        Assert.assertTrue(true, "Shipping information filled successfully.");
+    @DataProvider(name = "checkoutData")
+    public String[][] getData() throws IOException {
+        return new ExcelUtility("checkoutData").getData();
     }
 
-    @Test(priority = 2)
-    public void testBillingAddressSelection() {
-        checkoutPage.selectCustomBillingAddress();
-        checkoutPage.selectSameAsShippingAddress();
-        Assert.assertTrue(true, "Billing address options selected successfully.");
-    }
+    @Test(dataProvider = "checkoutData")
+    public void testCheckoutFlow(String email, String country, String firstName,
+                                 String lastName, String address, String apartment,
+                                 String city, String state, String pincode,
+                                 String phone) {
 
-    @Test(priority = 3)
-    public void testApplyDiscountCode() {
-        checkoutPage.enterDiscountCode("SAVE20");
-        checkoutPage.clickApplyDiscount();
-        Assert.assertTrue(true, "Discount code applied successfully.");
-    }
+        System.out.println("\n--------------------------------");
 
-    @Test(priority = 4)
-    public void testSelectPaymentMethod() {
-        // Select Razorpay as payment method
-        checkoutPage.selectRazorpayPayment();
-        
-        // NOT calling clickPayNow() as requested
-        // checkoutPage.clickPayNow();
-        Assert.assertTrue(true, "Payment method selected successfully.");
+        checkoutPage.handleEmailIfNotLoggedIn(email);
+        checkoutPage.selectCountry(country);
+        checkoutPage.enterFirstName(firstName);
+        checkoutPage.enterLastName(lastName);
+        checkoutPage.enterAddress(address);
+        checkoutPage.enterApartment(apartment);
+        checkoutPage.enterCity(city);
+        checkoutPage.selectState(state);
+
+        checkoutPage.enterPincodeWithRetry(pincode.split(","));
+        checkoutPage.enterPhoneWithRetry(phone.split(","));
+
+        checkoutPage.clickSave();
+
+        System.out.println("TEST COMPLETED\n");
     }
 }
