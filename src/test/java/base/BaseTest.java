@@ -35,20 +35,11 @@ public class BaseTest extends BasePage {
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(timeout));
         driver.manage().timeouts().pageLoadTimeout(Duration.ofSeconds(timeout));
         driver.manage().window().maximize();
-
+//        driver.get("https://www.nilkamalfurniture.com/");
+        
     }
-//
-//    private void initializePages() {
-//        homePage = new HomePage(driver);
-//        loginPage = new LoginPage(driver);
-//        plp = new ProductListPage(driver);
-//        pdp = new ProductPage(driver);
-//        wishlistPage = new WishlistPage(driver);
-//        cartPage = new CartPage(driver);
-//        checkoutPage = new CheckoutPage(driver);
-//    }
     
-    public WebDriver getDriver() {
+    public WebDriver getDriver(){
     	return driver;
     }
 

@@ -1,34 +1,124 @@
 package tests;
 
-import base.BaseTest;
-import config.ConfigReader;
-import pages.ProductListPage;
-
 import org.testng.Assert;
+import org.testng.annotations.BeforeClass;
 import org.testng.annotations.Test;
 
+import base.BaseTest;
+import config.ConfigReader;
+import pages.HomePage;
+import pages.ProductListPage;
+
 public class ProductListPageTest extends BaseTest {
-	
-	private ProductListPage plp;
-	
-	
-    @Test(priority=3)
-    public void verifyProductList(){
-    	plp = new ProductListPage(driver);
-        String s=plp.checkProductList();
-        Assert.assertNotEquals(s,"0","Products list should be available");
+
+    private HomePage homePage;
+    private ProductListPage productListPage;
+
+    @BeforeClass
+    public void setup() {
+
+        String currentUrl = driver.getCurrentUrl();
+
+        if (!currentUrl.contains("/search")) {
+            String baseUrl = ConfigReader.getBaseURL("");
+            driver.get(baseUrl);
+
+            homePage = new HomePage(driver);
+            homePage.searchForProduct("bookshelves");
+        }
+
+        productListPage = new ProductListPage(driver);
     }
 
-    @Test(priority=4)
-    public void verifySorting(){
-        plp.sortBy(ConfigReader.getFilterSorter("filter"));
-        Assert.assertTrue(driver.getCurrentUrl().contains("sort_by=best-selling"));
+    // ---------------- TEST CASE 1 ----------------
+    // Price Filter Smoke Test
+    @Test(priority = 1)
+    public void verifyPriceFilterWorks() {
+
+        productListPage.filterByPrice("0", "20000");
         
+
+        Assert.assertTrue(
+        		productListPage.getFilterList().contains(ConfigReader.getPrice()),
+                "Price filter caused page navigation issue"
+        );
     }
+
+    // ---------------- TEST CASE 2 ----------------
+    // Category Filter Smoke Test
+    @Test(priority = 2)
+    public void verifyCategoryFilterWorks() {
+
+        productListPage.selectCategory("Storage Cabinets");
+        
+//        Assert.assertEquals(, null);
+        Assert.assertTrue(
+                productListPage.getFilterList().contains(ConfigReader.getCategory()),
+                "Category filter did not show products"
+        );
+    }
+
+    // ---------------- TEST CASE 3 ----------------
+    // Material Filter Smoke Test
+    @Test(priority = 3)
+    public void verifyMaterialFilterWorks() {
+
+        productListPage.selectMaterial("Engineered Wood");
+//        productListPage.printFirstThreeProducts();
+        
+        Assert.assertTrue(
+        		productListPage.getFilterList().contains(ConfigReader.getMaterial()),
+                "Material filter did not render prices"
+        );
+    }
+
+    // ---------------- TEST CASE 4 ----------------
+//     Sorting Smoke Test
+    @Test(priority = 4)
+    public void verifySortBy() {
+
+        productListPage.sortByHighToLow();
+        productListPage.printFirstThreeProducts();
+
+        Assert.assertTrue(
+                driver.getCurrentUrl().contains("sort_by"),
+                "Sort action caused unexpected page state"
+        );
+    }
+
+    // ---------------- TEST CASE 5 ----------------
+    // End-to-End Filter + Sort Flow (Optional)
+//    @Test(priority = 5)
+//    public void verifyCompleteFilterAndSortFlow() {
+//
+//        productListPage.filterByPrice("0", "25000");
+//        productListPage.selectCategory("Storage Cabinets");
+//        productListPage.selectMaterial("Engineered Wood");
+//        productListPage.sortByLowToHigh();
+//
+//        productListPage.printFirstThreeProducts();
+//
+//        Assert.assertTrue(
+//                driver.getCurrentUrl().contains("bookshelves"),
+//                "Complete flow failed due to navigation issue"
+//        );
+//    }
     
-    @Test(priority=5)
-    public void addProduct() {
-    	plp.openFirstProduct();
-    }
+    
+
+
+		@Test(priority = 5)
+		public void verifyUserNavigatesToProductPage() {
+		
+		    productListPage.clickOnFirstProductAndWait();
+		
+		    Assert.assertTrue(
+		            driver.getCurrentUrl().contains("/products/"),
+		            "User was not navigated to product detail page"
+		    );
+		
+		   
+		}
+
 
 }

@@ -15,8 +15,6 @@ public class ScreenshotUtils {
 
 	private static final String SCREENSHOT_DIR = "screenshots";
 
-
-
 	private static String getTimestamp() {
 		return new SimpleDateFormat("yyyy-MM-dd_HH-mm-ss").format(new Date());
 	}

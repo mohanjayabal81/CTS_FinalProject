@@ -31,12 +31,11 @@ public class ConfigReader {
     
     //base url
     public static String getBaseURL(String baseURL) {
-    	return properties.getProperty(baseURL);
+    	return properties.getProperty("site.homePage.url");
     	
     }
     
     //timeout
-    
     public static String getTimeout(String timeout) {
     	return properties.getProperty(timeout);
     	
@@ -66,6 +65,18 @@ public class ConfigReader {
     
     public static String getFilterSorter(String filter){
         return properties.getProperty(filter);
+    }
+    
+    public static String getPrice() {
+    	return properties.getProperty("site.productListPage.price");
+    }
+    
+    public static String getCategory() {
+    	return properties.getProperty("site.productListPage.category");
+    }
+    
+    public static String getMaterial() {
+    	return properties.getProperty("site.productListPage.material");
     }
     
 }
