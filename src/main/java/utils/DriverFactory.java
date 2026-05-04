@@ -23,8 +23,23 @@ public class DriverFactory {
             // Your required stealth/disable settings
 //            options.addArguments("--remote-allow-origins=*");
 //            options.addArguments("--incognito");
-            options.addArguments("--disable-extensions");
-            options.addArguments("--disable-notifications");
+            
+
+options.addArguments("--disable-animations");
+options.addArguments("--disable-gpu");
+options.addArguments("--disable-infobars");
+options.addArguments("--disable-notifications");
+
+
+         // Disable application cache
+//         options.addArguments("--disable-application-cache");
+//         options.addArguments("--disk-cache-size=0");
+////
+////         // Start Chrome with a fresh temporary profile
+////         options.addArguments("--incognito");
+//
+//            options.addArguments("--disable-extensions");
+//            options.addArguments("--disable-notifications");
             options.addArguments("--disable-blink-features=AutomationControlled");
             
             

@@ -8,118 +8,14 @@
 <body>
 <table>
 <tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> aamir-merge
-<<<<<<< HEAD
-<<<<<<< HEAD
 <tr><th colspan="8">Default suite</th></tr>
-<tr><td><a href="#t0">Default test</a></td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num attn">1</td><td class="num">11,282</td><td></td><td></td></tr>
+<tr><td><a href="#t0">Default test</a></td><td class="num">4</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">22,058</td><td></td><td></td></tr>
 </table>
-<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Default suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Default test &#8212; failed</th></tr><tr class="failedeven"><td rowspan="1">tests.ProductListPageTest</td><td><a href="#m0">verifyFiltersAndSorting</a></td><td rowspan="1">1777547939261</td><td rowspan="1">2615</td></tr></tbody>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Default suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Default test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="4">tests.ProductListPageTest</td><td><a href="#m0">verifyCategoryFilterWorks</a></td><td rowspan="1">1777874043693</td><td rowspan="1">2781</td></tr><tr class="passedeven"><td><a href="#m1">verifyMaterialFilterWorks</a></td><td rowspan="1">1777874046477</td><td rowspan="1">2677</td></tr><tr class="passedeven"><td><a href="#m2">verifyPriceFilterWorks</a></td><td rowspan="1">1777874038138</td><td rowspan="1">5550</td></tr><tr class="passedeven"><td><a href="#m3">verifySortBy</a></td><td rowspan="1">1777874049155</td><td rowspan="1">2767</td></tr></tbody>
 </table>
-<h2>Default test</h2><h3 id="m0">tests.ProductListPageTest#verifyFiltersAndSorting</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found in the current frame
-  (Session info: chrome=146.0.7680.178)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
-Build info: version: &apos;4.21.0&apos;, revision: &apos;79ed462ef4&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [a4d98092237438b0d907f593c8d9c87a, clickElement {id=f.5EC616F3F9D2C7DE88BD8EC03938DE03.d.D620505B69E0A4A2A6138B165FDB10F7.e.709}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\2480038\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58484}, goog:processID: 10744, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58484/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[ChromeDriver: chrome on windows (a4d98092237438b0d907f593c8d9c87a)] -&gt; xpath: //span[text()=&apos;Category&apos;]]
-Session ID: a4d98092237438b0d907f593c8d9c87a
-	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
-	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
-	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
-	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
-	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
-	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
-	at pages.ProductListPage.selectCategory(ProductListPage.java:80)
-	at tests.ProductListPageTest.verifyFiltersAndSorting(ProductListPageTest.java:34)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at org.testng.TestRunner.privateRun(TestRunner.java:739)
-	at org.testng.TestRunner.run(TestRunner.java:614)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-	at org.testng.TestNG.runSuites(TestNG.java:1112)
-	at org.testng.TestNG.run(TestNG.java:1079)
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-=======
-<<<<<<< HEAD
-<tr><th colspan="8">Default suite</th></tr>
-<tr><td><a href="#t0">Default test</a></td><td class="num">5</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">20,094</td><td></td><td></td></tr>
-=======
-<tr><th colspan="8">NilKamal Testing</th></tr>
-<tr><td><a href="#t0">Test</a></td><td class="num">11</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">24,599</td><td></td><td></td></tr>
->>>>>>> origin
-</table>
-<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">NilKamal Testing</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="4">tests.CartPageTest</td><td><a href="#m0">PriceValidation</a></td><td rowspan="1">1777463148301</td><td rowspan="1">99</td></tr><tr class="passedeven"><td><a href="#m1">clickCheckOut</a></td><td rowspan="1">1777463148455</td><td rowspan="1">7941</td></tr><tr class="passedeven"><td><a href="#m2">verifyCartPage</a></td><td rowspan="1">1777463147820</td><td rowspan="1">300</td></tr><tr class="passedeven"><td><a href="#m3">verifyProductCount</a></td><td rowspan="1">1777463148183</td><td rowspan="1">80</td></tr><tr class="passedodd"><td rowspan="2">tests.HomePageTest</td><td><a href="#m4">verifyHomePageLogo</a></td><td rowspan="1">1777463135973</td><td rowspan="1">185</td></tr><tr class="passedodd"><td><a href="#m5">verifySearchFunctionality</a></td><td rowspan="1">1777463136462</td><td rowspan="1">3310</td></tr><tr class="passedeven"><td rowspan="3">tests.ProductListPageTest</td><td><a href="#m6">addProduct</a></td><td rowspan="1">1777463140393</td><td rowspan="1">3180</td></tr><tr class="passedeven"><td><a href="#m7">verifyProductList</a></td><td rowspan="1">1777463139843</td><td rowspan="1">103</td></tr><tr class="passedeven"><td><a href="#m8">verifySorting</a></td><td rowspan="1">1777463140002</td><td rowspan="1">328</td></tr><tr class="passedodd"><td rowspan="2">tests.ProductPageTest</td><td><a href="#m9">verifyAddToCart</a></td><td rowspan="1">1777463143721</td><td rowspan="1">4074</td></tr><tr class="passedodd"><td><a href="#m10">verifyProductPage</a></td><td rowspan="1">1777463143603</td><td rowspan="1">89</td></tr></tbody>
-</table>
-<<<<<<< HEAD
-<h2>Default test</h2><h3 id="m0">tests.LoginPageTest#LoginPageVerification</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m1">tests.LoginPageTest#login</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>prabhatsingh27112001@gmail.com</td><td>Wrongpassword</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m2">tests.LoginPageTest#login</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>prabhatsingh27112001@gmail.com</td><td>Asdf@123</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m3">tests.LoginPageTest#login</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>wrongusername</td><td>Asdf@123</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m4">tests.LoginPageTest#login</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>abc@yahho.com</td><td>thisisthepassword</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
->>>>>>> 2073c07aa1edfe1591b57871254f8cd71b604f74
-=======
-=======
-<tr><th colspan="8">NilKamal Testing</th></tr>
-<tr><td><a href="#t0">Test</a></td><td class="num">11</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">24,599</td><td></td><td></td></tr>
-</table>
-<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">NilKamal Testing</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="4">tests.CartPageTest</td><td><a href="#m0">PriceValidation</a></td><td rowspan="1">1777463148301</td><td rowspan="1">99</td></tr><tr class="passedeven"><td><a href="#m1">clickCheckOut</a></td><td rowspan="1">1777463148455</td><td rowspan="1">7941</td></tr><tr class="passedeven"><td><a href="#m2">verifyCartPage</a></td><td rowspan="1">1777463147820</td><td rowspan="1">300</td></tr><tr class="passedeven"><td><a href="#m3">verifyProductCount</a></td><td rowspan="1">1777463148183</td><td rowspan="1">80</td></tr><tr class="passedodd"><td rowspan="2">tests.HomePageTest</td><td><a href="#m4">verifyHomePageLogo</a></td><td rowspan="1">1777463135973</td><td rowspan="1">185</td></tr><tr class="passedodd"><td><a href="#m5">verifySearchFunctionality</a></td><td rowspan="1">1777463136462</td><td rowspan="1">3310</td></tr><tr class="passedeven"><td rowspan="3">tests.ProductListPageTest</td><td><a href="#m6">addProduct</a></td><td rowspan="1">1777463140393</td><td rowspan="1">3180</td></tr><tr class="passedeven"><td><a href="#m7">verifyProductList</a></td><td rowspan="1">1777463139843</td><td rowspan="1">103</td></tr><tr class="passedeven"><td><a href="#m8">verifySorting</a></td><td rowspan="1">1777463140002</td><td rowspan="1">328</td></tr><tr class="passedodd"><td rowspan="2">tests.ProductPageTest</td><td><a href="#m9">verifyAddToCart</a></td><td rowspan="1">1777463143721</td><td rowspan="1">4074</td></tr><tr class="passedodd"><td><a href="#m10">verifyProductPage</a></td><td rowspan="1">1777463143603</td><td rowspan="1">89</td></tr></tbody>
-</table>
->>>>>>> aamir-merge
-<h2>Test</h2><h3 id="m0">tests.CartPageTest#PriceValidation</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m1">tests.CartPageTest#clickCheckOut</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m2">tests.CartPageTest#verifyCartPage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m3">tests.CartPageTest#verifyProductCount</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m4">tests.HomePageTest#verifyHomePageLogo</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m5">tests.HomePageTest#verifySearchFunctionality</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m6">tests.ProductListPageTest#addProduct</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m7">tests.ProductListPageTest#verifyProductList</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m8">tests.ProductListPageTest#verifySorting</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m9">tests.ProductPageTest#verifyAddToCart</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m10">tests.ProductPageTest#verifyProductPage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
->>>>>>> origin
-=======
-<tr><th colspan="8">Default suite</th></tr>
-<tr><td><a href="#t0">Default test</a></td><td class="num">1</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">60,493</td><td></td><td></td></tr>
-</table>
-<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Default suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Default test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="1">tests.ScenarioTest</td><td><a href="#m0">authorizationScenerio</a></td><td rowspan="1">1777543332659</td><td rowspan="1">51256</td></tr></tbody>
-</table>
-<h2>Default test</h2><h3 id="m0">tests.ScenarioTest#authorizationScenerio</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<<<<<<< HEAD
->>>>>>> master
-=======
->>>>>>> 45f2accf62eab1ff9eefd0deae8907416609ff5e
->>>>>>> aamir-merge
+<h2>Default test</h2><h3 id="m0">tests.ProductListPageTest#verifyCategoryFilterWorks</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m1">tests.ProductListPageTest#verifyMaterialFilterWorks</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m2">tests.ProductListPageTest#verifyPriceFilterWorks</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m3">tests.ProductListPageTest#verifySortBy</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
 </body>
 </html>

@@ -3,148 +3,207 @@ package pages;
 import java.time.Duration;
 import java.util.List;
 
-import org.openqa.selenium.By;
-import org.openqa.selenium.JavascriptExecutor;
-import org.openqa.selenium.NoSuchElementException;
-import org.openqa.selenium.StaleElementReferenceException;
-import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.WebElement;
-import org.openqa.selenium.support.ui.ExpectedConditions;
-import org.openqa.selenium.support.ui.FluentWait;
-import org.openqa.selenium.support.ui.Select;
-
-import utils.WaitUtils;
+import org.openqa.selenium.*;
+import org.openqa.selenium.support.ui.*;
 
 public class ProductListPage {
 
     private WebDriver driver;
-    private static final int TIMEOUT = 20;
+    private WebDriverWait wait;
 
-    // Constructor
+    private static final int TIMEOUT = 30;
+
+    // ========= CONSTRUCTOR =========
     public ProductListPage(WebDriver driver) {
         this.driver = driver;
+        this.wait = new WebDriverWait(driver, Duration.ofSeconds(TIMEOUT));
     }
 
-    // Locators
-    private By priceDropdownLocator = By.xpath("//span[normalize-space()='Price']");
-    private By categoryDropdownLocator = By.xpath("//span[text()='Category']");
-    private By materialDropdownLocator = By.xpath("//span[text()='Material']");
+    // ========= LOCATORS (ONLY By) =========
+    private final By PRICE_DROPDOWN =
+            By.xpath("//span[normalize-space()='Price']");
 
-    private By minPriceInputLocator = By.name("filter.v.price.gte");
-    private By maxPriceInputLocator = By.name("filter.v.price.lte");
-    private By applyPriceButtonLocator = By.xpath("//button[text()='Apply']");
+    private final By CATEGORY_DROPDOWN =
+            By.xpath("//span[normalize-space()='Category']");
 
-    private By sortByDropdownLocator = By.id("SortBy");
+    private final By MATERIAL_DROPDOWN =
+            By.xpath("//span[normalize-space()='Material']");
 
-    private By productTitlesLocator = By.xpath("//div[@class='new__product_details']/child::h3");
-    private By productPricesLocator = By.xpath("//span[@class='new_product_selling money']");
+    private final By COLOUR_DROPDOWN =
+            By.xpath("//span[contains(text(),'Colour')]");
 
-    // ACTION METHODS
+    private final By MIN_PRICE_INPUT =
+            By.name("filter.v.price.gte");
 
-    // PRICE FILTER
+    private final By MAX_PRICE_INPUT =
+            By.name("filter.v.price.lte");
+
+    private final By APPLY_PRICE_BUTTON =
+            By.xpath("//button[normalize-space()='Apply']");
+
+    private final By SORT_DROPDOWN =
+            By.id("SortBy");
+
+    private final By PRODUCT_TITLES =
+            By.xpath("//div[@class='new__product_details']/h3");
+
+    private final By PRODUCT_PRICES =
+            By.xpath("//span[contains(@class,'new_product_selling')]");
+    
+   private final By APPLIED_FILTERS = 
+		   By.xpath("//div[@id='SelectedFiltersList']");
+
+    // ========= BASIC WAIT HELPERS =========
+    private WebElement waitClickable(By locator) {
+        return wait.until(ExpectedConditions.elementToBeClickable(locator));
+    }
+
+    private WebElement waitVisible(By locator) {
+        return wait.until(ExpectedConditions.visibilityOfElementLocated(locator));
+    }
+
+    // ========= NILKAMAL‑SPECIFIC STABILIZATION =========
+
+    /** Waits for document + Ajax */
+    private void waitForPageReady() {
+        wait.until(d ->
+                ((JavascriptExecutor) d)
+                        .executeScript("return document.readyState")
+                        .equals("complete")
+        );
+
+        try {
+            wait.until(d ->
+                    (Boolean) ((JavascriptExecutor) d)
+                            .executeScript("return window.jQuery ? jQuery.active === 0 : true"));
+        } catch (TimeoutException ignored) {
+            // site may not expose jQuery reliably
+        }
+    }
+
+    /** Waits until at least one price is rendered */
+    private void waitForPrices() {
+        wait.until(d -> {
+            List<WebElement> prices = d.findElements(PRODUCT_PRICES);
+            return prices.size() > 0 &&
+                    prices.get(0).getText().trim().length() > 0;
+        });
+    }
+
+    /**
+     * FINAL stabilization step.
+     * YES: Thread.sleep on purpose.
+     * NO: Removing this will bring flakiness back.
+     */
+    private void stabilizeGrid() {
+        waitForPageReady();
+        waitForPrices();
+
+        try {
+            Thread.sleep(2500); // ✅ REQUIRED for Nilkamal UI
+        } catch (InterruptedException ignored) {
+        }
+    }
+
+    // ========= PRICE FILTER =========
     public void filterByPrice(String min, String max) {
-        WaitUtils.waitForClickableElement(driver, driver.findElement(priceDropdownLocator), TIMEOUT).click();
+        waitClickable(PRICE_DROPDOWN).click();
 
         if (min != null && !min.isEmpty()) {
-            WebElement minPriceInput = WaitUtils.waitForElement(driver, driver.findElement(minPriceInputLocator), TIMEOUT);
-            minPriceInput.clear();
-            minPriceInput.sendKeys(min);
+            WebElement minInput = waitVisible(MIN_PRICE_INPUT);
+            minInput.clear();
+            minInput.sendKeys(min);
         }
 
         if (max != null && !max.isEmpty()) {
-            WebElement maxPriceInput = WaitUtils.waitForElement(driver, driver.findElement(maxPriceInputLocator), TIMEOUT);
-            maxPriceInput.clear();
-            maxPriceInput.sendKeys(max);
+            WebElement maxInput = waitVisible(MAX_PRICE_INPUT);
+            maxInput.clear();
+            maxInput.sendKeys(max);
         }
 
-        WebElement applyButton = driver.findElement(applyPriceButtonLocator);
-        JavascriptExecutor js = (JavascriptExecutor) driver;
-        js.executeScript("arguments[0].click();", applyButton);
-
-        // Wait for grid reload
-        String oldFirstProduct = driver.findElement(productTitlesLocator).getText();
-        WaitUtils.waitForGridReload(driver, productTitlesLocator, TIMEOUT);
+        waitClickable(APPLY_PRICE_BUTTON).click();
+        stabilizeGrid();
     }
 
-    // CATEGORY FILTER with FluentWait
+    // ========= CATEGORY FILTER =========
     public void selectCategory(String categoryName) {
-        By categoryLocator = By.xpath("//input[@name='filter.p.m.custom.category' and @value='" + categoryName + "']");
+        waitClickable(CATEGORY_DROPDOWN).click();
 
-        FluentWait<WebDriver> fluentWait = new FluentWait<>(driver)
-                .withTimeout(Duration.ofSeconds(TIMEOUT))
-                .pollingEvery(Duration.ofMillis(300))
-                .ignoring(StaleElementReferenceException.class)
-                .ignoring(org.openqa.selenium.NoSuchElementException.class);
+        By checkbox = By.xpath(
+                "//input[@name='filter.p.m.custom.category' and @value='" + categoryName + "']"
+        );
 
-        WebElement dropdown = fluentWait.until(ExpectedConditions.elementToBeClickable(categoryDropdownLocator));
-        dropdown.click();
-
-        WebElement checkbox = fluentWait.until(ExpectedConditions.elementToBeClickable(categoryLocator));
-        checkbox.click();
-
-        String oldFirstProduct = driver.findElement(productTitlesLocator).getText();
-        WaitUtils.waitForGridReload(driver, productTitlesLocator, TIMEOUT);
+        waitClickable(checkbox).click();
+        stabilizeGrid();
     }
 
-    // MATERIAL FILTER with FluentWait
+    // ========= MATERIAL FILTER =========
     public void selectMaterial(String materialName) {
-        By materialLocator = By.xpath("//input[@value='" + materialName + "']");
+        waitClickable(MATERIAL_DROPDOWN).click();
 
-        FluentWait<WebDriver> fluentWait = new FluentWait<>(driver)
-                .withTimeout(Duration.ofSeconds(TIMEOUT))
-                .pollingEvery(Duration.ofMillis(300))
-                .ignoring(StaleElementReferenceException.class)
-                .ignoring(NoSuchElementException.class);
-
-        WebElement dropdown = fluentWait.until(ExpectedConditions.elementToBeClickable(materialDropdownLocator));
-        dropdown.click();
-
-        WebElement checkbox = fluentWait.until(ExpectedConditions.elementToBeClickable(materialLocator));
-        checkbox.click();
-
-        String oldFirstProduct = driver.findElement(productTitlesLocator).getText();
-        WaitUtils.waitForGridReload(driver, productTitlesLocator, TIMEOUT);
+        By checkbox = By.xpath("//input[@value='" + materialName + "']");
+        waitClickable(checkbox).click();
+        stabilizeGrid();
     }
 
-    // SORT METHODS
+    // ========= COLOUR FILTER =========
+    public void selectColour(String colourName) {
+        waitClickable(COLOUR_DROPDOWN).click();
+
+        By checkbox = By.xpath("//input[@value='" + colourName + "']");
+        waitClickable(checkbox).click();
+        stabilizeGrid();
+    }
+
+    // ========= SORT =========
     public void sortByLowToHigh() {
         sortBy("Price: Low To High");
-        String oldFirstProduct = driver.findElement(productTitlesLocator).getText();
-        WaitUtils.waitForGridReload(driver, productTitlesLocator, oldFirstProduct, TIMEOUT);
     }
 
     public void sortByHighToLow() {
         sortBy("Price: High To Low");
-        WaitUtils.waitForGridReload(driver, productTitlesLocator, TIMEOUT);
     }
 
-
-
-    public void sortByLatest() { sortBy("Latest"); }
-    public void sortByAlphabetically() { sortBy("Alphabetically: A–Z"); }
-    public void sortByBestSelling() { sortBy("Best Selling"); }
-
-    public void sortBy(String sortOption) {
-        WebElement sortDropdown = WaitUtils.waitForElement(driver, driver.findElement(sortByDropdownLocator), TIMEOUT);
-        Select select = new Select(sortDropdown);
-        select.selectByVisibleText(sortOption);
+    public void sortByLatest() {
+        sortBy("Latest");
     }
 
-    // OUTPUT
+    public void sortByAlphabetically() {
+        sortBy("Alphabetically: A–Z");
+    }
+
+    public void sortByBestSelling() {
+        sortBy("Best Selling");
+    }
+
+    private void sortBy(String option) {
+        WebElement dropdown = waitClickable(SORT_DROPDOWN);
+        new Select(dropdown).selectByVisibleText(option);
+        stabilizeGrid();
+    }
+    
+    // ========= Applied Filter Text ========
+    
+    public String getFilterList() {
+    	WebElement filterList = driver.findElement(APPLIED_FILTERS);
+    	return filterList.getText();
+    }
+
+    // ========= OUTPUT (SAFE) =========
     public void printFirstThreeProducts() {
-        System.out.println("----- First 3 Products After Filter & Sort -----");
+        List<WebElement> titles = driver.findElements(PRODUCT_TITLES);
+        List<WebElement> prices = driver.findElements(PRODUCT_PRICES);
 
-        List<WebElement> titles = driver.findElements(productTitlesLocator);
-        List<WebElement> prices = driver.findElements(productPricesLocator);
+        System.out.println("----- List of Products -----");
 
-        for (int i = 0; i < 3 && i < titles.size() && i < prices.size(); i++) {
-            try {
-                System.out.println(titles.get(i).getText() + " --> " + prices.get(i).getText());
-            } catch (StaleElementReferenceException e) {
-                titles = driver.findElements(productTitlesLocator);
-                prices = driver.findElements(productPricesLocator);
-                System.out.println(titles.get(i).getText() + " --> " + prices.get(i).getText());
-            }
+//        int count = Math.min(3, Math.min(titles.size(), prices.size()));
+
+        for (int i = 0; i < titles.size(); i++) {
+            System.out.println(
+                    titles.get(i).getText() + " --> " + prices.get(i).getText()
+            );
         }
     }
+
+	
 }

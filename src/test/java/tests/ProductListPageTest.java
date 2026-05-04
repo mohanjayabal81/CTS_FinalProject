@@ -1,6 +1,6 @@
-
 package tests;
 
+import org.testng.Assert;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.Test;
 
@@ -9,41 +9,98 @@ import config.ConfigReader;
 import pages.HomePage;
 import pages.ProductListPage;
 
-public class ProductListPageTest extends BaseTest{
-	private HomePage homePage;
-	private ProductListPage productListPage;
-	@BeforeClass
-	public void basic_setup(){
-		String url = driver.getCurrentUrl();
-		if(!url.contains("https://www.nilkamalfurniture.com/search")) {
-			String homePageurl = ConfigReader.getBaseURL("");
-			driver.get(homePageurl);
-			homePage = new HomePage(driver);
-			homePage.searchForProduct("bookshelves");
-		}
-		
-		productListPage = new ProductListPage(driver);
-	}
-	
-	@Test
-	public void verifyFiltersAndSorting() throws InterruptedException {
-	    //Thread.sleep(3000);
-	    productListPage.filterByPrice("0", "15000");
-	    
-//	    Thread.sleep(3000);
-	    productListPage.selectCategory("Storage Cabinets");
-//	    Thread.sleep(3000);
-	    
-	   
-	    productListPage.selectMaterial("Engineered Wood");
-	    //Thread.sleep(3000);
-	    
-	    
-	    productListPage.sortByHighToLow();
-	    
-	    
-	    productListPage.printFirstThreeProducts();
-	    
-	}
+public class ProductListPageTest extends BaseTest {
 
+    private HomePage homePage;
+    private ProductListPage productListPage;
+
+    @BeforeClass
+    public void setup() {
+
+        String currentUrl = driver.getCurrentUrl();
+
+        if (!currentUrl.contains("/search")) {
+            String baseUrl = ConfigReader.getBaseURL("");
+            driver.get(baseUrl);
+
+            homePage = new HomePage(driver);
+            homePage.searchForProduct("bookshelves");
+        }
+
+        productListPage = new ProductListPage(driver);
+    }
+
+    // ---------------- TEST CASE 1 ----------------
+    // Price Filter Smoke Test
+    @Test(priority = 1)
+    public void verifyPriceFilterWorks() {
+
+        productListPage.filterByPrice("0", "20000");
+        
+
+        Assert.assertTrue(
+        		productListPage.getFilterList().contains(ConfigReader.getPrice()),
+                "Price filter caused page navigation issue"
+        );
+    }
+
+    // ---------------- TEST CASE 2 ----------------
+    // Category Filter Smoke Test
+    @Test(priority = 2)
+    public void verifyCategoryFilterWorks() {
+
+        productListPage.selectCategory("Storage Cabinets");
+        
+//        Assert.assertEquals(, null);
+        Assert.assertTrue(
+                productListPage.getFilterList().contains(ConfigReader.getCategory()),
+                "Category filter did not show products"
+        );
+    }
+
+    // ---------------- TEST CASE 3 ----------------
+    // Material Filter Smoke Test
+    @Test(priority = 3)
+    public void verifyMaterialFilterWorks() {
+
+        productListPage.selectMaterial("Engineered Wood");
+//        productListPage.printFirstThreeProducts();
+        
+        Assert.assertTrue(
+        		productListPage.getFilterList().contains(ConfigReader.getMaterial()),
+                "Material filter did not render prices"
+        );
+    }
+
+    // ---------------- TEST CASE 4 ----------------
+//     Sorting Smoke Test
+    @Test(priority = 4)
+    public void verifySortBy() {
+
+        productListPage.sortByHighToLow();
+        productListPage.printFirstThreeProducts();
+
+        Assert.assertTrue(
+                driver.getCurrentUrl().contains("sort_by"),
+                "Sort action caused unexpected page state"
+        );
+    }
+
+    // ---------------- TEST CASE 5 ----------------
+    // End-to-End Filter + Sort Flow (Optional)
+//    @Test(priority = 5)
+//    public void verifyCompleteFilterAndSortFlow() {
+//
+//        productListPage.filterByPrice("0", "25000");
+//        productListPage.selectCategory("Storage Cabinets");
+//        productListPage.selectMaterial("Engineered Wood");
+//        productListPage.sortByLowToHigh();
+//
+//        productListPage.printFirstThreeProducts();
+//
+//        Assert.assertTrue(
+//                driver.getCurrentUrl().contains("bookshelves"),
+//                "Complete flow failed due to navigation issue"
+//        );
+//    }
 }

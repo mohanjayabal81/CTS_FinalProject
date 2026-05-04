@@ -67,4 +67,16 @@ public class ConfigReader {
         return properties.getProperty(filter);
     }
     
+    public static String getPrice() {
+    	return properties.getProperty("site.productListPage.price");
+    }
+    
+    public static String getCategory() {
+    	return properties.getProperty("site.productListPage.category");
+    }
+    
+    public static String getMaterial() {
+    	return properties.getProperty("site.productListPage.material");
+    }
+    
 }
