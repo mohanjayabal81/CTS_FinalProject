@@ -52,7 +52,10 @@ public class ProductListPage {
     
    private final By APPLIED_FILTERS = 
 		   By.xpath("//div[@id='SelectedFiltersList']");
-
+   
+   private final By CLICK_PRODUCT =
+		   By.xpath("//div[@class='new_product__image']/ancestor::a");
+   
     // ========= BASIC WAIT HELPERS =========
     private WebElement waitClickable(By locator) {
         return wait.until(ExpectedConditions.elementToBeClickable(locator));
@@ -204,6 +207,19 @@ public class ProductListPage {
             );
         }
     }
+    
+//    ========= Click on First page ==============
+    
+    public void clickOnFirstProductAndWait() {
+	
+	    // Ensure products are present
+	    wait.until(driver ->
+	        driver.findElements(CLICK_PRODUCT).size() > 0
+	    );
+	
+	    // Click first product
+	    driver.findElements(CLICK_PRODUCT).get(0).click();
+	}
 
 	
 }

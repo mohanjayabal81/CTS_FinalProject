@@ -103,4 +103,22 @@ public class ProductListPageTest extends BaseTest {
 //                "Complete flow failed due to navigation issue"
 //        );
 //    }
+    
+    
+
+
+		@Test(priority = 5)
+		public void verifyUserNavigatesToProductPage() {
+		
+		    productListPage.clickOnFirstProductAndWait();
+		
+		    Assert.assertTrue(
+		            driver.getCurrentUrl().contains("/products/"),
+		            "User was not navigated to product detail page"
+		    );
+		
+		   
+		}
+
+
 }
