@@ -1,26 +1,28 @@
 package pages;
 
-import config.ConfigReader;
+import java.time.Duration;
+
 import org.openqa.selenium.By;
 import org.openqa.selenium.StaleElementReferenceException;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.Select;
 import org.openqa.selenium.support.ui.WebDriverWait;
+
+import config.ConfigReader;
 import utils.WaitUtils;
-import java.time.Duration;
 
 public class ProductListPage {
 
     private WebDriver driver;
 
     private int timeout;
-//    private By searchButton = By.xpath("//input[@class='submit-main-search']");
+    
     private By sortDropdown = By.id("SortBy");
     private By productGrid = By.xpath("//div[@class='products-grid']");
-    private By firstProduct = By.xpath("(//div[@class='products-grid']/div)[1]");
+    private By firstProduct = By.xpath("(//div[@class='products-grid']/div[1])");
     private By productList=By.xpath("//span[@class='collection-total-count']");
-
+    
     public ProductListPage(WebDriver driver){
         this.driver=driver;
         this.timeout = Integer.parseInt(ConfigReader.getTimeout("timeout"));
@@ -33,6 +35,7 @@ public class ProductListPage {
         select.selectByVisibleText(visibleText);
 
         // Wait for grid refresh after sorting
+
         waitForGridToReload();
     }
     
@@ -48,7 +51,6 @@ public class ProductListPage {
                 waitForGridToReload();
             }
         }
-
         throw new RuntimeException("Failed to click first product due to stale DOM");
     }
 

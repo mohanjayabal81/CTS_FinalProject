@@ -2,6 +2,7 @@ package tests;
 
 import java.io.IOException;
 
+import org.openqa.selenium.By;
 import org.testng.Assert;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.DataProvider;
@@ -48,5 +49,12 @@ public class LoginPageTest extends BaseTest {
 		   Assert.assertTrue(driver.getCurrentUrl().contains("account"));
 		   
 	}
+
+	@Test(priority=2)
+	public void clickLogo() {
+		driver.findElement(By.xpath("//div[@class='new_logo']")).click();
+	}
+	
+	
 
 }

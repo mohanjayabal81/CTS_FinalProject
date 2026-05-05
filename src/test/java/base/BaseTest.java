@@ -14,7 +14,7 @@ public class BaseTest extends BasePage {
     
     protected static WebDriver driver;
 
-//    @Parameters({"browser"})
+//  @Parameters({"browser"})
     @BeforeSuite
     public void setUp() {
         

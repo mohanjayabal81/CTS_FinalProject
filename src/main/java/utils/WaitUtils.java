@@ -55,25 +55,9 @@ public class WaitUtils {
                 .until(ExpectedConditions.presenceOfElementLocated(locator));
     }
 
-    public static boolean waitForInvisibility(WebDriver driver, By locator, int timeoutInSeconds) {
-        return getWait(driver, timeoutInSeconds)
-                .until(ExpectedConditions.invisibilityOfElementLocated(locator));
-    }
 
-    public static Alert waitForAlert(WebDriver driver, int timeoutInSeconds) {
-        return getWait(driver, timeoutInSeconds)
-                .until(ExpectedConditions.alertIsPresent());
-    }
 
-    public static boolean waitForTitle(WebDriver driver, String title, int timeoutInSeconds) {
-        return getWait(driver, timeoutInSeconds)
-                .until(ExpectedConditions.titleContains(title));
-    }
-    
-    public static boolean waitForText(WebDriver driver, By locator, String text, int timeoutInSeconds) {
-        return getWait(driver, timeoutInSeconds)
-                .until(ExpectedConditions.textToBePresentInElementLocated(locator, text));
-    }
+
     
     public static WebElement waitForClickable(WebDriver driver,
             By locator,

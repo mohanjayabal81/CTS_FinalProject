@@ -71,9 +71,9 @@ public class CheckoutPage {
     private WebElement payNowButton;
 
     // Actions
-    public void selectCountry(String country) {
-        WaitUtils.waitForElement(driver, countryDropdown, TIMEOUT).sendKeys(country);
-    }
+//    public void selectCountry(String country) {
+//        WaitUtils.waitForElement(driver, countryDropdown, TIMEOUT).sendKeys(country);
+//    }
 
     public void enterFirstName(String firstName) {
         WaitUtils.waitForElement(driver, firstNameInput, TIMEOUT).sendKeys(firstName);

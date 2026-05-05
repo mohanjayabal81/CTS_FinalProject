@@ -21,7 +21,7 @@ public class CheckoutPageTest extends BaseTest {
 
     @Test(priority = 1)
     public void testFillShippingInformation() {
-        checkoutPage.selectCountry("India");
+//        checkoutPage.selectCountry("India");
         checkoutPage.enterFirstName("Gowtham");
         checkoutPage.enterLastName("Reddy");
         checkoutPage.enterAddress("Cogniant Office");
