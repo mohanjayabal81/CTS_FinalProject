@@ -1,11 +1,12 @@
 package tests;
 
-import base.BaseTest;
 import org.testng.Assert;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.Test;
-import pages.ProductListPage;
+
+import base.BaseTest;
 import pages.ProductPage;
+
 
 public class ProductPageTest extends BaseTest {
 	private ProductPage pdp;

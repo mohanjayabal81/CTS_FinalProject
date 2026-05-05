@@ -1,6 +1,7 @@
 package tests;
 
 import base.BaseTest;
+
 import pages.CartPage;
 
 import org.testng.Assert;
@@ -37,3 +38,4 @@ public class CartPageTest extends BaseTest {
     
     
 }
+

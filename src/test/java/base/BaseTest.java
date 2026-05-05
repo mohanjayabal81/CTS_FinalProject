@@ -5,16 +5,21 @@ import java.time.Duration;
 import org.openqa.selenium.WebDriver;
 import org.testng.annotations.AfterSuite;
 import org.testng.annotations.BeforeSuite;
-import org.testng.annotations.Listeners;
 
-import config.ConfigReader; 
+import config.ConfigReader;
 
-@Listeners(listeners.TestListener.class)
+
+//@Listeners(listeners.TestListerner.class)
+
+//@Listeners(listeners.TestListener.class)
+
 public class BaseTest extends BasePage {
     
+
     protected static WebDriver driver;
 
-//  @Parameters({"browser"})
+
+//    @Parameters({"browser"})
     @BeforeSuite
     public void setUp() {
         
@@ -22,9 +27,7 @@ public class BaseTest extends BasePage {
 //        if (browserName == null || browserName.isEmpty()) {
 //            browserName = ConfigReader.getBrowserName("browser");
 //        }
-    	
-          String browserName = ConfigReader.getBrowserName("browser");
-        
+        String browserName = ConfigReader.getBrowserName("browser");
         // Initialize driver via BasePage logic
         BaseTest.driver = setupDriver(browserName); 
         
@@ -33,8 +36,16 @@ public class BaseTest extends BasePage {
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(timeout));
         driver.manage().timeouts().pageLoadTimeout(Duration.ofSeconds(timeout));
         driver.manage().window().maximize();
-   																																														
+//        driver.get("https://www.nilkamalfurniture.com/");
+        
+
     }
+    
+    public WebDriver getDriver(){
+    	return driver;
+    }
+
+
 
     @AfterSuite
     public void tearDown() {
@@ -42,4 +53,6 @@ public class BaseTest extends BasePage {
             driver.quit();
         }
     }
+    
+    
 }
