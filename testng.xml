@@ -9,25 +9,10 @@
 		<parameter name="browser" value="chrome" />
 
 		<classes>
-<<<<<<< HEAD
-			<class name="base.BaseTest" />
-		 <!--	<class name="tests.HomePageTest"/> -->
-<!--			<class name = "tests.LoginPageTest"/>-->
 
-
-			<!--<class name="tests.CheckoutPageTest"/>-->
-
-			<!-- <class name="tests.ProductListPageTest"/> -->
-
-		<!--	<class name="tests.ProductListPageTest"/>
-
-			<class name="tests.ProductPageTest"/>
-			<class name="tests.CartPageTest"/> -->
-			<class name="tests.CheckoutPageTest"/>
-=======
-			<!--<class name="base.BaseTest" />-->
+			<!--<class name="base.BaseTest" />
 			<class name = "tests.HomePageTest"/>
-			<class name = "tests.LoginPageTest"/>
+			<class name = "tests.LoginPageTest"/>-->
 			
 			<class name = "tests.ProductListPageTest"/>
 
@@ -36,12 +21,12 @@
 
 			<!--<class name="tests.CheckoutPageTest"/>-->
 
-			<!--<class name="tests.ProductListPageTest"/>-->
+			<!--<class name="tests.ProductListPageTest"/>
 			<class name="tests.ProductPageTest"/>
 			<class name="tests.CartPageTest"/>
-			<!--<class name="tests.CheckoutPageTest"/>--> 
+			<class name="tests.CheckoutPageTest"/>-->
 
->>>>>>> master
+
 
 		</classes>
 	</test> <!-- Test -->

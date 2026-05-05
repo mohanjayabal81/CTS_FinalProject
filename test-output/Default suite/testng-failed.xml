@@ -8,7 +8,8 @@
           <include name="setUp"/>
           <include name="tearDown"/>
           <include name="setup"/>
-          <include name="verifySortBy"/>
+          <include name="verifyPriceFilterWorks"/>
+          <include name="verifyCategoryFilterWorks"/>
         </methods>
       </class> <!-- tests.ProductListPageTest -->
     </classes>

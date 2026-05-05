@@ -39,6 +39,11 @@ public class TestListener implements ITestListener {
     }
 
     @Override
+    public void onTestSkipped(ITestResult result) {
+    	write(result.getName() , "SKIP");
+    }
+    
+    @Override
     public void onTestFailure(ITestResult result) {
     	Object testClass = result.getInstance();
         WebDriver driver = ((BaseTest) testClass).getDriver();
@@ -52,6 +57,7 @@ public class TestListener implements ITestListener {
             }
         write(result.getName(), "FAIL");
     }
+    
 
     @Override
     public void onFinish(ITestContext context) {

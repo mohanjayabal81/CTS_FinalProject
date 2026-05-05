@@ -199,9 +199,9 @@ public class ProductListPage {
 
         System.out.println("----- List of Products -----");
 
-//        int count = Math.min(3, Math.min(titles.size(), prices.size()));
+        int count = Math.min(3, Math.min(titles.size(), prices.size()));
 
-        for (int i = 0; i < titles.size(); i++) {
+        for (int i = 0; i < count ; i++) {
             System.out.println(
                     titles.get(i).getText() + " --> " + prices.get(i).getText()
             );

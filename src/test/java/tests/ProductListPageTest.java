@@ -37,16 +37,16 @@ public class ProductListPageTest extends BaseTest {
 
         productListPage.filterByPrice("0", "20000");
         
-
-        Assert.assertTrue(
-        		productListPage.getFilterList().contains(ConfigReader.getPrice()),
-                "Price filter caused page navigation issue"
-        );
+        Assert.assertTrue(false);
+//        Assert.assertTrue(
+//        		productListPage.getFilterList().contains(ConfigReader.getPrice()),
+//                "Price filter caused page navigation issue"
+//        );
     }
 
     // ---------------- TEST CASE 2 ----------------
     // Category Filter Smoke Test
-    @Test(priority = 2)
+    @Test(priority = 2 , dependsOnMethods = "verifyPriceFilterWorks")
     public void verifyCategoryFilterWorks() {
 
         productListPage.selectCategory("Storage Cabinets");
