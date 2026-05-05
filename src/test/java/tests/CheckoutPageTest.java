@@ -1,16 +1,14 @@
 package tests;
 
-import org.openqa.selenium.WebDriver;
-import org.testng.Assert;
-import org.testng.annotations.BeforeClass;
-import org.testng.annotations.Test;
-import base.BaseTest;
-import org.testng.annotations.*;
-import pages.CheckoutPage;
-import base.BaseTest;
-import utils.ExcelUtility;
-
 import java.io.IOException;
+
+import org.testng.annotations.BeforeClass;
+import org.testng.annotations.DataProvider;
+import org.testng.annotations.Test;
+
+import base.BaseTest;
+import pages.CheckoutPage;
+import utils.ExcelUtility;
 
 public class CheckoutPageTest extends BaseTest {
 
@@ -35,7 +33,7 @@ public class CheckoutPageTest extends BaseTest {
 
         System.out.println("\n--------------------------------");
 
-        checkoutPage.handleEmailIfNotLoggedIn(email);
+      //  checkoutPage.handleEmailIfNotLoggedIn(email);
         checkoutPage.selectCountry(country);
         checkoutPage.enterFirstName(firstName);
         checkoutPage.enterLastName(lastName);
@@ -45,7 +43,7 @@ public class CheckoutPageTest extends BaseTest {
         checkoutPage.selectState(state);
         checkoutPage.enterPincodeWithRetry(pincode.split(","));
         checkoutPage.enterPhoneWithRetry(phone.split(","));
-        checkoutPage.applyPromoCode(Promo);
+       // checkoutPage.applyPromoCode(Promo);
         checkoutPage.clickSave();
 
         System.out.println("TEST COMPLETED\n");

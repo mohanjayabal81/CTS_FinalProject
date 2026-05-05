@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<<<<<<< HEAD
 <testng-results ignored="0" total="23" passed="21" failed="1" skipped="1">
   <reporter-output>
   </reporter-output>
@@ -12,6 +13,21 @@
           </reporter-output>
         </test-method> <!-- setup -->
         <test-method signature="testCheckoutFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.CheckoutPageTest@1e800aaa]" started-at="2026-05-05T13:30:24 IST" name="testCheckoutFlow" data-provider="checkoutData" finished-at="2026-05-05T13:30:50 IST" duration-ms="26160" status="PASS">
+=======
+<testng-results ignored="0" total="23" passed="23" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-05T10:33:10 IST" name="NilKamal Testing" finished-at="2026-05-05T10:34:28 IST" duration-ms="78118">
+    <groups>
+    </groups>
+    <test started-at="2026-05-05T10:33:10 IST" name="Test" finished-at="2026-05-05T10:34:28 IST" duration-ms="78118">
+      <class name="tests.CheckoutPageTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.CheckoutPageTest@3eb738bb]" started-at="2026-05-05T10:34:11 IST" name="setup" finished-at="2026-05-05T10:34:11 IST" duration-ms="53" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testCheckoutFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.CheckoutPageTest@3eb738bb]" started-at="2026-05-05T10:34:11 IST" name="testCheckoutFlow" data-provider="checkoutData" finished-at="2026-05-05T10:34:14 IST" duration-ms="3588" status="PASS">
+>>>>>>> 609aa83b35a7e2c54677e4cc766c1043d70de05a
           <params>
             <param index="0">
               <value>
@@ -69,6 +85,7 @@
               </value>
             </param>
           </params>
+<<<<<<< HEAD
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testCheckoutFlow -->
@@ -463,6 +480,332 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           </reporter-output>
         </test-method> <!-- LoginPageVerification -->
         <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@477b4cdf]" started-at="2026-05-05T13:29:17 IST" name="login" data-provider="loginData" finished-at="2026-05-05T13:29:25 IST" duration-ms="7438" status="PASS">
+=======
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCheckoutFlow -->
+        <test-method signature="testCheckoutFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.CheckoutPageTest@3eb738bb]" started-at="2026-05-05T10:34:14 IST" name="testCheckoutFlow" data-provider="checkoutData" finished-at="2026-05-05T10:34:18 IST" duration-ms="3426" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[arjun.kumar01@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[India]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Arjun]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Kumar]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[MG Road]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[Flat 12B]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[Bengaluru]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[Karnataka]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[560001,560034]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[9012345678,9988776655]]>
+              </value>
+            </param>
+            <param index="10">
+              <value>
+                <![CDATA[NKCG500]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCheckoutFlow -->
+        <test-method signature="testCheckoutFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.CheckoutPageTest@3eb738bb]" started-at="2026-05-05T10:34:18 IST" name="testCheckoutFlow" data-provider="checkoutData" finished-at="2026-05-05T10:34:21 IST" duration-ms="3526" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[priya.sharma99@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[India]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Priya]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Sharma]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Sector 21]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[Flat 302]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[Chandigarh]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[Punjab]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[160022,160017]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[9090909090,8888888888]]>
+              </value>
+            </param>
+            <param index="10">
+              <value>
+                <![CDATA[NKCG500]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCheckoutFlow -->
+        <test-method signature="testCheckoutFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.CheckoutPageTest@3eb738bb]" started-at="2026-05-05T10:34:21 IST" name="testCheckoutFlow" data-provider="checkoutData" finished-at="2026-05-05T10:34:25 IST" duration-ms="3485" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[rahul.verma88@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[India]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Rahul]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Verma]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Andheri East]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[Apt 7A]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[Mumbai]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[Maharashtra]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[400069,400001]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[9871234567,9123456780]]>
+              </value>
+            </param>
+            <param index="10">
+              <value>
+                <![CDATA[NKCG500]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCheckoutFlow -->
+        <test-method signature="testCheckoutFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.CheckoutPageTest@3eb738bb]" started-at="2026-05-05T10:34:25 IST" name="testCheckoutFlow" data-provider="checkoutData" finished-at="2026-05-05T10:34:28 IST" duration-ms="3262" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[ananya.iyer77@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[India]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Ananya]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Iyer]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[T Nagar]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[Flat 5C]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[Chennai]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[Tamil Nadu]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[600017,600033]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[9001234567,9011122233]]>
+              </value>
+            </param>
+            <param index="10">
+              <value>
+                <![CDATA[NKCG500]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCheckoutFlow -->
+      </class> <!-- tests.CheckoutPageTest -->
+      <class name="tests.CartPageTest">
+        <test-method signature="verifyCartPage()[pri:8, instance:tests.CartPageTest@233795b6]" started-at="2026-05-05T10:34:05 IST" name="verifyCartPage" finished-at="2026-05-05T10:34:05 IST" duration-ms="260" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCartPage -->
+        <test-method signature="verifyProductCount()[pri:9, instance:tests.CartPageTest@233795b6]" started-at="2026-05-05T10:34:05 IST" name="verifyProductCount" finished-at="2026-05-05T10:34:05 IST" duration-ms="54" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductCount -->
+        <test-method signature="PriceValidation()[pri:10, instance:tests.CartPageTest@233795b6]" started-at="2026-05-05T10:34:05 IST" name="PriceValidation" finished-at="2026-05-05T10:34:05 IST" duration-ms="97" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- PriceValidation -->
+        <test-method signature="clickCheckOut()[pri:11, instance:tests.CartPageTest@233795b6]" started-at="2026-05-05T10:34:05 IST" name="clickCheckOut" finished-at="2026-05-05T10:34:11 IST" duration-ms="5166" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickCheckOut -->
+      </class> <!-- tests.CartPageTest -->
+      <class name="tests.HomePageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.HomePageTest@7dcf94f8]" started-at="2026-05-05T10:33:04 IST" name="setUp" finished-at="2026-05-05T10:33:10 IST" duration-ms="5481" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="basic_setup()[pri:0, instance:tests.HomePageTest@7dcf94f8]" started-at="2026-05-05T10:33:12 IST" name="basic_setup" finished-at="2026-05-05T10:33:16 IST" duration-ms="4348" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- basic_setup -->
+        <test-method signature="verifyHomePageLogo()[pri:1, instance:tests.HomePageTest@7dcf94f8]" started-at="2026-05-05T10:33:16 IST" name="verifyHomePageLogo" finished-at="2026-05-05T10:33:16 IST" duration-ms="163" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHomePageLogo -->
+        <test-method signature="verifySearchFunctionality()[pri:2, instance:tests.HomePageTest@7dcf94f8]" started-at="2026-05-05T10:33:17 IST" name="verifySearchFunctionality" finished-at="2026-05-05T10:33:20 IST" duration-ms="2929" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySearchFunctionality -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.HomePageTest@7dcf94f8]" started-at="2026-05-05T10:34:28 IST" name="tearDown" finished-at="2026-05-05T10:34:39 IST" duration-ms="11031" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.HomePageTest -->
+      <class name="tests.ProductListPageTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ProductListPageTest@77c2494c]" started-at="2026-05-05T10:33:36 IST" name="setup" finished-at="2026-05-05T10:33:43 IST" duration-ms="7258" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyPriceFilterWorks()[pri:1, instance:tests.ProductListPageTest@77c2494c]" started-at="2026-05-05T10:33:43 IST" name="verifyPriceFilterWorks" finished-at="2026-05-05T10:33:47 IST" duration-ms="3951" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPriceFilterWorks -->
+        <test-method signature="verifyCategoryFilterWorks()[pri:2, instance:tests.ProductListPageTest@77c2494c]" started-at="2026-05-05T10:33:47 IST" name="verifyCategoryFilterWorks" finished-at="2026-05-05T10:33:51 IST" duration-ms="3069" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCategoryFilterWorks -->
+        <test-method signature="verifyMaterialFilterWorks()[pri:3, instance:tests.ProductListPageTest@77c2494c]" started-at="2026-05-05T10:33:51 IST" name="verifyMaterialFilterWorks" finished-at="2026-05-05T10:33:53 IST" duration-ms="2939" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyMaterialFilterWorks -->
+        <test-method signature="verifySortBy()[pri:4, instance:tests.ProductListPageTest@77c2494c]" started-at="2026-05-05T10:33:54 IST" name="verifySortBy" finished-at="2026-05-05T10:33:57 IST" duration-ms="3055" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySortBy -->
+        <test-method signature="verifyUserNavigatesToProductPage()[pri:5, instance:tests.ProductListPageTest@77c2494c]" started-at="2026-05-05T10:33:57 IST" name="verifyUserNavigatesToProductPage" finished-at="2026-05-05T10:34:01 IST" duration-ms="4135" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserNavigatesToProductPage -->
+      </class> <!-- tests.ProductListPageTest -->
+      <class name="tests.LoginPageTest">
+        <test-method is-config="true" signature="basic_setup()[pri:0, instance:tests.LoginPageTest@477b4cdf]" started-at="2026-05-05T10:33:20 IST" name="basic_setup" finished-at="2026-05-05T10:33:22 IST" duration-ms="2674" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- basic_setup -->
+        <test-method signature="LoginPageVerification()[pri:0, instance:tests.LoginPageTest@477b4cdf]" started-at="2026-05-05T10:33:22 IST" name="LoginPageVerification" finished-at="2026-05-05T10:33:22 IST" duration-ms="29" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginPageVerification -->
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@477b4cdf]" started-at="2026-05-05T10:33:22 IST" name="login" data-provider="loginData" finished-at="2026-05-05T10:33:26 IST" duration-ms="3913" status="PASS">
+>>>>>>> 609aa83b35a7e2c54677e4cc766c1043d70de05a
           <params>
             <param index="0">
               <value>
@@ -478,7 +821,11 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- login -->
+<<<<<<< HEAD
         <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@477b4cdf]" started-at="2026-05-05T13:29:25 IST" name="login" data-provider="loginData" finished-at="2026-05-05T13:29:26 IST" duration-ms="1164" status="PASS">
+=======
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@477b4cdf]" started-at="2026-05-05T10:33:26 IST" name="login" data-provider="loginData" finished-at="2026-05-05T10:33:27 IST" duration-ms="490" status="PASS">
+>>>>>>> 609aa83b35a7e2c54677e4cc766c1043d70de05a
           <params>
             <param index="0">
               <value>
@@ -494,7 +841,11 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- login -->
+<<<<<<< HEAD
         <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@477b4cdf]" started-at="2026-05-05T13:29:26 IST" name="login" data-provider="loginData" finished-at="2026-05-05T13:29:32 IST" duration-ms="5723" status="PASS">
+=======
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@477b4cdf]" started-at="2026-05-05T10:33:27 IST" name="login" data-provider="loginData" finished-at="2026-05-05T10:33:32 IST" duration-ms="5013" status="PASS">
+>>>>>>> 609aa83b35a7e2c54677e4cc766c1043d70de05a
           <params>
             <param index="0">
               <value>
@@ -510,7 +861,11 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- login -->
+<<<<<<< HEAD
         <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@477b4cdf]" started-at="2026-05-05T13:29:32 IST" name="login" data-provider="loginData" finished-at="2026-05-05T13:29:36 IST" duration-ms="4176" status="PASS">
+=======
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@477b4cdf]" started-at="2026-05-05T10:33:32 IST" name="login" data-provider="loginData" finished-at="2026-05-05T10:33:36 IST" duration-ms="4286" status="PASS">
+>>>>>>> 609aa83b35a7e2c54677e4cc766c1043d70de05a
           <params>
             <param index="0">
               <value>
@@ -528,6 +883,7 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
         </test-method> <!-- login -->
       </class> <!-- tests.LoginPageTest -->
       <class name="tests.ProductPageTest">
+<<<<<<< HEAD
         <test-method is-config="true" signature="setup()[pri:0, instance:tests.ProductPageTest@3eb738bb]" started-at="2026-05-05T13:30:11 IST" name="setup" finished-at="2026-05-05T13:30:11 IST" duration-ms="47" status="PASS">
           <reporter-output>
           </reporter-output>
@@ -537,6 +893,17 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           </reporter-output>
         </test-method> <!-- verifyProductPage -->
         <test-method signature="verifyAddToCart()[pri:7, instance:tests.ProductPageTest@3eb738bb]" started-at="2026-05-05T13:30:12 IST" name="verifyAddToCart" finished-at="2026-05-05T13:30:15 IST" duration-ms="3525" status="PASS">
+=======
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ProductPageTest@f5958c9]" started-at="2026-05-05T10:34:01 IST" name="setup" finished-at="2026-05-05T10:34:01 IST" duration-ms="29" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyProductPage()[pri:6, instance:tests.ProductPageTest@f5958c9]" started-at="2026-05-05T10:34:01 IST" name="verifyProductPage" finished-at="2026-05-05T10:34:01 IST" duration-ms="101" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductPage -->
+        <test-method signature="verifyAddToCart()[pri:7, instance:tests.ProductPageTest@f5958c9]" started-at="2026-05-05T10:34:01 IST" name="verifyAddToCart" finished-at="2026-05-05T10:34:05 IST" duration-ms="3843" status="PASS">
+>>>>>>> 609aa83b35a7e2c54677e4cc766c1043d70de05a
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyAddToCart -->

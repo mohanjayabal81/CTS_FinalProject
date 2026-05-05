@@ -135,8 +135,12 @@ public class ProductListPage {
         By checkbox = By.xpath(
                 "//input[@name='filter.p.m.custom.category' and @value='" + categoryName + "']"
         );
-
-        waitClickable(checkbox).click();
+        
+        WebElement ele = waitClickable(checkbox);
+        
+        if(!ele.isSelected()) {
+        ele.click();
+        }
         stabilizeGrid();
     }
 
