@@ -1,10 +1,17 @@
 package pages;
 
-import config.ConfigReader;
+
+
+
+
+import java.util.List;
+
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
-import org.openqa.selenium.support.FindBy;
+
+import config.ConfigReader;
+
 import utils.WaitUtils;
 
 public class CartPage {
@@ -15,16 +22,24 @@ public class CartPage {
     private By cartCount = By.xpath("//span[contains(@class, 'cart_count')]");
     private By wishlistCount=By.xpath("//span[contains(@class, 'iWishCount')]");
     private By cartIcon = By.xpath("//div[@class='cart_container hi']");
-    private By checkoutButton = By.xpath("//input[@class='action_button reverse']");
+
+    private By checkouttxt = By.xpath("//span[@class='shipping__title']");
+    private By cartItemList=By.xpath("//ul[@class='cart_items js-cart_items clearfix']/li/div[2]/div/strong/span");
+    private By checkoutButton=By.xpath("//input[@value='Checkout']");
+    private By cartactualPrice=By.xpath("//div[@class='mySideCartBtn']/ul/li/span/span");
+
 
     public CartPage(WebDriver driver) {
         this.driver = driver;
         this.timeout = Integer.parseInt(ConfigReader.getTimeout("timeout"));
     }
 
+
+    
     public String getCartCount() {
         return WaitUtils.waitForVisibility(driver, cartCount, timeout).getText();
     }
+    
 
     public String getWishlistCountText() {
         return WaitUtils.waitForVisibility(driver, wishlistCount, timeout).getText();
@@ -34,7 +49,43 @@ public class CartPage {
         WaitUtils.waitForClickable(driver, cartIcon, timeout).click();
     }
 
-    public void proceedToCheckout() {
+    
+    public String verifyCart() {
+    	String txt=WaitUtils.waitForVisibility(driver, checkouttxt, timeout).getText();
+    	return txt;
+    }
+    
+    public double getCartPrice() {
+    	double sum=0;
+		List<WebElement> prices = WaitUtils.waitForVisibilityOfElements(driver,cartItemList,timeout);
+		for (WebElement e : prices) {
+		    String txt1 = e.getText();
+		    double value = cleanPrice(txt1);
+
+		    System.out.println("Cleaned price: " + value);
+		    
+		    sum += value;
+		}
+		System.out.println("Total:-"+sum);
+		return sum;
+    }
+    
+    public double getActualPrice() {
+    	String txt=WaitUtils.waitForVisibility(driver, cartactualPrice, timeout).getText();
+    	double actual=cleanPrice(txt);
+    	System.out.println("act:-"+actual);
+    	return actual;
+    }
+    
+    private static double cleanPrice(String price) {
+        price = price.replace(",", "");       // remove commas
+        price = price.replaceAll("[^0-9.]", ""); // keep only digits + decimal
+        return Double.parseDouble(price);
+    }
+    
+    public void proceedToCheckout() throws InterruptedException {
         WaitUtils.waitForClickable(driver, checkoutButton, timeout).click();
+        Thread.sleep(5000);
     }
 }
+

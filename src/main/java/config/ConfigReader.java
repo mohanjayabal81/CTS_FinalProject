@@ -31,12 +31,11 @@ public class ConfigReader {
     
     //base url
     public static String getBaseURL(String baseURL) {
-    	return properties.getProperty(baseURL);
+    	return properties.getProperty("site.homePage.url");
     	
     }
     
     //timeout
-    
     public static String getTimeout(String timeout) {
     	return properties.getProperty(timeout);
     	
@@ -56,10 +55,35 @@ public class ConfigReader {
     public static String getHomePageTitle(String homePageTitle) {
     	return properties.getProperty(homePageTitle);
     }
+<<<<<<< HEAD
 
     //filter sorter
     public static String getFilterSorter(String filter){
         return properties.getProperty(filter);
+=======
+    
+    public static String getExcelFilePath(String readOrWrite) {
+    	if(readOrWrite.equals("read"))
+    		return properties.getProperty("excelFilePath");
+    	else
+    		return properties.getProperty("excelWriteFilePath");
+    }
+    
+    public static String getFilterSorter(String filter){
+        return properties.getProperty(filter);
+    }
+    
+    public static String getPrice() {
+    	return properties.getProperty("site.productListPage.price");
+    }
+    
+    public static String getCategory() {
+    	return properties.getProperty("site.productListPage.category");
+    }
+    
+    public static String getMaterial() {
+    	return properties.getProperty("site.productListPage.material");
+>>>>>>> 7f432014f63827d6aeb8ef92f230a8d408726435
     }
     
 }
