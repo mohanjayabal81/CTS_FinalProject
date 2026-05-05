@@ -7,39 +7,21 @@
   <test thread-count="5" name="Test(failed)">
     <parameter name="browser" value="chrome"/>
     <classes>
-      <class name="tests.CheckoutPageTest">
+      <class name="tests.HomePageTest">
         <methods>
           <include name="setUp"/>
           <include name="tearDown"/>
-          <include name="setup"/>
-          <include name="testCheckoutFlow" invocation-numbers="0 1 2 3 4"/>
+          <include name="basic_setup"/>
+          <include name="verifySearchFunctionality"/>
+          <include name="verifyHomePageLogo"/>
         </methods>
-      </class> <!-- tests.CheckoutPageTest -->
-      <class name="tests.ProductPageTest">
-        <methods>
-          <include name="setUp"/>
-          <include name="tearDown"/>
-          <include name="setup"/>
-          <include name="verifyAddToCart"/>
-          <include name="verifyProductPage"/>
-        </methods>
-      </class> <!-- tests.ProductPageTest -->
-      <class name="tests.CartPageTest">
-        <methods>
-          <include name="clickCheckOut"/>
-          <include name="setUp"/>
-          <include name="tearDown"/>
-          <include name="verifyProductCount"/>
-          <include name="verifyCartPage"/>
-          <include name="PriceValidation"/>
-        </methods>
-      </class> <!-- tests.CartPageTest -->
+      </class> <!-- tests.HomePageTest -->
       <class name="tests.ProductListPageTest">
         <methods>
           <include name="setUp"/>
           <include name="tearDown"/>
           <include name="setup"/>
-          <include name="verifyUserNavigatesToProductPage"/>
+          <include name="verifyCategoryFilterWorks"/>
         </methods>
       </class> <!-- tests.ProductListPageTest -->
     </classes>

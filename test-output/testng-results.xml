@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="23" passed="23" failed="0" skipped="0">
+<testng-results ignored="0" total="23" passed="20" failed="1" skipped="2">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-05-05T10:33:10 IST" name="NilKamal Testing" finished-at="2026-05-05T10:34:28 IST" duration-ms="78118">
+  <suite started-at="2026-05-05T11:56:17 IST" name="NilKamal Testing" finished-at="2026-05-05T11:58:09 IST" duration-ms="111425">
     <groups>
     </groups>
-    <test started-at="2026-05-05T10:33:10 IST" name="Test" finished-at="2026-05-05T10:34:28 IST" duration-ms="78118">
+    <test started-at="2026-05-05T11:56:17 IST" name="Test" finished-at="2026-05-05T11:58:09 IST" duration-ms="111425">
       <class name="tests.CheckoutPageTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.CheckoutPageTest@3eb738bb]" started-at="2026-05-05T10:34:11 IST" name="setup" finished-at="2026-05-05T10:34:11 IST" duration-ms="53" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.CheckoutPageTest@3eb738bb]" started-at="2026-05-05T11:57:26 IST" name="setup" finished-at="2026-05-05T11:57:26 IST" duration-ms="10" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="testCheckoutFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.CheckoutPageTest@3eb738bb]" started-at="2026-05-05T10:34:11 IST" name="testCheckoutFlow" data-provider="checkoutData" finished-at="2026-05-05T10:34:14 IST" duration-ms="3588" status="PASS">
+        <test-method signature="testCheckoutFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.CheckoutPageTest@3eb738bb]" started-at="2026-05-05T11:57:26 IST" name="testCheckoutFlow" data-provider="checkoutData" finished-at="2026-05-05T11:57:41 IST" duration-ms="14634" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -72,7 +72,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testCheckoutFlow -->
-        <test-method signature="testCheckoutFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.CheckoutPageTest@3eb738bb]" started-at="2026-05-05T10:34:14 IST" name="testCheckoutFlow" data-provider="checkoutData" finished-at="2026-05-05T10:34:18 IST" duration-ms="3426" status="PASS">
+        <test-method signature="testCheckoutFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.CheckoutPageTest@3eb738bb]" started-at="2026-05-05T11:57:41 IST" name="testCheckoutFlow" data-provider="checkoutData" finished-at="2026-05-05T11:57:48 IST" duration-ms="6967" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -133,7 +133,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testCheckoutFlow -->
-        <test-method signature="testCheckoutFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.CheckoutPageTest@3eb738bb]" started-at="2026-05-05T10:34:18 IST" name="testCheckoutFlow" data-provider="checkoutData" finished-at="2026-05-05T10:34:21 IST" duration-ms="3526" status="PASS">
+        <test-method signature="testCheckoutFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.CheckoutPageTest@3eb738bb]" started-at="2026-05-05T11:57:48 IST" name="testCheckoutFlow" data-provider="checkoutData" finished-at="2026-05-05T11:57:55 IST" duration-ms="6829" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -194,7 +194,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testCheckoutFlow -->
-        <test-method signature="testCheckoutFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.CheckoutPageTest@3eb738bb]" started-at="2026-05-05T10:34:21 IST" name="testCheckoutFlow" data-provider="checkoutData" finished-at="2026-05-05T10:34:25 IST" duration-ms="3485" status="PASS">
+        <test-method signature="testCheckoutFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.CheckoutPageTest@3eb738bb]" started-at="2026-05-05T11:57:55 IST" name="testCheckoutFlow" data-provider="checkoutData" finished-at="2026-05-05T11:58:02 IST" duration-ms="6988" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -255,7 +255,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testCheckoutFlow -->
-        <test-method signature="testCheckoutFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.CheckoutPageTest@3eb738bb]" started-at="2026-05-05T10:34:25 IST" name="testCheckoutFlow" data-provider="checkoutData" finished-at="2026-05-05T10:34:28 IST" duration-ms="3262" status="PASS">
+        <test-method signature="testCheckoutFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.CheckoutPageTest@3eb738bb]" started-at="2026-05-05T11:58:02 IST" name="testCheckoutFlow" data-provider="checkoutData" finished-at="2026-05-05T11:58:09 IST" duration-ms="6855" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -318,81 +318,297 @@
         </test-method> <!-- testCheckoutFlow -->
       </class> <!-- tests.CheckoutPageTest -->
       <class name="tests.CartPageTest">
-        <test-method signature="verifyCartPage()[pri:8, instance:tests.CartPageTest@233795b6]" started-at="2026-05-05T10:34:05 IST" name="verifyCartPage" finished-at="2026-05-05T10:34:05 IST" duration-ms="260" status="PASS">
+        <test-method signature="verifyCartPage()[pri:8, instance:tests.CartPageTest@233795b6]" started-at="2026-05-05T11:57:19 IST" name="verifyCartPage" finished-at="2026-05-05T11:57:20 IST" duration-ms="988" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyCartPage -->
-        <test-method signature="verifyProductCount()[pri:9, instance:tests.CartPageTest@233795b6]" started-at="2026-05-05T10:34:05 IST" name="verifyProductCount" finished-at="2026-05-05T10:34:05 IST" duration-ms="54" status="PASS">
+        <test-method signature="verifyProductCount()[pri:9, instance:tests.CartPageTest@233795b6]" started-at="2026-05-05T11:57:20 IST" name="verifyProductCount" finished-at="2026-05-05T11:57:20 IST" duration-ms="85" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyProductCount -->
-        <test-method signature="PriceValidation()[pri:10, instance:tests.CartPageTest@233795b6]" started-at="2026-05-05T10:34:05 IST" name="PriceValidation" finished-at="2026-05-05T10:34:05 IST" duration-ms="97" status="PASS">
+        <test-method signature="PriceValidation()[pri:10, instance:tests.CartPageTest@233795b6]" started-at="2026-05-05T11:57:20 IST" name="PriceValidation" finished-at="2026-05-05T11:57:21 IST" duration-ms="190" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- PriceValidation -->
-        <test-method signature="clickCheckOut()[pri:11, instance:tests.CartPageTest@233795b6]" started-at="2026-05-05T10:34:05 IST" name="clickCheckOut" finished-at="2026-05-05T10:34:11 IST" duration-ms="5166" status="PASS">
+        <test-method signature="clickCheckOut()[pri:11, instance:tests.CartPageTest@233795b6]" started-at="2026-05-05T11:57:21 IST" name="clickCheckOut" finished-at="2026-05-05T11:57:26 IST" duration-ms="5365" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- clickCheckOut -->
       </class> <!-- tests.CartPageTest -->
       <class name="tests.HomePageTest">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.HomePageTest@7dcf94f8]" started-at="2026-05-05T10:33:04 IST" name="setUp" finished-at="2026-05-05T10:33:10 IST" duration-ms="5481" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.HomePageTest@7dcf94f8]" started-at="2026-05-05T11:56:12 IST" name="setUp" finished-at="2026-05-05T11:56:17 IST" duration-ms="5734" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="basic_setup()[pri:0, instance:tests.HomePageTest@7dcf94f8]" started-at="2026-05-05T10:33:12 IST" name="basic_setup" finished-at="2026-05-05T10:33:16 IST" duration-ms="4348" status="PASS">
+        <test-method is-config="true" signature="basic_setup()[pri:0, instance:tests.HomePageTest@7dcf94f8]" started-at="2026-05-05T11:56:20 IST" name="basic_setup" finished-at="2026-05-05T11:56:25 IST" duration-ms="5171" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[timeout: Timed out receiving message from renderer: 4.454
+  (Session info: chrome=146.0.7680.178)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [05432efc1906738c990294939fefa36d, get {url=https://www.nilkamalfurniture.com/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\2478573\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50589}, goog:processID: 13736, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50589/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 05432efc1906738c990294939fefa36d]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 4.454
+  (Session info: chrome=146.0.7680.178)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [05432efc1906738c990294939fefa36d, get {url=https://www.nilkamalfurniture.com/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\2478573\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50589}, goog:processID: 13736, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50589/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 05432efc1906738c990294939fefa36d
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:300)
+at tests.HomePageTest.basic_setup(HomePageTest.java:19)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- basic_setup -->
-        <test-method signature="verifyHomePageLogo()[pri:1, instance:tests.HomePageTest@7dcf94f8]" started-at="2026-05-05T10:33:16 IST" name="verifyHomePageLogo" finished-at="2026-05-05T10:33:16 IST" duration-ms="163" status="PASS">
+        <test-method signature="verifyHomePageLogo()[pri:1, instance:tests.HomePageTest@7dcf94f8]" started-at="2026-05-05T11:56:25 IST" name="verifyHomePageLogo" finished-at="2026-05-05T11:56:25 IST" duration-ms="0" status="SKIP">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[timeout: Timed out receiving message from renderer: 4.454
+  (Session info: chrome=146.0.7680.178)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [05432efc1906738c990294939fefa36d, get {url=https://www.nilkamalfurniture.com/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\2478573\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50589}, goog:processID: 13736, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50589/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 05432efc1906738c990294939fefa36d]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 4.454
+  (Session info: chrome=146.0.7680.178)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [05432efc1906738c990294939fefa36d, get {url=https://www.nilkamalfurniture.com/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\2478573\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50589}, goog:processID: 13736, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50589/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 05432efc1906738c990294939fefa36d
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:300)
+at tests.HomePageTest.basic_setup(HomePageTest.java:19)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyHomePageLogo -->
-        <test-method signature="verifySearchFunctionality()[pri:2, instance:tests.HomePageTest@7dcf94f8]" started-at="2026-05-05T10:33:17 IST" name="verifySearchFunctionality" finished-at="2026-05-05T10:33:20 IST" duration-ms="2929" status="PASS">
+        <test-method signature="verifySearchFunctionality()[pri:2, instance:tests.HomePageTest@7dcf94f8]" started-at="2026-05-05T11:56:26 IST" name="verifySearchFunctionality" finished-at="2026-05-05T11:56:26 IST" duration-ms="0" status="SKIP">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[timeout: Timed out receiving message from renderer: 4.454
+  (Session info: chrome=146.0.7680.178)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [05432efc1906738c990294939fefa36d, get {url=https://www.nilkamalfurniture.com/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\2478573\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50589}, goog:processID: 13736, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50589/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 05432efc1906738c990294939fefa36d]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 4.454
+  (Session info: chrome=146.0.7680.178)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [05432efc1906738c990294939fefa36d, get {url=https://www.nilkamalfurniture.com/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\2478573\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50589}, goog:processID: 13736, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50589/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 05432efc1906738c990294939fefa36d
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:300)
+at tests.HomePageTest.basic_setup(HomePageTest.java:19)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifySearchFunctionality -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.HomePageTest@7dcf94f8]" started-at="2026-05-05T10:34:28 IST" name="tearDown" finished-at="2026-05-05T10:34:39 IST" duration-ms="11031" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.HomePageTest@7dcf94f8]" started-at="2026-05-05T11:58:09 IST" name="tearDown" finished-at="2026-05-05T11:58:09 IST" duration-ms="0" status="SKIP">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- tests.HomePageTest -->
       <class name="tests.ProductListPageTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ProductListPageTest@77c2494c]" started-at="2026-05-05T10:33:36 IST" name="setup" finished-at="2026-05-05T10:33:43 IST" duration-ms="7258" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ProductListPageTest@77c2494c]" started-at="2026-05-05T11:56:47 IST" name="setup" finished-at="2026-05-05T11:56:51 IST" duration-ms="4691" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="verifyPriceFilterWorks()[pri:1, instance:tests.ProductListPageTest@77c2494c]" started-at="2026-05-05T10:33:43 IST" name="verifyPriceFilterWorks" finished-at="2026-05-05T10:33:47 IST" duration-ms="3951" status="PASS">
+        <test-method signature="verifyPriceFilterWorks()[pri:1, instance:tests.ProductListPageTest@77c2494c]" started-at="2026-05-05T11:56:51 IST" name="verifyPriceFilterWorks" finished-at="2026-05-05T11:56:59 IST" duration-ms="7332" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyPriceFilterWorks -->
-        <test-method signature="verifyCategoryFilterWorks()[pri:2, instance:tests.ProductListPageTest@77c2494c]" started-at="2026-05-05T10:33:47 IST" name="verifyCategoryFilterWorks" finished-at="2026-05-05T10:33:51 IST" duration-ms="3069" status="PASS">
+        <test-method signature="verifyCategoryFilterWorks()[pri:2, instance:tests.ProductListPageTest@77c2494c]" started-at="2026-05-05T11:56:59 IST" name="verifyCategoryFilterWorks" finished-at="2026-05-05T11:57:02 IST" duration-ms="3469" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Category filter did not show products expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Category filter did not show products expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at tests.ProductListPageTest.verifyCategoryFilterWorks(ProductListPageTest.java:57)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyCategoryFilterWorks -->
-        <test-method signature="verifyMaterialFilterWorks()[pri:3, instance:tests.ProductListPageTest@77c2494c]" started-at="2026-05-05T10:33:51 IST" name="verifyMaterialFilterWorks" finished-at="2026-05-05T10:33:53 IST" duration-ms="2939" status="PASS">
+        <test-method signature="verifyMaterialFilterWorks()[pri:3, instance:tests.ProductListPageTest@77c2494c]" started-at="2026-05-05T11:57:03 IST" name="verifyMaterialFilterWorks" finished-at="2026-05-05T11:57:06 IST" duration-ms="3227" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyMaterialFilterWorks -->
-        <test-method signature="verifySortBy()[pri:4, instance:tests.ProductListPageTest@77c2494c]" started-at="2026-05-05T10:33:54 IST" name="verifySortBy" finished-at="2026-05-05T10:33:57 IST" duration-ms="3055" status="PASS">
+        <test-method signature="verifySortBy()[pri:4, instance:tests.ProductListPageTest@77c2494c]" started-at="2026-05-05T11:57:06 IST" name="verifySortBy" finished-at="2026-05-05T11:57:09 IST" duration-ms="3217" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifySortBy -->
-        <test-method signature="verifyUserNavigatesToProductPage()[pri:5, instance:tests.ProductListPageTest@77c2494c]" started-at="2026-05-05T10:33:57 IST" name="verifyUserNavigatesToProductPage" finished-at="2026-05-05T10:34:01 IST" duration-ms="4135" status="PASS">
+        <test-method signature="verifyUserNavigatesToProductPage()[pri:5, instance:tests.ProductListPageTest@77c2494c]" started-at="2026-05-05T11:57:09 IST" name="verifyUserNavigatesToProductPage" finished-at="2026-05-05T11:57:14 IST" duration-ms="4896" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyUserNavigatesToProductPage -->
       </class> <!-- tests.ProductListPageTest -->
       <class name="tests.LoginPageTest">
-        <test-method is-config="true" signature="basic_setup()[pri:0, instance:tests.LoginPageTest@477b4cdf]" started-at="2026-05-05T10:33:20 IST" name="basic_setup" finished-at="2026-05-05T10:33:22 IST" duration-ms="2674" status="PASS">
+        <test-method is-config="true" signature="basic_setup()[pri:0, instance:tests.LoginPageTest@477b4cdf]" started-at="2026-05-05T11:56:26 IST" name="basic_setup" finished-at="2026-05-05T11:56:29 IST" duration-ms="3079" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- basic_setup -->
-        <test-method signature="LoginPageVerification()[pri:0, instance:tests.LoginPageTest@477b4cdf]" started-at="2026-05-05T10:33:22 IST" name="LoginPageVerification" finished-at="2026-05-05T10:33:22 IST" duration-ms="29" status="PASS">
+        <test-method signature="LoginPageVerification()[pri:0, instance:tests.LoginPageTest@477b4cdf]" started-at="2026-05-05T11:56:29 IST" name="LoginPageVerification" finished-at="2026-05-05T11:56:29 IST" duration-ms="68" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- LoginPageVerification -->
-        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@477b4cdf]" started-at="2026-05-05T10:33:22 IST" name="login" data-provider="loginData" finished-at="2026-05-05T10:33:26 IST" duration-ms="3913" status="PASS">
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@477b4cdf]" started-at="2026-05-05T11:56:29 IST" name="login" data-provider="loginData" finished-at="2026-05-05T11:56:34 IST" duration-ms="4868" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -408,7 +624,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- login -->
-        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@477b4cdf]" started-at="2026-05-05T10:33:26 IST" name="login" data-provider="loginData" finished-at="2026-05-05T10:33:27 IST" duration-ms="490" status="PASS">
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@477b4cdf]" started-at="2026-05-05T11:56:34 IST" name="login" data-provider="loginData" finished-at="2026-05-05T11:56:35 IST" duration-ms="1055" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -424,7 +640,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- login -->
-        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@477b4cdf]" started-at="2026-05-05T10:33:27 IST" name="login" data-provider="loginData" finished-at="2026-05-05T10:33:32 IST" duration-ms="5013" status="PASS">
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@477b4cdf]" started-at="2026-05-05T11:56:35 IST" name="login" data-provider="loginData" finished-at="2026-05-05T11:56:41 IST" duration-ms="5615" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -440,7 +656,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- login -->
-        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@477b4cdf]" started-at="2026-05-05T10:33:32 IST" name="login" data-provider="loginData" finished-at="2026-05-05T10:33:36 IST" duration-ms="4286" status="PASS">
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@477b4cdf]" started-at="2026-05-05T11:56:41 IST" name="login" data-provider="loginData" finished-at="2026-05-05T11:56:47 IST" duration-ms="5635" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -458,15 +674,15 @@
         </test-method> <!-- login -->
       </class> <!-- tests.LoginPageTest -->
       <class name="tests.ProductPageTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ProductPageTest@f5958c9]" started-at="2026-05-05T10:34:01 IST" name="setup" finished-at="2026-05-05T10:34:01 IST" duration-ms="29" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ProductPageTest@f5958c9]" started-at="2026-05-05T11:57:14 IST" name="setup" finished-at="2026-05-05T11:57:14 IST" duration-ms="44" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="verifyProductPage()[pri:6, instance:tests.ProductPageTest@f5958c9]" started-at="2026-05-05T10:34:01 IST" name="verifyProductPage" finished-at="2026-05-05T10:34:01 IST" duration-ms="101" status="PASS">
+        <test-method signature="verifyProductPage()[pri:6, instance:tests.ProductPageTest@f5958c9]" started-at="2026-05-05T11:57:14 IST" name="verifyProductPage" finished-at="2026-05-05T11:57:15 IST" duration-ms="171" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyProductPage -->
-        <test-method signature="verifyAddToCart()[pri:7, instance:tests.ProductPageTest@f5958c9]" started-at="2026-05-05T10:34:01 IST" name="verifyAddToCart" finished-at="2026-05-05T10:34:05 IST" duration-ms="3843" status="PASS">
+        <test-method signature="verifyAddToCart()[pri:7, instance:tests.ProductPageTest@f5958c9]" started-at="2026-05-05T11:57:15 IST" name="verifyAddToCart" finished-at="2026-05-05T11:57:19 IST" duration-ms="4592" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyAddToCart -->

@@ -1,16 +1,14 @@
 package tests;
 
-import org.openqa.selenium.WebDriver;
-import org.testng.Assert;
-import org.testng.annotations.BeforeClass;
-import org.testng.annotations.Test;
-import base.BaseTest;
-import org.testng.annotations.*;
-import pages.CheckoutPage;
-import base.BaseTest;
-import utils.ExcelUtility;
-
 import java.io.IOException;
+
+import org.testng.annotations.BeforeClass;
+import org.testng.annotations.DataProvider;
+import org.testng.annotations.Test;
+
+import base.BaseTest;
+import pages.CheckoutPage;
+import utils.ExcelUtility;
 
 public class CheckoutPageTest extends BaseTest {
 
