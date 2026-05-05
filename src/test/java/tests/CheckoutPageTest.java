@@ -19,7 +19,7 @@ public class CheckoutPageTest extends BaseTest {
     @BeforeClass
     public void setup() {
         checkoutPage = new CheckoutPage(driver);
-        driver.get("https://www.nilkamalfurniture.com/checkouts/cn/hWNBcZVTfdDA1mPDrDT9Kt8c/en-in?_r=AQABxVwq793YjgtUiH8-cNqNDsBPQVs-1FbkMWPe3tESu3M");
+        //driver.get("https://www.nilkamalfurniture.com/checkouts/cn/hWNBcZVTfdDA1mPDrDT9Kt8c/en-in?_r=AQABxVwq793YjgtUiH8-cNqNDsBPQVs-1FbkMWPe3tESu3M");
     }
 
     @DataProvider(name = "checkoutData")
