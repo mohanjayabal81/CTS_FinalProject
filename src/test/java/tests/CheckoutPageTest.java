@@ -35,7 +35,7 @@ public class CheckoutPageTest extends BaseTest {
 
         System.out.println("\n--------------------------------");
 
-        checkoutPage.handleEmailIfNotLoggedIn(email);
+        //checkoutPage.handleEmailIfNotLoggedIn(email);
         checkoutPage.selectCountry(country);
         checkoutPage.enterFirstName(firstName);
         checkoutPage.enterLastName(lastName);

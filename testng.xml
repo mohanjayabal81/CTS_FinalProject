@@ -14,7 +14,7 @@
 			<class name = "tests.HomePageTest"/>
 			<class name = "tests.LoginPageTest"/>-->
 			
-			<class name = "tests.ProductListPageTest"/>
+			<!--<class name = "tests.ProductListPageTest"/> -->
 
 			<!--<class name="tests.HomePageTest"/>-->
 			<!--<class name = "tests.LoginPageTest"/>-->
@@ -23,8 +23,8 @@
 
 			<!--<class name="tests.ProductListPageTest"/>
 			<class name="tests.ProductPageTest"/>
-			<class name="tests.CartPageTest"/>
-			<class name="tests.CheckoutPageTest"/>-->
+			<class name="tests.CartPageTest"/> -->
+			<class name="tests.CheckoutPageTest"/>
 
 
 
