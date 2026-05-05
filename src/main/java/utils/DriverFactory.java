@@ -54,10 +54,8 @@ public class DriverFactory {
 //            options.addArguments("user-agent=" + userAgent);
 //
             driver = new ChromeDriver(options);
-<<<<<<< HEAD
-//            driver.get("https://www.nilkamalfurniture.com/");
-=======
->>>>>>> 7f432014f63827d6aeb8ef92f230a8d408726435
+
+
 
         } else if (browserName.equalsIgnoreCase("edge")) {
 

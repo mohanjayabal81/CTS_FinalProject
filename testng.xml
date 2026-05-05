@@ -11,13 +11,7 @@
 		<classes>
 			<!--<class name="base.BaseTest" />-->
 			<class name="tests.HomePageTest"/>
-<<<<<<< HEAD
-			<!--<class name ="tests.LoginPageTest"/>-->
-			<class name="tests.ProductListPageTest"/>
-			<class name="tests.ProductPageTest"/>
-			<class name="tests.CartPageTest"/>
-			<class name="tests.CheckoutPageTest"/>
-=======
+
 			<class name = "tests.LoginPageTest"/>
 
 			<!--<class name="tests.CheckoutPageTest"/>-->
@@ -27,7 +21,7 @@
 			<class name="tests.CartPageTest"/>
 			<class name="tests.CheckoutPageTest"/> 
 
->>>>>>> 7f432014f63827d6aeb8ef92f230a8d408726435
+
 		</classes>
 	</test> <!-- Test -->
 </suite> <!--
