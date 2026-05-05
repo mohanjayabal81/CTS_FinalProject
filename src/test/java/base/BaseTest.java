@@ -5,12 +5,8 @@ import java.time.Duration;
 import org.openqa.selenium.WebDriver;
 import org.testng.annotations.AfterSuite;
 import org.testng.annotations.BeforeSuite;
-import org.testng.annotations.Listeners;
 
 import config.ConfigReader;
-import pages.CartPage;
-import pages.ProductListPage;
-import pages.ProductPage;
 
 
 //@Listeners(listeners.TestListerner.class)

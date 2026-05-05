@@ -55,12 +55,7 @@ public class ConfigReader {
     public static String getHomePageTitle(String homePageTitle) {
     	return properties.getProperty(homePageTitle);
     }
-<<<<<<< HEAD
 
-    //filter sorter
-    public static String getFilterSorter(String filter){
-        return properties.getProperty(filter);
-=======
     
     public static String getExcelFilePath(String readOrWrite) {
     	if(readOrWrite.equals("read"))
@@ -83,7 +78,7 @@ public class ConfigReader {
     
     public static String getMaterial() {
     	return properties.getProperty("site.productListPage.material");
->>>>>>> 7f432014f63827d6aeb8ef92f230a8d408726435
+
     }
     
 }
