@@ -10,12 +10,47 @@
       <class name="tests.CheckoutPageTest">
         <methods>
           <include name="setUp"/>
+<<<<<<< HEAD
           <include name="basic_setup"/>
           <include name="tearDown"/>
           <include name="testFillShippingInformation"/>
           <include name="testApplyDiscountCode"/>
         </methods>
       </class> <!-- tests.CheckoutPageTest -->
+=======
+          <include name="tearDown"/>
+          <include name="setup"/>
+          <include name="testCheckoutFlow" invocation-numbers="0 1 2 3 4"/>
+        </methods>
+      </class> <!-- tests.CheckoutPageTest -->
+      <class name="tests.ProductPageTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+          <include name="verifyAddToCart"/>
+          <include name="verifyProductPage"/>
+        </methods>
+      </class> <!-- tests.ProductPageTest -->
+      <class name="tests.CartPageTest">
+        <methods>
+          <include name="clickCheckOut"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="verifyProductCount"/>
+          <include name="verifyCartPage"/>
+          <include name="PriceValidation"/>
+        </methods>
+      </class> <!-- tests.CartPageTest -->
+      <class name="tests.ProductListPageTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+          <include name="verifyUserNavigatesToProductPage"/>
+        </methods>
+      </class> <!-- tests.ProductListPageTest -->
+>>>>>>> 7f432014f63827d6aeb8ef92f230a8d408726435
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [NilKamal Testing] -->

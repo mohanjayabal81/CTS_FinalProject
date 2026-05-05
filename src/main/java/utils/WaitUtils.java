@@ -30,6 +30,39 @@ public class WaitUtils {
         WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(timeoutInSeconds));
         return wait.until(ExpectedConditions.elementToBeClickable(element));
     }
+    
+    public static List<WebElement> waitForElements(WebDriver driver, List<WebElement> elements, int timeoutInSeconds) {
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(timeoutInSeconds));
+        wait.until(driver1 -> !elements.isEmpty());
+        return elements;
+    }
+    
+    public static void waitForGridReload(WebDriver driver, By locator, String oldFirstProduct, int timeout) {
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(timeout));
+        wait.until(ExpectedConditions.not(
+            ExpectedConditions.textToBe(locator, oldFirstProduct)
+        ));
+    }
+    
+
+
+    public static void waitForGridReload(WebDriver driver, By locator, int timeout, int oldSize) {
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(timeout));
+        wait.until(d -> driver.findElements(locator).size() != oldSize);
+    }
+
+    public static void waitForGridReload(WebDriver driver, By locator, int timeout) {
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(timeout));
+        WebElement oldFirst = driver.findElement(locator);
+        wait.until(ExpectedConditions.stalenessOf(oldFirst));
+    }
+    
+    //findList 
+    
+//    public static List<WebElement> waitForVisibilityOfElements(WebDriver driver, List<WebElement> locator, int timeout) {
+//		return getWait(driver, timeout)
+//                .until(ExpectedConditions.visibilityOfAllElementsLocatedBy(locator));
+//	}
 
     // ============================================================
     // BY LOCATOR METHODS (Using By)

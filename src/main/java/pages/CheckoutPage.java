@@ -1,145 +1,240 @@
 package pages;
 
-import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.WebElement;
-import org.openqa.selenium.support.FindBy;
-import org.openqa.selenium.support.PageFactory;
-import utils.WaitUtils;
+import org.openqa.selenium.*;
+import org.openqa.selenium.support.*;
+import org.openqa.selenium.support.ui.*;
+
+import java.time.Duration;
+import java.util.List;
 
 public class CheckoutPage {
+
     private WebDriver driver;
-    private static final int TIMEOUT = 10;
+    private WebDriverWait wait;
 
     public CheckoutPage(WebDriver driver) {
         this.driver = driver;
+        this.wait = new WebDriverWait(driver, Duration.ofSeconds(5));
+        this.wait.pollingEvery(Duration.ofMillis(300));
         PageFactory.initElements(driver, this);
     }
 
-    // Locators
-    @FindBy(id = "Select0")
+
+    private By emailField = By.id("email");
+    private By pincodeField = By.name("postalCode");
+    private By phoneField = By.xpath("//input[@name='phone']");
+    private By appliedPromo = By.id("reduction-tags");
+
+    @FindBy(name = "countryCode")
     private WebElement countryDropdown;
 
-    @FindBy(id = "TextField0")
+    @FindBy(name = "firstName")
     private WebElement firstNameInput;
 
-    @FindBy(id = "TextField1")
+    @FindBy(name = "reductions")
+    private WebElement reductions;
+
+    @FindBy(xpath = "//*[@id=\"Form2810\"]/div[1]/div/button")
+    private WebElement applyDiscount;
+
+    @FindBy(name = "lastName")
     private WebElement lastNameInput;
 
-    @FindBy(id = "shipping-address1")
+    @FindBy(name = "address1")
     private WebElement addressInput;
 
-    @FindBy(id = "TextField2")
+    @FindBy(name = "address2")
     private WebElement apartmentInput;
 
-    @FindBy(id = "TextField3")
+    @FindBy(name = "city")
     private WebElement cityInput;
 
-    @FindBy(id = "Select1")
+    @FindBy(name = "zone")
     private WebElement stateDropdown;
 
-    @FindBy(id = "TextField4")
-    private WebElement pincodeInput;
-
-    @FindBy(id = "TextField5")
-    private WebElement phoneInput;
-
     @FindBy(id = "save_shipping_information")
-    private WebElement saveShippingInfoButton;
+    private WebElement saveButton;
 
-    @FindBy(xpath = "//input[contains(@id, 'Razorpay')]")
-    private WebElement paymentRazorpay;
+    // ========= EMAIL =========
 
-    @FindBy(xpath = "//input[contains(@id, 'EMI')]")
-    private WebElement paymentEMI;
+    public void handleEmailIfNotLoggedIn(String email) {
+        if (!driver.findElements(emailField).isEmpty()) {
 
-    @FindBy(id = "billing_address_selector-shipping_address")
-    private WebElement sameAsShippingBillingAddress;
+            WebElement input = wait.until(
+                    ExpectedConditions.presenceOfElementLocated(emailField)
+            );
 
-    @FindBy(id = "billing_address_selector-custom_billing_address")
-    private WebElement customBillingAddress;
+            input.sendKeys(Keys.CONTROL + "a", Keys.DELETE);
+            input.sendKeys(email);
+            input.sendKeys(Keys.TAB);
 
-    @FindBy(id = "ReductionsInput0")
-    private WebElement discountCodeInput;
-
-    @FindBy(xpath = "//button[@aria-label='Apply Discount Code']")
-    private WebElement applyDiscountButton;
-
-    @FindBy(id = "marketing_opt_in")
-    private WebElement emailMeCheckbox;
-
-    @FindBy(id = "checkout-pay-button")
-    private WebElement payNowButton;
-
-    // Actions
-//    public void selectCountry(String country) {
-//        WaitUtils.waitForElement(driver, countryDropdown, TIMEOUT).sendKeys(country);
-//    }
-
-    public void enterFirstName(String firstName) {
-        WaitUtils.waitForElement(driver, firstNameInput, TIMEOUT).sendKeys(firstName);
+            System.out.println(" Email entered: " + email);
+        } else {
+            System.out.println("⚡ User already logged in");
+        }
     }
 
-    public void enterLastName(String lastName) {
-        WaitUtils.waitForElement(driver, lastNameInput, TIMEOUT).sendKeys(lastName);
+    // ========= BASIC =========
+
+
+    public void selectCountry(String country) {
+        wait.until(ExpectedConditions.visibilityOf(countryDropdown)).sendKeys(country);
+    }
+
+
+    public boolean applyPromoCode(String code) {
+
+        WebElement el = wait.until(ExpectedConditions.visibilityOf(reductions));
+
+        el.sendKeys(Keys.CONTROL + "a", Keys.DELETE);
+        el.sendKeys(code);
+        el.sendKeys(Keys.ENTER);
+
+        try {
+            By applied = By.xpath("//span[text()='" + code + "']");
+
+            wait.until(ExpectedConditions.visibilityOfElementLocated(applied));
+
+            System.out.println("✅ Promo applied: " + code);
+            return true;
+
+        } catch (TimeoutException e) {
+            System.out.println("❌ Promo failed: " + code);
+            return false;
+        }
+    }
+
+//    public void reductions(String code) {
+//        WebElement el = wait.until(ExpectedConditions.visibilityOf(reductions));
+//        el.sendKeys(Keys.CONTROL + "a", Keys.DELETE);
+//        el.sendKeys(code);
+//        el.sendKeys(Keys.ENTER); try{Thread.sleep(10000);}catch (Exception e){}
+//    }
+
+    public void enterFirstName(String name) {
+        WebElement el = wait.until(ExpectedConditions.visibilityOf(firstNameInput));
+        el.sendKeys(Keys.CONTROL + "a", Keys.DELETE);
+        el.sendKeys(name);
+    }
+
+    public void enterLastName(String name) {
+        WebElement el = wait.until(ExpectedConditions.visibilityOf(lastNameInput));
+        el.sendKeys(Keys.CONTROL + "a", Keys.DELETE);
+        el.sendKeys(name);
     }
 
     public void enterAddress(String address) {
-        WaitUtils.waitForElement(driver, addressInput, TIMEOUT).sendKeys(address);
+        WebElement el = wait.until(ExpectedConditions.visibilityOf(addressInput));
+        el.sendKeys(Keys.CONTROL + "a", Keys.DELETE);
+        el.sendKeys(address);
+        el.sendKeys(Keys.TAB);
     }
 
     public void enterApartment(String apartment) {
-        WaitUtils.waitForElement(driver, apartmentInput, TIMEOUT).sendKeys(apartment);
+        if (apartment != null && !apartment.isEmpty()) {
+            WebElement el = wait.until(ExpectedConditions.visibilityOf(apartmentInput));
+            el.sendKeys(Keys.CONTROL + "a", Keys.DELETE);
+            el.sendKeys(apartment);
+        }
     }
 
     public void enterCity(String city) {
-        WaitUtils.waitForElement(driver, cityInput, TIMEOUT).sendKeys(city);
+        WebElement el = wait.until(ExpectedConditions.visibilityOf(cityInput));
+        el.sendKeys(Keys.CONTROL + "a", Keys.DELETE);
+        el.sendKeys(city);
+        el.sendKeys(Keys.TAB);
     }
 
     public void selectState(String state) {
-        WaitUtils.waitForElement(driver, stateDropdown, TIMEOUT).sendKeys(state);
+        wait.until(ExpectedConditions.visibilityOf(stateDropdown)).sendKeys(state);
     }
 
-    public void enterPincode(String pincode) {
-        WaitUtils.waitForElement(driver, pincodeInput, TIMEOUT).sendKeys(pincode);
+    // ========= PIN =========
+
+    public boolean enterPincodeWithRetry(String... pincodes) {
+
+        WebElement pin = wait.until(
+                ExpectedConditions.presenceOfElementLocated(pincodeField)
+        );
+
+        for (String code : pincodes) {
+            try {
+                pin.click();
+                pin.sendKeys(Keys.CONTROL + "a", Keys.DELETE);
+
+                Thread.sleep(100);
+
+                pin.sendKeys(code);
+                pin.sendKeys(Keys.TAB);
+
+                Thread.sleep(200);
+
+                String value = pin.getAttribute("value");
+                String invalid = pin.getAttribute("aria-invalid");
+
+                System.out.println(" PIN: " + code + " | field=" + value + " | status=" + invalid);
+
+                if (!value.equals(code)) continue;
+
+                if (invalid == null || invalid.equals("false")) {
+                    System.out.println(" PIN VALID: " + code);
+                    return true;
+                }
+
+            } catch (Exception e) {
+                System.out.println(" PIN error: " + code);
+            }
+        }
+
+        System.out.println("❌ No valid PIN found");
+        return false;
     }
 
-    public void enterPhone(String phone) {
-        WaitUtils.waitForElement(driver, phoneInput, TIMEOUT).sendKeys(phone);
+    // ========= PHONE =========
+
+    public boolean enterPhoneWithRetry(String... phones) {
+
+        WebElement phone = wait.until(
+                ExpectedConditions.presenceOfElementLocated(phoneField)
+        );
+
+        for (String ph : phones) {
+            try {
+                phone.click();
+                phone.sendKeys(Keys.CONTROL + "a", Keys.DELETE);
+
+                Thread.sleep(100);
+
+                phone.sendKeys(ph);
+                phone.sendKeys(Keys.TAB);
+
+                Thread.sleep(200);
+
+                String value = phone.getAttribute("value");
+                String invalid = phone.getAttribute("aria-invalid");
+
+                System.out.println("👉 Phone: " + ph + " | field=" + value + " | status=" + invalid);
+
+                if (!value.equals(ph)) continue;
+
+                if (invalid == null || invalid.equals("false")) {
+                    System.out.println("✅ Phone VALID: " + ph);
+                    return true;
+                }
+
+            } catch (Exception e) {
+                System.out.println("⚠ Phone error: " + ph);
+            }
+        }
+
+        System.out.println("❌ No valid phone found");
+        return false;
     }
 
-    public void clickSaveShippingInfo() {
-        WaitUtils.waitForClickableElement(driver, saveShippingInfoButton, TIMEOUT).click();
-    }
+    // ========= SAVE =========
 
-    public void selectRazorpayPayment() {
-        WaitUtils.waitForClickableElement(driver, paymentRazorpay, TIMEOUT).click();
-    }
-
-    public void selectEMIPayment() {
-        WaitUtils.waitForClickableElement(driver, paymentEMI, TIMEOUT).click();
-    }
-
-    public void selectSameAsShippingAddress() {
-        WaitUtils.waitForClickableElement(driver, sameAsShippingBillingAddress, TIMEOUT).click();
-    }
-
-    public void selectCustomBillingAddress() {
-        WaitUtils.waitForClickableElement(driver, customBillingAddress, TIMEOUT).click();
-    }
-
-    public void enterDiscountCode(String code) {
-        WaitUtils.waitForElement(driver, discountCodeInput, TIMEOUT).sendKeys(code);
-    }
-
-    public void clickApplyDiscount() {
-        WaitUtils.waitForClickableElement(driver, applyDiscountButton, TIMEOUT).click();
-    }
-
-    public void toggleEmailMeCheckbox() {
-        WaitUtils.waitForClickableElement(driver, emailMeCheckbox, TIMEOUT).click();
-    }
-
-    public void clickPayNow() {
-        WaitUtils.waitForClickableElement(driver, payNowButton, TIMEOUT).click();
+    public void clickSave() {
+        wait.until(ExpectedConditions.elementToBeClickable(saveButton)).click();
+        System.out.println("Shipping info saved");
     }
 }

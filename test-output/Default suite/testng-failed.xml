@@ -7,11 +7,17 @@
         <methods>
           <include name="setUp"/>
           <include name="tearDown"/>
+<<<<<<< HEAD
           <include name="verifySorting"/>
           <include name="verifyProductList"/>
           <include name="addProduct"/>
           <include name="verifyFilter"/>
           <include name="search"/>
+=======
+          <include name="setup"/>
+          <include name="verifyPriceFilterWorks"/>
+          <include name="verifyCategoryFilterWorks"/>
+>>>>>>> 7f432014f63827d6aeb8ef92f230a8d408726435
         </methods>
       </class> <!-- tests.ProductListPageTest -->
     </classes>
