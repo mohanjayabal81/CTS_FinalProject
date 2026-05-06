@@ -4,14 +4,20 @@ import base.BaseTest;
 import pages.CartPage;
 
 import org.testng.Assert;
+import org.testng.annotations.BeforeClass;
 import org.testng.annotations.Test;
 
 public class CartPageTest extends BaseTest {
 
 	private CartPage cartPage;
+	
+	@BeforeClass
+	public void basic_setup(){
+	    cartPage = new CartPage(driver);
+	}
+	
     @Test(priority=8)
     public void verifyCartPage(){
-    	cartPage = new CartPage(driver);
         cartPage.openCart();
         String check=cartPage.verifyCart();
         Assert.assertEquals(check, "Shipping calculated at checkout");

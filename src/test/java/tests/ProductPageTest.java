@@ -15,9 +15,9 @@ public class ProductPageTest extends BaseTest {
 	private ProductPage pdp;
 	
 	@BeforeClass
-	public void setup() throws InterruptedException {
+	public void setup()  {
+		driver.get("https://www.nilkamalfurniture.com/collections/best-sellers/products/nilkamal-willy-3-door-wardrobe-with-mirror-new-wenge");
 		pdp = new ProductPage(driver);
-//		driver.get("https://www.nilkamalfurniture.com/collections/best-sellers/products/nilkamal-willy-3-door-wardrobe-with-mirror-new-wenge");
 	}
 
 	
@@ -43,9 +43,18 @@ public void testPinCodeTest(String pincode, String expectedMessage) {
     Assert.assertTrue(actualMessage.contains(expectedMessage),
             "Pincode validation failed for: " + pincode);
 }
-
 @Test(priority=8)
-    public void verifyAddToCart(){
+public void wishList() {
+	pdp.clickWishList();
+	String exp = pdp.getWishlistCountText();
+	String act = "0";
+	Assert.assertEquals(act, exp);
+	
+	
+}
+
+@Test(priority=9)
+    public void addToCart(){
     	pdp.addItemToCart();
     	pdp.closeSideCart();
     }

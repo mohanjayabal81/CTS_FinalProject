@@ -35,8 +35,6 @@ public class HomePage {
     @FindBy(xpath = "//span[contains(@class, 'cart_count')]")
     private WebElement cartCount;
     
-    @FindBy(xpath = "//span[contains(@class, 'iWishCount')]")
-    private WebElement wishlistCount;
 
     
 
@@ -69,9 +67,6 @@ public class HomePage {
         return WaitUtils.waitForElement(driver, cartCount, timeout).getText();
     }
     
-    public String getWishlistCountText() {
-        return WaitUtils.waitForElement(driver, wishlistCount, timeout).getText();
-    }
 
     public boolean isLogoDisplayed() {
         return WaitUtils.waitForElement(driver, logo, timeout).isDisplayed();

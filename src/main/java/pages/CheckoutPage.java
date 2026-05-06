@@ -182,7 +182,7 @@ public class CheckoutPage {
 
                 System.out.println("Phone: " + ph + " | value=" + value + " | status=" + invalid);
 
-                if (!value.equals(ph)) continue;
+                if (!value.contains(ph.substring(5))) continue;
 
                 if (invalid == null || invalid.equals("false")) {
                     System.out.println("Phone valid: " + ph);
