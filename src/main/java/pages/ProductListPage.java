@@ -169,6 +169,8 @@ public class ProductListPage {
         
         WebElement ele = waitClickable(checkbox);
         
+        ele.click();
+        
         if(!ele.isSelected()) {
         ele.click();
         }
@@ -180,7 +182,14 @@ public class ProductListPage {
         waitClickable(MATERIAL_DROPDOWN).click();
 
         By checkbox = By.xpath("//input[@value='" + materialName + "']");
-        waitClickable(checkbox).click();
+        
+        WebElement ele = waitClickable(checkbox);
+        
+        ele.click();
+        
+        if(!ele.isSelected()) {
+        ele.click();
+        }
         stabilizeGrid();
     }
 

@@ -7,11 +7,16 @@
   <test thread-count="5" name="Test(failed)">
     <parameter name="browser" value="chrome"/>
     <classes>
+<<<<<<< HEAD
       <class name="tests.ProductPageTest">
+=======
+      <class name="tests.HomePageTest">
+>>>>>>> cc673bd86f2ca6a5447bbf435060bbb1c9bfd8cd
         <methods>
           <include name="setUp"/>
           <include name="tearDown"/>
           <include name="basic_setup"/>
+<<<<<<< HEAD
           <include name="verifyAddToCart"/>
           <include name="verifyProductPage"/>
         </methods>
@@ -26,6 +31,12 @@
           <include name="PriceValidation"/>
         </methods>
       </class> <!-- tests.CartPageTest -->
+=======
+          <include name="verifySearchFunctionality"/>
+          <include name="verifyHomePageLogo"/>
+        </methods>
+      </class> <!-- tests.HomePageTest -->
+>>>>>>> cc673bd86f2ca6a5447bbf435060bbb1c9bfd8cd
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [NilKamal Testing] -->

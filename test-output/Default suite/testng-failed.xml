@@ -3,7 +3,7 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="tests.ProductListPageTest">
+      <class name="tests.ProductPageTest">
         <methods>
           <include name="setUp"/>
           <include name="tearDown"/>
@@ -15,11 +15,15 @@
           <include name="search"/>
 =======
           <include name="setup"/>
+<<<<<<< HEAD
           <include name="verifyPriceFilterWorks"/>
           <include name="verifyCategoryFilterWorks"/>
 >>>>>>> 7f432014f63827d6aeb8ef92f230a8d408726435
+=======
+          <include name="testPinCodeTest" invocation-numbers="5 6"/>
+>>>>>>> cc673bd86f2ca6a5447bbf435060bbb1c9bfd8cd
         </methods>
-      </class> <!-- tests.ProductListPageTest -->
+      </class> <!-- tests.ProductPageTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
