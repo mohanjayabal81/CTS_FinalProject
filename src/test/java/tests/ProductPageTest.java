@@ -17,7 +17,14 @@ import utils.ExcelUtility;
 		
 		@BeforeClass
 		public void setup()  {
+			
 //			driver.get("https://www.nilkamalfurniture.com/collections/best-sellers/products/nilkamal-willy-3-door-wardrobe-with-mirror-new-wenge");
+			
+			String currentUrl = driver.getCurrentUrl();
+			
+			if (!currentUrl.contains("/products")) {
+	            driver.get(ConfigReader.getProductPageUrl());
+			}
 			pdp = new ProductPage(driver);
 		}
 
@@ -25,7 +32,7 @@ import utils.ExcelUtility;
 	
 		
 		
-	@Test(priority=6)
+	@Test(priority=0)
 	public void verifyProductPage(){
 			
 	        String txt=pdp.checkProductItem();
@@ -37,7 +44,7 @@ import utils.ExcelUtility;
 	    return new ExcelUtility("PincodeData").getData();
 	}
 	
-	@Test(priority=7,dataProvider = "pincodeData")
+	@Test(priority=1,dataProvider = "pincodeData")
 	public void testPinCodeTest(String pincode, String expectedMessage) {
 	
 	    pdp.fillpincode(pincode);
@@ -46,22 +53,22 @@ import utils.ExcelUtility;
 	    Assert.assertTrue(actualMessage.contains(expectedMessage),
 	            "Pincode validation failed for: " + pincode);
 	}
-	@Test(priority=8)
+	@Test(priority=2)
 	public void verifyWishlistCnt() {
 		pdp.clickWishList();
 		String exp = pdp.getWishlistCountText();
 		String act = "1";
 		
-		Assert.assertEquals(act, exp);	
+		Assert.assertEquals(act, exp,"wishlist failed");	
 	}
 	
-	@Test(priority=9,dependsOnMethods = {"verifyWishlistCnt"})
+	@Test(priority=3,dependsOnMethods = {"verifyWishlistCnt"})
 	public void verifyWishlistPage() {
 		pdp.WishlistPage();
-		Assert.assertTrue(driver.getCurrentUrl().contains("wishlist/"));
+		Assert.assertTrue(driver.getCurrentUrl().contains("wishlist/"),"wishlist skipped");
 	}
 	
-	@Test(priority=10)
+	@Test(priority=4)
 	    public void addToCart(){
 	    	pdp.addItemToCart();
 	    	pdp.closeSideCart();

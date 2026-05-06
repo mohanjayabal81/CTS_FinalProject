@@ -34,6 +34,9 @@ public class ProductPage {
     private final By wishlistPageBtn = 
     		By.xpath("//*[@class='new_other__links__header']/a[2]");
     
+    
+    private final By checkoutBtn = 
+    		By.xpath("//input[@id='cart_checkout']");
 
     public ProductPage(WebDriver driver) {
         this.driver = driver;
@@ -62,11 +65,20 @@ public class ProductPage {
     }
 
     public void closeSideCart() {
+    	
+    	try {
 
         WebElement closeBtn =
                 WaitUtils.waitForClickable(driver, closeSideCartButton, timeout);
 
             closeBtn.click();
+    	} catch (Exception e) {
+    		WebElement closeBtn =
+                    WaitUtils.waitForClickable(driver, checkoutBtn, timeout);
+
+                closeBtn.click();
+    	}
+         
         
     }
     
