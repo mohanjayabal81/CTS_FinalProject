@@ -1,5 +1,6 @@
 package pages;
 
+import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
@@ -16,15 +17,17 @@ public class LoginPage {
 	}
 	
 	
-	@FindBy(id = "customer_email")
-    private WebElement email_area;
+//	@FindBy(id = "customer_email")
+//    private WebElement email_area;
+	By email_area=By.id("customer_email");
 	
-	@FindBy(id = "customer_password")
-    private WebElement password_area;
+//	@FindBy(id = "customer_password")
+//    private WebElement password_area;
+	By password_area=By.id("customer_password");
 	
-	@FindBy(xpath = "//input[@value='Login']")
-    private WebElement loginBtn;
-	
+//	@FindBy(xpath = "//input[@value='Login']")
+//    private WebElement loginBtn;
+	By loginBtn=By.xpath("//input[@value='Login']");
 	
 	public boolean verifyLoginPage() {
 		String currUrl = driver.getCurrentUrl();
@@ -37,16 +40,18 @@ public class LoginPage {
 		
 		return  (titleMatch && urlMatch);
 	}
-	
+
 	public void loginWithData(String email_address , String password) {
 
-		email_area.clear();
-		email_area.sendKeys(email_address);
-		password_area.clear();
-		password_area.sendKeys(password);
-		loginBtn.click();
+		driver.findElement(email_area).clear();
+//		email_area.clear();
+		driver.findElement(email_area).sendKeys(email_address);
+//		password_area.clear();
+		driver.findElement(password_area).clear();
 		
-
+		driver.findElement(password_area).sendKeys(password);
+		driver.findElement(loginBtn).click();
+		
 //		wait.until(ExpectedConditions.visibilityOf(email_area)).sendKeys(email_address);
 //        password_area.sendKeys(password);
 //        wait.until(ExpectedConditions.elementToBeClickable(loginBtn)).click();

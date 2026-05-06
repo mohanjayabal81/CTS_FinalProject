@@ -3,7 +3,6 @@ package utils;
 import java.time.Duration;
 import java.util.List;
 
-import org.openqa.selenium.Alert;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
@@ -13,7 +12,7 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 public class WaitUtils {
 
     private WaitUtils() {
-       
+
     }
 
     // ============================================================
@@ -88,15 +87,8 @@ public class WaitUtils {
                 .until(ExpectedConditions.presenceOfElementLocated(locator));
     }
 
-    public static boolean waitForInvisibility(WebDriver driver, By locator, int timeoutInSeconds) {
-        return getWait(driver, timeoutInSeconds)
-                .until(ExpectedConditions.invisibilityOfElementLocated(locator));
-    }
 
-    public static Alert waitForAlert(WebDriver driver, int timeoutInSeconds) {
-        return getWait(driver, timeoutInSeconds)
-                .until(ExpectedConditions.alertIsPresent());
-    }
+
 
     public static boolean waitForTitle(WebDriver driver, String title, int timeoutInSeconds) {
         return getWait(driver, timeoutInSeconds)
@@ -107,6 +99,8 @@ public class WaitUtils {
         return getWait(driver, timeoutInSeconds)
                 .until(ExpectedConditions.textToBePresentInElementLocated(locator, text));
     }
+
+
     
     public static WebElement waitForClickable(WebDriver driver,
             By locator,
@@ -119,4 +113,5 @@ return wait.until(ExpectedConditions.elementToBeClickable(locator));
 		return getWait(driver, timeout)
                 .until(ExpectedConditions.visibilityOfAllElementsLocatedBy(locator));
 	}
+
 }

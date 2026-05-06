@@ -8,6 +8,7 @@ import org.testng.annotations.DataProvider;
 import org.testng.annotations.Test;
 
 import base.BaseTest;
+import config.ConfigReader;
 import pages.ProductPage;
 import utils.ExcelUtility;
 
@@ -19,6 +20,8 @@ import utils.ExcelUtility;
 //			driver.get("https://www.nilkamalfurniture.com/collections/best-sellers/products/nilkamal-willy-3-door-wardrobe-with-mirror-new-wenge");
 			pdp = new ProductPage(driver);
 		}
+
+
 	
 		
 		

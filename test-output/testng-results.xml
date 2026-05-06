@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<<<<<<< HEAD
 <testng-results ignored="0" total="31" passed="29" failed="1" skipped="1">
   <reporter-output>
   </reporter-output>
@@ -12,6 +13,21 @@
           </reporter-output>
         </test-method> <!-- setup -->
         <test-method signature="testCheckoutFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.CheckoutPageTest@198b6731]" started-at="2026-05-06T10:00:45 IST" name="testCheckoutFlow" data-provider="checkoutData" finished-at="2026-05-06T10:00:48 IST" duration-ms="2404" status="PASS">
+=======
+<testng-results ignored="0" total="31" passed="31" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-06T10:01:44 IST" name="NilKamal Testing" finished-at="2026-05-06T10:03:38 IST" duration-ms="114010">
+    <groups>
+    </groups>
+    <test started-at="2026-05-06T10:01:44 IST" name="Test" finished-at="2026-05-06T10:03:38 IST" duration-ms="114010">
+      <class name="tests.CheckoutPageTest">
+        <test-method is-config="true" signature="basic_setup()[pri:0, instance:tests.CheckoutPageTest@185a6e9]" started-at="2026-05-06T10:03:05 IST" name="basic_setup" finished-at="2026-05-06T10:03:06 IST" duration-ms="1026" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- basic_setup -->
+        <test-method signature="testCheckoutFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.CheckoutPageTest@185a6e9]" started-at="2026-05-06T10:03:06 IST" name="testCheckoutFlow" data-provider="checkoutData" finished-at="2026-05-06T10:03:12 IST" duration-ms="6443" status="PASS">
+>>>>>>> d6ba562dc64232af026cb2983252cd7c8f29e117
           <params>
             <param index="0">
               <value>
@@ -72,7 +88,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testCheckoutFlow -->
+<<<<<<< HEAD
         <test-method signature="testCheckoutFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.CheckoutPageTest@198b6731]" started-at="2026-05-06T10:00:48 IST" name="testCheckoutFlow" data-provider="checkoutData" finished-at="2026-05-06T10:00:51 IST" duration-ms="2817" status="PASS">
+=======
+        <test-method signature="testCheckoutFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.CheckoutPageTest@185a6e9]" started-at="2026-05-06T10:03:12 IST" name="testCheckoutFlow" data-provider="checkoutData" finished-at="2026-05-06T10:03:18 IST" duration-ms="5321" status="PASS">
+>>>>>>> d6ba562dc64232af026cb2983252cd7c8f29e117
           <params>
             <param index="0">
               <value>
@@ -133,7 +153,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testCheckoutFlow -->
+<<<<<<< HEAD
         <test-method signature="testCheckoutFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.CheckoutPageTest@198b6731]" started-at="2026-05-06T10:00:51 IST" name="testCheckoutFlow" data-provider="checkoutData" finished-at="2026-05-06T10:00:53 IST" duration-ms="2413" status="PASS">
+=======
+        <test-method signature="testCheckoutFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.CheckoutPageTest@185a6e9]" started-at="2026-05-06T10:03:18 IST" name="testCheckoutFlow" data-provider="checkoutData" finished-at="2026-05-06T10:03:24 IST" duration-ms="6370" status="PASS">
+>>>>>>> d6ba562dc64232af026cb2983252cd7c8f29e117
           <params>
             <param index="0">
               <value>
@@ -194,7 +218,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testCheckoutFlow -->
+<<<<<<< HEAD
         <test-method signature="testCheckoutFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.CheckoutPageTest@198b6731]" started-at="2026-05-06T10:00:53 IST" name="testCheckoutFlow" data-provider="checkoutData" finished-at="2026-05-06T10:00:55 IST" duration-ms="2488" status="PASS">
+=======
+        <test-method signature="testCheckoutFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.CheckoutPageTest@185a6e9]" started-at="2026-05-06T10:03:24 IST" name="testCheckoutFlow" data-provider="checkoutData" finished-at="2026-05-06T10:03:30 IST" duration-ms="6243" status="PASS">
+>>>>>>> d6ba562dc64232af026cb2983252cd7c8f29e117
           <params>
             <param index="0">
               <value>
@@ -255,7 +283,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testCheckoutFlow -->
+<<<<<<< HEAD
         <test-method signature="testCheckoutFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.CheckoutPageTest@198b6731]" started-at="2026-05-06T10:00:56 IST" name="testCheckoutFlow" data-provider="checkoutData" finished-at="2026-05-06T10:00:58 IST" duration-ms="2504" status="PASS">
+=======
+        <test-method signature="testCheckoutFlow(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.CheckoutPageTest@185a6e9]" started-at="2026-05-06T10:03:30 IST" name="testCheckoutFlow" data-provider="checkoutData" finished-at="2026-05-06T10:03:38 IST" duration-ms="7424" status="PASS">
+>>>>>>> d6ba562dc64232af026cb2983252cd7c8f29e117
           <params>
             <param index="0">
               <value>
@@ -318,6 +350,7 @@
         </test-method> <!-- testCheckoutFlow -->
       </class> <!-- tests.CheckoutPageTest -->
       <class name="tests.CartPageTest">
+<<<<<<< HEAD
         <test-method is-config="true" signature="basic_setup()[pri:0, instance:tests.CartPageTest@3857f613]" started-at="2026-05-06T10:00:38 IST" name="basic_setup" finished-at="2026-05-06T10:00:38 IST" duration-ms="6" status="PASS">
           <reporter-output>
           </reporter-output>
@@ -335,11 +368,27 @@
           </reporter-output>
         </test-method> <!-- PriceValidation -->
         <test-method signature="clickCheckOut()[pri:11, instance:tests.CartPageTest@3857f613]" started-at="2026-05-06T10:00:38 IST" name="clickCheckOut" finished-at="2026-05-06T10:00:45 IST" duration-ms="7301" status="PASS">
+=======
+        <test-method signature="verifyCartPage()[pri:8, instance:tests.CartPageTest@1e800aaa]" started-at="2026-05-06T10:03:00 IST" name="verifyCartPage" finished-at="2026-05-06T10:03:01 IST" duration-ms="510" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCartPage -->
+        <test-method signature="verifyProductCount()[pri:9, instance:tests.CartPageTest@1e800aaa]" started-at="2026-05-06T10:03:01 IST" name="verifyProductCount" finished-at="2026-05-06T10:03:01 IST" duration-ms="105" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductCount -->
+        <test-method signature="PriceValidation()[pri:10, instance:tests.CartPageTest@1e800aaa]" started-at="2026-05-06T10:03:01 IST" name="PriceValidation" finished-at="2026-05-06T10:03:01 IST" duration-ms="216" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- PriceValidation -->
+        <test-method signature="clickCheckOut()[pri:11, instance:tests.CartPageTest@1e800aaa]" started-at="2026-05-06T10:03:01 IST" name="clickCheckOut" finished-at="2026-05-06T10:03:05 IST" duration-ms="3387" status="PASS">
+>>>>>>> d6ba562dc64232af026cb2983252cd7c8f29e117
           <reporter-output>
           </reporter-output>
         </test-method> <!-- clickCheckOut -->
       </class> <!-- tests.CartPageTest -->
       <class name="tests.HomePageTest">
+<<<<<<< HEAD
         <test-method is-config="true" signature="basic_setup()[pri:0, instance:tests.HomePageTest@62ddbd7e]" started-at="2026-05-06T09:59:50 IST" name="basic_setup" finished-at="2026-05-06T09:59:53 IST" duration-ms="2771" status="PASS">
           <reporter-output>
           </reporter-output>
@@ -399,6 +448,69 @@
           </reporter-output>
         </test-method> <!-- LoginPageVerification -->
         <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@74e52ef6]" started-at="2026-05-06T09:59:59 IST" name="login" data-provider="loginData" finished-at="2026-05-06T10:00:01 IST" duration-ms="2660" status="PASS">
+=======
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.HomePageTest@662ac478]" started-at="2026-05-06T10:01:36 IST" name="setUp" finished-at="2026-05-06T10:01:44 IST" duration-ms="7452" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="basic_setup()[pri:0, instance:tests.HomePageTest@662ac478]" started-at="2026-05-06T10:01:47 IST" name="basic_setup" finished-at="2026-05-06T10:01:53 IST" duration-ms="6245" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- basic_setup -->
+        <test-method signature="verifyHomePageLogo()[pri:1, instance:tests.HomePageTest@662ac478]" started-at="2026-05-06T10:01:53 IST" name="verifyHomePageLogo" finished-at="2026-05-06T10:01:54 IST" duration-ms="317" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHomePageLogo -->
+        <test-method signature="verifySearchFunctionality()[pri:3, instance:tests.HomePageTest@662ac478]" started-at="2026-05-06T10:01:54 IST" name="verifySearchFunctionality" finished-at="2026-05-06T10:01:58 IST" duration-ms="3183" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySearchFunctionality -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.HomePageTest@662ac478]" started-at="2026-05-06T10:03:38 IST" name="tearDown" finished-at="2026-05-06T10:03:50 IST" duration-ms="12015" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.HomePageTest -->
+      <class name="tests.ProductListPageTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ProductListPageTest@3eb738bb]" started-at="2026-05-06T10:02:22 IST" name="setup" finished-at="2026-05-06T10:02:30 IST" duration-ms="7998" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyProductList()[pri:0, instance:tests.ProductListPageTest@3eb738bb]" started-at="2026-05-06T10:02:30 IST" name="verifyProductList" finished-at="2026-05-06T10:02:30 IST" duration-ms="282" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductList -->
+        <test-method signature="verifyPriceFilterWorks()[pri:1, instance:tests.ProductListPageTest@3eb738bb]" started-at="2026-05-06T10:02:30 IST" name="verifyPriceFilterWorks" finished-at="2026-05-06T10:02:34 IST" duration-ms="4158" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPriceFilterWorks -->
+        <test-method signature="verifyCategoryFilterWorks()[pri:2, instance:tests.ProductListPageTest@3eb738bb]" started-at="2026-05-06T10:02:34 IST" name="verifyCategoryFilterWorks" finished-at="2026-05-06T10:02:38 IST" duration-ms="3511" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCategoryFilterWorks -->
+        <test-method signature="verifyMaterialFilterWorks()[pri:3, instance:tests.ProductListPageTest@3eb738bb]" started-at="2026-05-06T10:02:38 IST" name="verifyMaterialFilterWorks" finished-at="2026-05-06T10:02:41 IST" duration-ms="3454" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyMaterialFilterWorks -->
+        <test-method signature="verifySortBy()[pri:4, instance:tests.ProductListPageTest@3eb738bb]" started-at="2026-05-06T10:02:41 IST" name="verifySortBy" finished-at="2026-05-06T10:02:45 IST" duration-ms="3433" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySortBy -->
+        <test-method signature="navigatesToProductPage()[pri:5, instance:tests.ProductListPageTest@3eb738bb]" started-at="2026-05-06T10:02:45 IST" name="navigatesToProductPage" finished-at="2026-05-06T10:02:49 IST" duration-ms="4352" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- navigatesToProductPage -->
+      </class> <!-- tests.ProductListPageTest -->
+      <class name="tests.LoginPageTest">
+        <test-method is-config="true" signature="basic_setup()[pri:0, instance:tests.LoginPageTest@233795b6]" started-at="2026-05-06T10:01:58 IST" name="basic_setup" finished-at="2026-05-06T10:02:03 IST" duration-ms="5388" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- basic_setup -->
+        <test-method signature="LoginPageVerification()[pri:0, instance:tests.LoginPageTest@233795b6]" started-at="2026-05-06T10:02:03 IST" name="LoginPageVerification" finished-at="2026-05-06T10:02:03 IST" duration-ms="64" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginPageVerification -->
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@233795b6]" started-at="2026-05-06T10:02:03 IST" name="login" data-provider="loginData" finished-at="2026-05-06T10:02:08 IST" duration-ms="4867" status="PASS">
+>>>>>>> d6ba562dc64232af026cb2983252cd7c8f29e117
           <params>
             <param index="0">
               <value>
@@ -414,7 +526,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- login -->
+<<<<<<< HEAD
         <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@74e52ef6]" started-at="2026-05-06T10:00:01 IST" name="login" data-provider="loginData" finished-at="2026-05-06T10:00:02 IST" duration-ms="480" status="PASS">
+=======
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@233795b6]" started-at="2026-05-06T10:02:08 IST" name="login" data-provider="loginData" finished-at="2026-05-06T10:02:09 IST" duration-ms="1062" status="PASS">
+>>>>>>> d6ba562dc64232af026cb2983252cd7c8f29e117
           <params>
             <param index="0">
               <value>
@@ -430,7 +546,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- login -->
+<<<<<<< HEAD
         <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@74e52ef6]" started-at="2026-05-06T10:00:02 IST" name="login" data-provider="loginData" finished-at="2026-05-06T10:00:05 IST" duration-ms="3047" status="PASS">
+=======
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@233795b6]" started-at="2026-05-06T10:02:09 IST" name="login" data-provider="loginData" finished-at="2026-05-06T10:02:14 IST" duration-ms="4466" status="PASS">
+>>>>>>> d6ba562dc64232af026cb2983252cd7c8f29e117
           <params>
             <param index="0">
               <value>
@@ -446,7 +566,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- login -->
+<<<<<<< HEAD
         <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@74e52ef6]" started-at="2026-05-06T10:00:05 IST" name="login" data-provider="loginData" finished-at="2026-05-06T10:00:08 IST" duration-ms="3041" status="PASS">
+=======
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:1, instance:tests.LoginPageTest@233795b6]" started-at="2026-05-06T10:02:14 IST" name="login" data-provider="loginData" finished-at="2026-05-06T10:02:18 IST" duration-ms="4420" status="PASS">
+>>>>>>> d6ba562dc64232af026cb2983252cd7c8f29e117
           <params>
             <param index="0">
               <value>
@@ -462,8 +586,13 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- login -->
+        <test-method signature="clickLogo()[pri:2, instance:tests.LoginPageTest@233795b6]" started-at="2026-05-06T10:02:18 IST" name="clickLogo" finished-at="2026-05-06T10:02:22 IST" duration-ms="3312" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickLogo -->
       </class> <!-- tests.LoginPageTest -->
       <class name="tests.ProductPageTest">
+<<<<<<< HEAD
         <test-method is-config="true" signature="setup()[pri:0, instance:tests.ProductPageTest@489115ef]" started-at="2026-05-06T10:00:30 IST" name="setup" finished-at="2026-05-06T10:00:30 IST" duration-ms="5" status="PASS">
           <reporter-output>
           </reporter-output>
@@ -473,6 +602,17 @@
           </reporter-output>
         </test-method> <!-- verifyProductPage -->
         <test-method signature="testPinCodeTest(java.lang.String,java.lang.String)[pri:7, instance:tests.ProductPageTest@489115ef]" started-at="2026-05-06T10:00:30 IST" name="testPinCodeTest" data-provider="pincodeData" finished-at="2026-05-06T10:00:31 IST" duration-ms="222" status="PASS">
+=======
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ProductPageTest@5bda8e08]" started-at="2026-05-06T10:02:49 IST" name="setup" finished-at="2026-05-06T10:02:49 IST" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyProductPage()[pri:6, instance:tests.ProductPageTest@5bda8e08]" started-at="2026-05-06T10:02:49 IST" name="verifyProductPage" finished-at="2026-05-06T10:02:50 IST" duration-ms="970" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductPage -->
+        <test-method signature="testPinCodeTest(java.lang.String,java.lang.String)[pri:7, instance:tests.ProductPageTest@5bda8e08]" started-at="2026-05-06T10:02:51 IST" name="testPinCodeTest" data-provider="pincodeData" finished-at="2026-05-06T10:02:52 IST" duration-ms="991" status="PASS">
+>>>>>>> d6ba562dc64232af026cb2983252cd7c8f29e117
           <params>
             <param index="0">
               <value>
@@ -488,7 +628,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testPinCodeTest -->
+<<<<<<< HEAD
         <test-method signature="testPinCodeTest(java.lang.String,java.lang.String)[pri:7, instance:tests.ProductPageTest@489115ef]" started-at="2026-05-06T10:00:31 IST" name="testPinCodeTest" data-provider="pincodeData" finished-at="2026-05-06T10:00:31 IST" duration-ms="235" status="PASS">
+=======
+        <test-method signature="testPinCodeTest(java.lang.String,java.lang.String)[pri:7, instance:tests.ProductPageTest@5bda8e08]" started-at="2026-05-06T10:02:52 IST" name="testPinCodeTest" data-provider="pincodeData" finished-at="2026-05-06T10:02:52 IST" duration-ms="638" status="PASS">
+>>>>>>> d6ba562dc64232af026cb2983252cd7c8f29e117
           <params>
             <param index="0">
               <value>
@@ -504,7 +648,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testPinCodeTest -->
+<<<<<<< HEAD
         <test-method signature="testPinCodeTest(java.lang.String,java.lang.String)[pri:7, instance:tests.ProductPageTest@489115ef]" started-at="2026-05-06T10:00:31 IST" name="testPinCodeTest" data-provider="pincodeData" finished-at="2026-05-06T10:00:31 IST" duration-ms="378" status="PASS">
+=======
+        <test-method signature="testPinCodeTest(java.lang.String,java.lang.String)[pri:7, instance:tests.ProductPageTest@5bda8e08]" started-at="2026-05-06T10:02:52 IST" name="testPinCodeTest" data-provider="pincodeData" finished-at="2026-05-06T10:02:53 IST" duration-ms="489" status="PASS">
+>>>>>>> d6ba562dc64232af026cb2983252cd7c8f29e117
           <params>
             <param index="0">
               <value>
@@ -520,7 +668,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testPinCodeTest -->
+<<<<<<< HEAD
         <test-method signature="testPinCodeTest(java.lang.String,java.lang.String)[pri:7, instance:tests.ProductPageTest@489115ef]" started-at="2026-05-06T10:00:31 IST" name="testPinCodeTest" data-provider="pincodeData" finished-at="2026-05-06T10:00:32 IST" duration-ms="854" status="PASS">
+=======
+        <test-method signature="testPinCodeTest(java.lang.String,java.lang.String)[pri:7, instance:tests.ProductPageTest@5bda8e08]" started-at="2026-05-06T10:02:53 IST" name="testPinCodeTest" data-provider="pincodeData" finished-at="2026-05-06T10:02:54 IST" duration-ms="1176" status="PASS">
+>>>>>>> d6ba562dc64232af026cb2983252cd7c8f29e117
           <params>
             <param index="0">
               <value>
@@ -536,7 +688,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testPinCodeTest -->
+<<<<<<< HEAD
         <test-method signature="testPinCodeTest(java.lang.String,java.lang.String)[pri:7, instance:tests.ProductPageTest@489115ef]" started-at="2026-05-06T10:00:32 IST" name="testPinCodeTest" data-provider="pincodeData" finished-at="2026-05-06T10:00:33 IST" duration-ms="822" status="PASS">
+=======
+        <test-method signature="testPinCodeTest(java.lang.String,java.lang.String)[pri:7, instance:tests.ProductPageTest@5bda8e08]" started-at="2026-05-06T10:02:54 IST" name="testPinCodeTest" data-provider="pincodeData" finished-at="2026-05-06T10:02:55 IST" duration-ms="1184" status="PASS">
+>>>>>>> d6ba562dc64232af026cb2983252cd7c8f29e117
           <params>
             <param index="0">
               <value>
@@ -552,7 +708,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testPinCodeTest -->
+<<<<<<< HEAD
         <test-method signature="testPinCodeTest(java.lang.String,java.lang.String)[pri:7, instance:tests.ProductPageTest@489115ef]" started-at="2026-05-06T10:00:33 IST" name="testPinCodeTest" data-provider="pincodeData" finished-at="2026-05-06T10:00:34 IST" duration-ms="847" status="PASS">
+=======
+        <test-method signature="testPinCodeTest(java.lang.String,java.lang.String)[pri:7, instance:tests.ProductPageTest@5bda8e08]" started-at="2026-05-06T10:02:55 IST" name="testPinCodeTest" data-provider="pincodeData" finished-at="2026-05-06T10:02:56 IST" duration-ms="748" status="PASS">
+>>>>>>> d6ba562dc64232af026cb2983252cd7c8f29e117
           <params>
             <param index="0">
               <value>
@@ -568,6 +728,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testPinCodeTest -->
+<<<<<<< HEAD
         <test-method signature="verifyWishlistCnt()[pri:8, instance:tests.ProductPageTest@489115ef]" started-at="2026-05-06T10:00:34 IST" name="verifyWishlistCnt" finished-at="2026-05-06T10:00:34 IST" duration-ms="127" status="FAIL">
           <exception class="java.lang.AssertionError">
             <message>
@@ -611,6 +772,9 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 ]]>
             </full-stacktrace>
           </exception> <!-- java.lang.AssertionError -->
+=======
+        <test-method signature="verifyAddToCart()[pri:8, instance:tests.ProductPageTest@5bda8e08]" started-at="2026-05-06T10:02:56 IST" name="verifyAddToCart" finished-at="2026-05-06T10:03:00 IST" duration-ms="4006" status="PASS">
+>>>>>>> d6ba562dc64232af026cb2983252cd7c8f29e117
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyWishlistCnt -->

@@ -2,6 +2,8 @@ package pages;
 
 
 
+
+
 import java.util.List;
 
 import org.openqa.selenium.By;
@@ -9,6 +11,7 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 
 import config.ConfigReader;
+
 import utils.WaitUtils;
 
 public class CartPage {
@@ -19,20 +22,25 @@ public class CartPage {
     private By cartCount = By.xpath("//span[contains(@class, 'cart_count')]");
     private By wishlistCount=By.xpath("//span[contains(@class, 'iWishCount')]");
     private By cartIcon = By.xpath("//div[@class='cart_container hi']");
+
     private By checkouttxt = By.xpath("//span[@class='shipping__title']");
     private By cartItemList=By.xpath("//ul[@class='cart_items js-cart_items clearfix']/li/div[2]/div/strong/span");
     private By checkoutButton=By.xpath("//input[@value='Checkout']");
     private By cartactualPrice=By.xpath("//div[@class='mySideCartBtn']/ul/li/span/span");
 
+
     public CartPage(WebDriver driver) {
         this.driver = driver;
         this.timeout = Integer.parseInt(ConfigReader.getTimeout("timeout"));
     }
+
+
     
     public String getCartCount() {
         return WaitUtils.waitForVisibility(driver, cartCount, timeout).getText();
     }
     
+
     public String getWishlistCountText() {
         return WaitUtils.waitForVisibility(driver, wishlistCount, timeout).getText();
     }
@@ -40,6 +48,7 @@ public class CartPage {
     public void openCart() {
         WaitUtils.waitForClickable(driver, cartIcon, timeout).click();
     }
+
     
     public String verifyCart() {
     	String txt=WaitUtils.waitForVisibility(driver, checkouttxt, timeout).getText();
@@ -74,8 +83,8 @@ public class CartPage {
         return Double.parseDouble(price);
     }
     
-    public void proceedToCheckout() throws InterruptedException {
+    public void proceedToCheckout() {
         WaitUtils.waitForClickable(driver, checkoutButton, timeout).click();
-        Thread.sleep(5000);
     }
 }
+

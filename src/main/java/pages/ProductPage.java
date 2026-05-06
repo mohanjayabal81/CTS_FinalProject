@@ -4,7 +4,6 @@ import org.openqa.selenium.By;
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
-import org.openqa.selenium.support.FindBy;
 
 import config.ConfigReader;
 import utils.WaitUtils;
@@ -12,6 +11,7 @@ import utils.WaitUtils;
 public class ProductPage {
     private WebDriver driver;
     private int timeout;
+
 
     private final By addToCartButton =
     		By.id("dataLayerClickAdd");
@@ -41,9 +41,16 @@ public class ProductPage {
     }
 
     public String checkProductItem(){
+
         String txt=WaitUtils.waitForVisibility(driver, addToCartButton, timeout).getText();
         return txt;
     }
+
+//    public String checkPinCode(){
+//        String pin=driver.findElement(pincode).getText();
+//        return pin;
+//    }
+
     
     public void addItemToCart() {
    

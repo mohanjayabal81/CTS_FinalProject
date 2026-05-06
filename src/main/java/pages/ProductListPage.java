@@ -1,15 +1,38 @@
 package pages;
 
+
 import java.time.Duration;
+
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.StaleElementReferenceException;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.Select;
+import org.openqa.selenium.support.ui.WebDriverWait;
+
+import config.ConfigReader;
+import utils.WaitUtils;
+
 import java.util.List;
 
-import org.openqa.selenium.*;
-import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.By;
+import org.openqa.selenium.JavascriptExecutor;
+import org.openqa.selenium.TimeoutException;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.Select;
+import org.openqa.selenium.support.ui.WebDriverWait;
+
+
 
 public class ProductListPage {
 
     private WebDriver driver;
+
     private WebDriverWait wait;
+
 
     private static final int TIMEOUT = 30;
 
@@ -17,11 +40,13 @@ public class ProductListPage {
     public ProductListPage(WebDriver driver) {
         this.driver = driver;
         this.wait = new WebDriverWait(driver, Duration.ofSeconds(TIMEOUT));
+
     }
 
     // ========= LOCATORS (ONLY By) =========
     private final By PRICE_DROPDOWN =
             By.xpath("//span[normalize-space()='Price']");
+
 
     private final By CATEGORY_DROPDOWN =
             By.xpath("//span[normalize-space()='Category']");
@@ -49,6 +74,10 @@ public class ProductListPage {
 
     private final By PRODUCT_PRICES =
             By.xpath("//span[contains(@class,'new_product_selling')]");
+    
+    private final By PRODUCT_LIST = 
+    		By.xpath("//span[@class='collection-total-count']");
+
     
    private final By APPLIED_FILTERS = 
 		   By.xpath("//div[@id='SelectedFiltersList']");
@@ -120,6 +149,7 @@ public class ProductListPage {
             minInput.sendKeys(min);
         }
 
+
         if (max != null && !max.isEmpty()) {
             WebElement maxInput = waitVisible(MAX_PRICE_INPUT);
             maxInput.clear();
@@ -128,6 +158,7 @@ public class ProductListPage {
 
         waitClickable(APPLY_PRICE_BUTTON).click();
         stabilizeGrid();
+
     }
 
     // ========= CATEGORY FILTER =========
@@ -235,6 +266,11 @@ public class ProductListPage {
 	    // Click first product
 	    driver.findElements(CLICK_PRODUCT).get(0).click();
 	}
-
+    
+    
+    public String checkProductList(){
+    	return WaitUtils.waitForVisibility(driver, PRODUCT_LIST, TIMEOUT).getText();
+    }
 	
 }
+

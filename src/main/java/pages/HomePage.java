@@ -1,5 +1,6 @@
 package pages;
 
+import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
@@ -11,7 +12,6 @@ public class HomePage {
 
     private WebDriver driver;
     private int timeout;
-    
 
     public HomePage(WebDriver driver) {
         this.driver = driver;
@@ -20,23 +20,26 @@ public class HomePage {
     }
 
     // 1. Locators (Page Factory)
-    @FindBy(xpath = "//div[@class='new_logo']")
-    private WebElement logo;
+//    @FindBy(xpath = "//div[@class='new_logo']")
+    private By logo=By.xpath("//div[@class='new_logo']");
 
-    @FindBy(name = "q")
-    private WebElement searchBar;
+//    @FindBy(name = "q")
+    private By searchBar=By.name("q");
 
-    @FindBy(xpath = "//input[@class='submit-main-search']")
-    private WebElement searchButton;
+//    @FindBy(xpath = "//input[@class='submit-main-search']")
+    private By searchButton=By.xpath("//input[@class='submit-main-search']");
 
-    @FindBy(linkText = "Login / Register")
-    private WebElement loginIcon;
+//    @FindBy(linkText = "Login / Register")
+    private By loginIcon=By.linkText("Login / Register");
 
-    @FindBy(xpath = "//span[contains(@class, 'cart_count')]")
-    private WebElement cartCount;
+//    @FindBy(xpath = "//span[contains(@class, 'cart_count')]")
+    private By cartCount=By.xpath("//span[contains(@class, 'cart_count')]");
     
 
-    
+//    @FindBy(xpath = "//span[contains(@class, 'iWishCount')]")
+    private By wishlistCount=By.xpath("//span[contains(@class, 'iWishCount')]");
+
+
 
     // 3. Action Methods using the new Wait model
     
@@ -52,25 +55,38 @@ public class HomePage {
 
 
 
+
     public void searchForProduct(String product) {
-        WebElement searchInput = WaitUtils.waitForElement(driver, searchBar, timeout);
-        searchInput.clear();
-        searchInput.sendKeys(product);
-        WaitUtils.waitForClickableElement(driver, searchButton, timeout).click();
+        WaitUtils.waitForVisibility(driver, searchBar, timeout).clear();
+        WaitUtils.waitForVisibility(driver, searchBar, timeout).sendKeys(product);
+        WaitUtils.waitForClickability(driver, searchButton, timeout).click();
     }
+
+
 
     public void clickLoginIcon() {
-        WaitUtils.waitForClickableElement(driver, loginIcon, timeout).click();
+        WaitUtils.waitForClickability(driver, loginIcon, timeout).click();
     }
 
-    public String getCartCountText() {
-        return WaitUtils.waitForElement(driver, cartCount, timeout).getText();
-    }
+//    public String getCartCountText() {
+//        return WaitUtils.waitForElement(driver, cartCount, timeout).getText();
+//    }
     
+
+//    public String getCartCountText() {
+//        return WaitUtils.waitForElement(driver, cartCount, timeout).getText();
+//    }
+//
+//    public String getWishlistCountText() {
+//        return WaitUtils.waitForElement(driver, wishlistCount, timeout).getText();
+//    }
+
+
 
     public boolean isLogoDisplayed() {
-        return WaitUtils.waitForElement(driver, logo, timeout).isDisplayed();
+        return WaitUtils.waitForVisibility(driver, logo, timeout).isDisplayed();
     }
+
     
-    public WebElement getLogo() { return logo; }
+//    public WebElement getLogo() { return logo; }
 }

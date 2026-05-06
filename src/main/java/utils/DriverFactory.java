@@ -56,6 +56,8 @@ public class DriverFactory {
 //
             driver = new ChromeDriver(options);
 
+
+
         } else if (browserName.equalsIgnoreCase("edge")) {
 
             EdgeOptions options = new EdgeOptions();
