@@ -22,7 +22,18 @@ public class ProductPageTest extends BaseTest {
 //		driver.get("https://www.nilkamalfurniture.com/collections/best-sellers/products/nilkamal-willy-3-door-wardrobe-with-mirror-new-wenge");
 	}
 
-	
+//    if(!url.contains("products")) {
+//    	for (int i = 0; i < 1; i++) {
+//    	    try {
+//    	        driver.get(ConfigReader.getProductPageUrl());
+//    	        break;
+//    	    } catch (Exception e) {
+//    	        driver.navigate().refresh();
+//    	    }
+//    	}
+////    	driver.get(ConfigReader.getProductPageUrl());
+//    	pdp = new ProductPage(driver);
+//    }
 	
 @Test(priority=6)
 public void verifyProductPage(){

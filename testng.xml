@@ -10,24 +10,9 @@
 
 		<classes>
 
-			<class name="base.BaseTest" />
 			<class name="tests.HomePageTest"/>
 
 			<class name = "tests.LoginPageTest"/>
-
-
-			<!--<class name="base.BaseTest" />
-			<class name = "tests.HomePageTest"/>
-			<class name = "tests.LoginPageTest"/>-->
-			
-			<!--<class name = "tests.ProductListPageTest"/> -->
-
-			<!--<class name="tests.HomePageTest"/>-->
-			<!--<class name = "tests.LoginPageTest"/>-->
-
-
-			<!--<class name="tests.CheckoutPageTest"/>-->
-
 			<class name="tests.ProductListPageTest"/>
 			<class name="tests.ProductPageTest"/>
 			<class name="tests.CartPageTest"/> 
