@@ -25,7 +25,7 @@
       <span class="top-banner-title-font">Test results</span>
       <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
       <br/>
-      <span class="top-banner-font-1">1 suite</span>
+      <span class="top-banner-font-1">1 suite, 1 failed test</span>
     </div> <!-- top-banner-root -->
     <div class="navigator-root">
       <div class="navigator-suite-header">
@@ -39,7 +39,7 @@
         <div class="rounded-window">
           <div class="suite-header light-rounded-window-top">
             <a href="#" panel-name="suite-NilKamal_Testing" class="navigator-link">
-              <span class="suite-name border-skipped">NilKamal Testing</span>
+              <span class="suite-name border-failed">NilKamal Testing</span>
             </a> <!-- navigator-link -->
           </div> <!-- suite-header light-rounded-window-top -->
           <div class="navigator-suite-content">
@@ -92,7 +92,21 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">30 methods,  2 skipped,  28 passed</span>
+                    <span class="method-stats">31 methods, 1 failed,  1 skipped,  29 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-NilKamal_Testing" class="hide-methods failed suite-NilKamal_Testing"> (hide)</a> <!-- hide-methods failed suite-NilKamal_Testing -->
+                      <a href="#" panel-name="suite-NilKamal_Testing" class="show-methods failed suite-NilKamal_Testing"> (show)</a> <!-- show-methods failed suite-NilKamal_Testing -->
+                    </span>
+                    <div class="method-list-content failed suite-NilKamal_Testing">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NilKamal_Testing" title="tests.ProductPageTest" class="method navigator-link" hash-for-method="verifyWishlistCnt">verifyWishlistCnt</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-NilKamal_Testing -->
                   </li>
                   <li>
                     <span class="method-list-title skipped">Skipped methods</span>
@@ -103,12 +117,7 @@
                     <div class="method-list-content skipped suite-NilKamal_Testing">
                       <span>
                         <img src="skipped.png" width="3%"/>
-                        <a href="#" panel-name="suite-NilKamal_Testing" title="tests.HomePageTest" class="method navigator-link" hash-for-method="verifyHomePageLogo">verifyHomePageLogo</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="skipped.png" width="3%"/>
-                        <a href="#" panel-name="suite-NilKamal_Testing" title="tests.HomePageTest" class="method navigator-link" hash-for-method="verifySearchFunctionality">verifySearchFunctionality</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-NilKamal_Testing" title="tests.ProductPageTest" class="method navigator-link" hash-for-method="verifyWishlistPage">verifyWishlistPage</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                     </div> <!-- method-list-content skipped suite-NilKamal_Testing -->
@@ -142,6 +151,16 @@
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NilKamal_Testing" title="tests.LoginPageTest" class="method navigator-link" hash-for-method="login(prabhatsingh27112001@gmail.com, Wrongpassword)">login(prabhatsingh27112001@gmail.com, Wrongpassword)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NilKamal_Testing" title="tests.LoginPageTest" class="method navigator-link" hash-for-method="login(abc@yahho.com, thisisthepassword)">login(abc@yahho.com, thisisthepassword)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-NilKamal_Testing" title="tests.LoginPageTest" class="method navigator-link" hash-for-method="login(prabhatsingh27112001@gmail.com, Asdf@123)">login(prabhatsingh27112001@gmail.com, Asdf@123)</a> <!-- method navigator-link -->
                       </span>
                       <br/>
@@ -152,12 +171,7 @@
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-NilKamal_Testing" title="tests.LoginPageTest" class="method navigator-link" hash-for-method="login(abc@yahho.com, thisisthepassword)">login(abc@yahho.com, thisisthepassword)</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-NilKamal_Testing" title="tests.LoginPageTest" class="method navigator-link" hash-for-method="login(prabhatsingh27112001@gmail.com, Wrongpassword)">login(prabhatsingh27112001@gmail.com, Wrongpassword)</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-NilKamal_Testing" title="tests.CheckoutPageTest" class="method navigator-link" hash-for-method="testCheckoutFlow(gowtham.dev@gmail.com, India, Gowtham, Reddy, Anna Nagar West, Flat 204, Chennai, Tamil Nadu, 600040...)">testCheckoutFlow(gowtham.dev@gmail.com, India, Gowtham, Reddy, Anna Nagar West, Flat 204, Chennai, Tamil Nadu, 600040...)</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
@@ -172,37 +186,12 @@
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-NilKamal_Testing" title="tests.CheckoutPageTest" class="method navigator-link" hash-for-method="testCheckoutFlow(gowtham.dev@gmail.com, India, Gowtham, Reddy, Anna Nagar West, Flat 204, Chennai, Tamil Nadu, 600040...)">testCheckoutFlow(gowtham.dev@gmail.com, India, Gowtham, Reddy, Anna Nagar West, Flat 204, Chennai, Tamil Nadu, 600040...)</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-NilKamal_Testing" title="tests.CheckoutPageTest" class="method navigator-link" hash-for-method="testCheckoutFlow(rahul.verma88@gmail.com, India, Rahul, Verma, Andheri East, Apt 7A, Mumbai, Maharashtra, 400069,4000...)">testCheckoutFlow(rahul.verma88@gmail.com, India, Rahul, Verma, Andheri East, Apt 7A, Mumbai, Maharashtra, 400069,4000...)</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-NilKamal_Testing" title="tests.CheckoutPageTest" class="method navigator-link" hash-for-method="testCheckoutFlow(arjun.kumar01@gmail.com, India, Arjun, Kumar, MG Road, Flat 12B, Bengaluru, Karnataka, 560001,560034...)">testCheckoutFlow(arjun.kumar01@gmail.com, India, Arjun, Kumar, MG Road, Flat 12B, Bengaluru, Karnataka, 560001,560034...)</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-NilKamal_Testing" title="tests.ProductPageTest" class="method navigator-link" hash-for-method="testPinCodeTest(400 01, Please enter pincode to continue)">testPinCodeTest(400 01, Please enter pincode to continue)</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-NilKamal_Testing" title="tests.ProductPageTest" class="method navigator-link" hash-for-method="testPinCodeTest(190001, Pincode is not serviceable)">testPinCodeTest(190001, Pincode is not serviceable)</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-NilKamal_Testing" title="tests.ProductPageTest" class="method navigator-link" hash-for-method="testPinCodeTest(999999, Pincode is not serviceable)">testPinCodeTest(999999, Pincode is not serviceable)</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-NilKamal_Testing" title="tests.ProductPageTest" class="method navigator-link" hash-for-method="testPinCodeTest(123, Please enter pincode to continue)">testPinCodeTest(123, Please enter pincode to continue)</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-NilKamal_Testing" title="tests.CheckoutPageTest" class="method navigator-link" hash-for-method="testCheckoutFlow(rahul.verma88@gmail.com, India, Rahul, Verma, Andheri East, Apt 7A, Mumbai, Maharashtra, 400069,4000...)">testCheckoutFlow(rahul.verma88@gmail.com, India, Rahul, Verma, Andheri East, Apt 7A, Mumbai, Maharashtra, 400069,4000...)</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
@@ -217,12 +206,37 @@
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NilKamal_Testing" title="tests.ProductPageTest" class="method navigator-link" hash-for-method="testPinCodeTest(400 01, Please enter pincode to continue)">testPinCodeTest(400 01, Please enter pincode to continue)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NilKamal_Testing" title="tests.ProductPageTest" class="method navigator-link" hash-for-method="testPinCodeTest(190001, Pincode is not serviceable)">testPinCodeTest(190001, Pincode is not serviceable)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NilKamal_Testing" title="tests.ProductPageTest" class="method navigator-link" hash-for-method="testPinCodeTest(123, Please enter pincode to continue)">testPinCodeTest(123, Please enter pincode to continue)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NilKamal_Testing" title="tests.ProductPageTest" class="method navigator-link" hash-for-method="testPinCodeTest(999999, Pincode is not serviceable)">testPinCodeTest(999999, Pincode is not serviceable)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-NilKamal_Testing" title="tests.CartPageTest" class="method navigator-link" hash-for-method="verifyCartPage">verifyCartPage</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-NilKamal_Testing" title="tests.ProductListPageTest" class="method navigator-link" hash-for-method="verifyCategoryFilterWorks">verifyCategoryFilterWorks</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NilKamal_Testing" title="tests.HomePageTest" class="method navigator-link" hash-for-method="verifyHomePageLogo">verifyHomePageLogo</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
@@ -247,17 +261,17 @@
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-NilKamal_Testing" title="tests.HomePageTest" class="method navigator-link" hash-for-method="verifySearchFunctionality">verifySearchFunctionality</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-NilKamal_Testing" title="tests.ProductListPageTest" class="method navigator-link" hash-for-method="verifySortBy">verifySortBy</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-NilKamal_Testing" title="tests.ProductListPageTest" class="method navigator-link" hash-for-method="verifyUserNavigatesToProductPage">verifyUserNavigatesToProductPage</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-NilKamal_Testing" title="tests.ProductPageTest" class="method navigator-link" hash-for-method="wishList">wishList</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                     </div> <!-- method-list-content passed suite-NilKamal_Testing -->
@@ -272,9 +286,97 @@
     <div class="wrapper">
       <div class="main-panel-root">
         <div panel-name="suite-NilKamal_Testing" class="panel NilKamal_Testing">
+          <div class="suite-NilKamal_Testing-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">tests.ProductPageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyWishlistCnt">
+                  </a> <!-- verifyWishlistCnt -->
+                  <span class="method-name">verifyWishlistCnt</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [0] but found [1]
+	at tests.ProductPageTest.verifyWishlistCnt(ProductPageTest.java:52)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-NilKamal_Testing-class-failed -->
           <div class="suite-NilKamal_Testing-class-skipped">
             <div class="main-panel-header rounded-window-top">
               <img src="skipped.png"/>
+              <span class="class-name">tests.ProductPageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyWishlistPage">
+                  </a> <!-- verifyWishlistPage -->
+                  <span class="method-name">verifyWishlistPage</span>
+                  <div class="stack-trace">java.lang.Throwable: Method tests.ProductPageTest.verifyWishlistPage() on instance tests.ProductPageTest@489115ef depends on not successfully finished methods 
+[tests.ProductPageTest.verifyWishlistCnt() on instance tests.ProductPageTest@489115ef]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 18 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-NilKamal_Testing-class-skipped -->
+          <div class="suite-NilKamal_Testing-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.CheckoutPageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testCheckoutFlow(gowtham.dev@gmail.com, India, Gowtham, Reddy, Anna Nagar West, Flat 204, Chennai, Tamil Nadu, 600040...)">
+                  </a> <!-- testCheckoutFlow(gowtham.dev@gmail.com, India, Gowtham, Reddy, Anna Nagar West, Flat 204, Chennai, Tamil Nadu, 600040...) -->
+                  <span class="method-name">testCheckoutFlow</span>
+                  <span class="parameters">(gowtham.dev@gmail.com,India,Gowtham,Reddy,Anna Nagar West,Flat 204,Chennai,Tamil Nadu,600040,600001,9876543210,9123456789,NKCG500)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testCheckoutFlow(priya.sharma99@gmail.com, India, Priya, Sharma, Sector 21, Flat 302, Chandigarh, Punjab, 160022,1600...)">
+                  </a> <!-- testCheckoutFlow(priya.sharma99@gmail.com, India, Priya, Sharma, Sector 21, Flat 302, Chandigarh, Punjab, 160022,1600...) -->
+                  <span class="method-name">testCheckoutFlow</span>
+                  <span class="parameters">(priya.sharma99@gmail.com,India,Priya,Sharma,Sector 21,Flat 302,Chandigarh,Punjab,160022,160017,9090909090,8888888888,NKCG500)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testCheckoutFlow(ananya.iyer77@gmail.com, India, Ananya, Iyer, T Nagar, Flat 5C, Chennai, Tamil Nadu, 600017,600033, ...)">
+                  </a> <!-- testCheckoutFlow(ananya.iyer77@gmail.com, India, Ananya, Iyer, T Nagar, Flat 5C, Chennai, Tamil Nadu, 600017,600033, ...) -->
+                  <span class="method-name">testCheckoutFlow</span>
+                  <span class="parameters">(ananya.iyer77@gmail.com,India,Ananya,Iyer,T Nagar,Flat 5C,Chennai,Tamil Nadu,600017,600033,9001234567,9011122233,NKCG500)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testCheckoutFlow(arjun.kumar01@gmail.com, India, Arjun, Kumar, MG Road, Flat 12B, Bengaluru, Karnataka, 560001,560034...)">
+                  </a> <!-- testCheckoutFlow(arjun.kumar01@gmail.com, India, Arjun, Kumar, MG Road, Flat 12B, Bengaluru, Karnataka, 560001,560034...) -->
+                  <span class="method-name">testCheckoutFlow</span>
+                  <span class="parameters">(arjun.kumar01@gmail.com,India,Arjun,Kumar,MG Road,Flat 12B,Bengaluru,Karnataka,560001,560034,9012345678,9988776655,NKCG500)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testCheckoutFlow(rahul.verma88@gmail.com, India, Rahul, Verma, Andheri East, Apt 7A, Mumbai, Maharashtra, 400069,4000...)">
+                  </a> <!-- testCheckoutFlow(rahul.verma88@gmail.com, India, Rahul, Verma, Andheri East, Apt 7A, Mumbai, Maharashtra, 400069,4000...) -->
+                  <span class="method-name">testCheckoutFlow</span>
+                  <span class="parameters">(rahul.verma88@gmail.com,India,Rahul,Verma,Andheri East,Apt 7A,Mumbai,Maharashtra,400069,400001,9871234567,9123456780,NKCG500)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-NilKamal_Testing-class-passed -->
+          <div class="suite-NilKamal_Testing-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
               <span class="class-name">tests.HomePageTest</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
@@ -283,26 +385,6 @@
                   <a name="verifyHomePageLogo">
                   </a> <!-- verifyHomePageLogo -->
                   <span class="method-name">verifyHomePageLogo</span>
-                  <div class="stack-trace">org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 3.812
-  (Session info: chrome=146.0.7680.178)
-Build info: version: &apos;4.21.0&apos;, revision: &apos;79ed462ef4&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [4f17a18e32fbeaf367e82e190724ef99, get {url=https://www.nilkamalfurniture.com/}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\2478701\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56890}, goog:processID: 15740, networkConnectionEnabled: false, pageLoadStrategy: eager, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56890/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 4f17a18e32fbeaf367e82e190724ef99
-	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
-	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:300)
-	at tests.HomePageTest.basic_setup(HomePageTest.java:19)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-... Removed 26 stack frames
-</div> <!-- stack-trace -->
                 </div> <!-- method-content -->
               </div> <!-- method -->
               <div class="method">
@@ -310,30 +392,127 @@ Session ID: 4f17a18e32fbeaf367e82e190724ef99
                   <a name="verifySearchFunctionality">
                   </a> <!-- verifySearchFunctionality -->
                   <span class="method-name">verifySearchFunctionality</span>
-                  <div class="stack-trace">org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 3.812
-  (Session info: chrome=146.0.7680.178)
-Build info: version: &apos;4.21.0&apos;, revision: &apos;79ed462ef4&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [4f17a18e32fbeaf367e82e190724ef99, get {url=https://www.nilkamalfurniture.com/}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\2478701\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56890}, goog:processID: 15740, networkConnectionEnabled: false, pageLoadStrategy: eager, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56890/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 4f17a18e32fbeaf367e82e190724ef99
-	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
-	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:300)
-	at tests.HomePageTest.basic_setup(HomePageTest.java:19)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-... Removed 26 stack frames
-</div> <!-- stack-trace -->
                 </div> <!-- method-content -->
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-NilKamal_Testing-class-skipped -->
+          </div> <!-- suite-NilKamal_Testing-class-passed -->
+          <div class="suite-NilKamal_Testing-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.ProductPageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="addToCart">
+                  </a> <!-- addToCart -->
+                  <span class="method-name">addToCart</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testPinCodeTest(400001, FREE DELIVERY)">
+                  </a> <!-- testPinCodeTest(400001, FREE DELIVERY) -->
+                  <span class="method-name">testPinCodeTest</span>
+                  <span class="parameters">(400001,FREE DELIVERY)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testPinCodeTest(, Please enter pincode to continue)">
+                  </a> <!-- testPinCodeTest(, Please enter pincode to continue) -->
+                  <span class="method-name">testPinCodeTest</span>
+                  <span class="parameters">(,Please enter pincode to continue)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testPinCodeTest(400 01, Please enter pincode to continue)">
+                  </a> <!-- testPinCodeTest(400 01, Please enter pincode to continue) -->
+                  <span class="method-name">testPinCodeTest</span>
+                  <span class="parameters">(400 01,Please enter pincode to continue)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testPinCodeTest(190001, Pincode is not serviceable)">
+                  </a> <!-- testPinCodeTest(190001, Pincode is not serviceable) -->
+                  <span class="method-name">testPinCodeTest</span>
+                  <span class="parameters">(190001,Pincode is not serviceable)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testPinCodeTest(123, Please enter pincode to continue)">
+                  </a> <!-- testPinCodeTest(123, Please enter pincode to continue) -->
+                  <span class="method-name">testPinCodeTest</span>
+                  <span class="parameters">(123,Please enter pincode to continue)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testPinCodeTest(999999, Pincode is not serviceable)">
+                  </a> <!-- testPinCodeTest(999999, Pincode is not serviceable) -->
+                  <span class="method-name">testPinCodeTest</span>
+                  <span class="parameters">(999999,Pincode is not serviceable)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyProductPage">
+                  </a> <!-- verifyProductPage -->
+                  <span class="method-name">verifyProductPage</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-NilKamal_Testing-class-passed -->
+          <div class="suite-NilKamal_Testing-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.LoginPageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="LoginPageVerification">
+                  </a> <!-- LoginPageVerification -->
+                  <span class="method-name">LoginPageVerification</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="login(prabhatsingh27112001@gmail.com, Wrongpassword)">
+                  </a> <!-- login(prabhatsingh27112001@gmail.com, Wrongpassword) -->
+                  <span class="method-name">login</span>
+                  <span class="parameters">(prabhatsingh27112001@gmail.com,Wrongpassword)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="login(abc@yahho.com, thisisthepassword)">
+                  </a> <!-- login(abc@yahho.com, thisisthepassword) -->
+                  <span class="method-name">login</span>
+                  <span class="parameters">(abc@yahho.com,thisisthepassword)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="login(prabhatsingh27112001@gmail.com, Asdf@123)">
+                  </a> <!-- login(prabhatsingh27112001@gmail.com, Asdf@123) -->
+                  <span class="method-name">login</span>
+                  <span class="parameters">(prabhatsingh27112001@gmail.com,Asdf@123)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="login(wrongusername, Asdf@123)">
+                  </a> <!-- login(wrongusername, Asdf@123) -->
+                  <span class="method-name">login</span>
+                  <span class="parameters">(wrongusername,Asdf@123)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-NilKamal_Testing-class-passed -->
           <div class="suite-NilKamal_Testing-class-passed">
             <div class="main-panel-header rounded-window-top">
               <img src="passed.png"/>
@@ -413,178 +592,6 @@ Session ID: 4f17a18e32fbeaf367e82e190724ef99
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
           </div> <!-- suite-NilKamal_Testing-class-passed -->
-          <div class="suite-NilKamal_Testing-class-passed">
-            <div class="main-panel-header rounded-window-top">
-              <img src="passed.png"/>
-              <span class="class-name">tests.ProductPageTest</span>
-            </div> <!-- main-panel-header rounded-window-top -->
-            <div class="main-panel-content rounded-window-bottom">
-              <div class="method">
-                <div class="method-content">
-                  <a name="addToCart">
-                  </a> <!-- addToCart -->
-                  <span class="method-name">addToCart</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="testPinCodeTest(400 01, Please enter pincode to continue)">
-                  </a> <!-- testPinCodeTest(400 01, Please enter pincode to continue) -->
-                  <span class="method-name">testPinCodeTest</span>
-                  <span class="parameters">(400 01,Please enter pincode to continue)</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="testPinCodeTest(190001, Pincode is not serviceable)">
-                  </a> <!-- testPinCodeTest(190001, Pincode is not serviceable) -->
-                  <span class="method-name">testPinCodeTest</span>
-                  <span class="parameters">(190001,Pincode is not serviceable)</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="testPinCodeTest(999999, Pincode is not serviceable)">
-                  </a> <!-- testPinCodeTest(999999, Pincode is not serviceable) -->
-                  <span class="method-name">testPinCodeTest</span>
-                  <span class="parameters">(999999,Pincode is not serviceable)</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="testPinCodeTest(123, Please enter pincode to continue)">
-                  </a> <!-- testPinCodeTest(123, Please enter pincode to continue) -->
-                  <span class="method-name">testPinCodeTest</span>
-                  <span class="parameters">(123,Please enter pincode to continue)</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="testPinCodeTest(400001, FREE DELIVERY)">
-                  </a> <!-- testPinCodeTest(400001, FREE DELIVERY) -->
-                  <span class="method-name">testPinCodeTest</span>
-                  <span class="parameters">(400001,FREE DELIVERY)</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="testPinCodeTest(, Please enter pincode to continue)">
-                  </a> <!-- testPinCodeTest(, Please enter pincode to continue) -->
-                  <span class="method-name">testPinCodeTest</span>
-                  <span class="parameters">(,Please enter pincode to continue)</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="verifyProductPage">
-                  </a> <!-- verifyProductPage -->
-                  <span class="method-name">verifyProductPage</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="wishList">
-                  </a> <!-- wishList -->
-                  <span class="method-name">wishList</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-            </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-NilKamal_Testing-class-passed -->
-          <div class="suite-NilKamal_Testing-class-passed">
-            <div class="main-panel-header rounded-window-top">
-              <img src="passed.png"/>
-              <span class="class-name">tests.CheckoutPageTest</span>
-            </div> <!-- main-panel-header rounded-window-top -->
-            <div class="main-panel-content rounded-window-bottom">
-              <div class="method">
-                <div class="method-content">
-                  <a name="testCheckoutFlow(priya.sharma99@gmail.com, India, Priya, Sharma, Sector 21, Flat 302, Chandigarh, Punjab, 160022,1600...)">
-                  </a> <!-- testCheckoutFlow(priya.sharma99@gmail.com, India, Priya, Sharma, Sector 21, Flat 302, Chandigarh, Punjab, 160022,1600...) -->
-                  <span class="method-name">testCheckoutFlow</span>
-                  <span class="parameters">(priya.sharma99@gmail.com,India,Priya,Sharma,Sector 21,Flat 302,Chandigarh,Punjab,160022,160017,9090909090,8888888888,NKCG500)</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="testCheckoutFlow(ananya.iyer77@gmail.com, India, Ananya, Iyer, T Nagar, Flat 5C, Chennai, Tamil Nadu, 600017,600033, ...)">
-                  </a> <!-- testCheckoutFlow(ananya.iyer77@gmail.com, India, Ananya, Iyer, T Nagar, Flat 5C, Chennai, Tamil Nadu, 600017,600033, ...) -->
-                  <span class="method-name">testCheckoutFlow</span>
-                  <span class="parameters">(ananya.iyer77@gmail.com,India,Ananya,Iyer,T Nagar,Flat 5C,Chennai,Tamil Nadu,600017,600033,9001234567,9011122233,NKCG500)</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="testCheckoutFlow(gowtham.dev@gmail.com, India, Gowtham, Reddy, Anna Nagar West, Flat 204, Chennai, Tamil Nadu, 600040...)">
-                  </a> <!-- testCheckoutFlow(gowtham.dev@gmail.com, India, Gowtham, Reddy, Anna Nagar West, Flat 204, Chennai, Tamil Nadu, 600040...) -->
-                  <span class="method-name">testCheckoutFlow</span>
-                  <span class="parameters">(gowtham.dev@gmail.com,India,Gowtham,Reddy,Anna Nagar West,Flat 204,Chennai,Tamil Nadu,600040,600001,9876543210,9123456789,NKCG500)</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="testCheckoutFlow(rahul.verma88@gmail.com, India, Rahul, Verma, Andheri East, Apt 7A, Mumbai, Maharashtra, 400069,4000...)">
-                  </a> <!-- testCheckoutFlow(rahul.verma88@gmail.com, India, Rahul, Verma, Andheri East, Apt 7A, Mumbai, Maharashtra, 400069,4000...) -->
-                  <span class="method-name">testCheckoutFlow</span>
-                  <span class="parameters">(rahul.verma88@gmail.com,India,Rahul,Verma,Andheri East,Apt 7A,Mumbai,Maharashtra,400069,400001,9871234567,9123456780,NKCG500)</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="testCheckoutFlow(arjun.kumar01@gmail.com, India, Arjun, Kumar, MG Road, Flat 12B, Bengaluru, Karnataka, 560001,560034...)">
-                  </a> <!-- testCheckoutFlow(arjun.kumar01@gmail.com, India, Arjun, Kumar, MG Road, Flat 12B, Bengaluru, Karnataka, 560001,560034...) -->
-                  <span class="method-name">testCheckoutFlow</span>
-                  <span class="parameters">(arjun.kumar01@gmail.com,India,Arjun,Kumar,MG Road,Flat 12B,Bengaluru,Karnataka,560001,560034,9012345678,9988776655,NKCG500)</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-            </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-NilKamal_Testing-class-passed -->
-          <div class="suite-NilKamal_Testing-class-passed">
-            <div class="main-panel-header rounded-window-top">
-              <img src="passed.png"/>
-              <span class="class-name">tests.LoginPageTest</span>
-            </div> <!-- main-panel-header rounded-window-top -->
-            <div class="main-panel-content rounded-window-bottom">
-              <div class="method">
-                <div class="method-content">
-                  <a name="LoginPageVerification">
-                  </a> <!-- LoginPageVerification -->
-                  <span class="method-name">LoginPageVerification</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="login(prabhatsingh27112001@gmail.com, Asdf@123)">
-                  </a> <!-- login(prabhatsingh27112001@gmail.com, Asdf@123) -->
-                  <span class="method-name">login</span>
-                  <span class="parameters">(prabhatsingh27112001@gmail.com,Asdf@123)</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="login(wrongusername, Asdf@123)">
-                  </a> <!-- login(wrongusername, Asdf@123) -->
-                  <span class="method-name">login</span>
-                  <span class="parameters">(wrongusername,Asdf@123)</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="login(abc@yahho.com, thisisthepassword)">
-                  </a> <!-- login(abc@yahho.com, thisisthepassword) -->
-                  <span class="method-name">login</span>
-                  <span class="parameters">(abc@yahho.com,thisisthepassword)</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="login(prabhatsingh27112001@gmail.com, Wrongpassword)">
-                  </a> <!-- login(prabhatsingh27112001@gmail.com, Wrongpassword) -->
-                  <span class="method-name">login</span>
-                  <span class="parameters">(prabhatsingh27112001@gmail.com,Wrongpassword)</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-            </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-NilKamal_Testing-class-passed -->
         </div> <!-- panel NilKamal_Testing -->
         <div panel-name="test-xml-NilKamal_Testing" class="panel">
           <div class="main-panel-header rounded-window-top">
@@ -597,6 +604,7 @@ Session ID: 4f17a18e32fbeaf367e82e190724ef99
 &lt;suite name=&quot;NilKamal Testing&quot;&gt;
   &lt;listeners&gt;
     &lt;listener class-name=&quot;listeners.TestListener&quot;/&gt;
+    &lt;listener class-name=&quot;listeners.ExtentReportManager&quot;/&gt;
   &lt;/listeners&gt;
   &lt;test thread-count=&quot;5&quot; name=&quot;Test&quot;&gt;
     &lt;parameter name=&quot;browser&quot; value=&quot;chrome&quot;/&gt;
@@ -647,132 +655,136 @@ data.addColumn('number', 'Number');
 data.addColumn('string', 'Method');
 data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
-data.addRows(30);
+data.addRows(31);
 data.setCell(0, 0, 0)
 data.setCell(0, 1, 'clickCheckOut')
 data.setCell(0, 2, 'tests.CartPageTest')
-data.setCell(0, 3, 5154);
+data.setCell(0, 3, 7301);
 data.setCell(1, 0, 1)
-data.setCell(1, 1, 'testCheckoutFlow')
-data.setCell(1, 2, 'tests.CheckoutPageTest')
-data.setCell(1, 3, 3544);
+data.setCell(1, 1, 'verifyPriceFilterWorks')
+data.setCell(1, 2, 'tests.ProductListPageTest')
+data.setCell(1, 3, 3916);
 data.setCell(2, 0, 2)
-data.setCell(2, 1, 'verifyPriceFilterWorks')
+data.setCell(2, 1, 'verifyUserNavigatesToProductPage')
 data.setCell(2, 2, 'tests.ProductListPageTest')
-data.setCell(2, 3, 3419);
+data.setCell(2, 3, 3468);
 data.setCell(3, 0, 3)
-data.setCell(3, 1, 'testCheckoutFlow')
-data.setCell(3, 2, 'tests.CheckoutPageTest')
-data.setCell(3, 3, 3407);
+data.setCell(3, 1, 'verifySearchFunctionality')
+data.setCell(3, 2, 'tests.HomePageTest')
+data.setCell(3, 3, 3062);
 data.setCell(4, 0, 4)
 data.setCell(4, 1, 'login')
 data.setCell(4, 2, 'tests.LoginPageTest')
-data.setCell(4, 3, 3231);
+data.setCell(4, 3, 3047);
 data.setCell(5, 0, 5)
-data.setCell(5, 1, 'verifyUserNavigatesToProductPage')
-data.setCell(5, 2, 'tests.ProductListPageTest')
-data.setCell(5, 3, 3217);
+data.setCell(5, 1, 'login')
+data.setCell(5, 2, 'tests.LoginPageTest')
+data.setCell(5, 3, 3041);
 data.setCell(6, 0, 6)
-data.setCell(6, 1, 'testCheckoutFlow')
-data.setCell(6, 2, 'tests.CheckoutPageTest')
-data.setCell(6, 3, 3179);
+data.setCell(6, 1, 'verifyCategoryFilterWorks')
+data.setCell(6, 2, 'tests.ProductListPageTest')
+data.setCell(6, 3, 2957);
 data.setCell(7, 0, 7)
-data.setCell(7, 1, 'testCheckoutFlow')
-data.setCell(7, 2, 'tests.CheckoutPageTest')
-data.setCell(7, 3, 3148);
+data.setCell(7, 1, 'verifyMaterialFilterWorks')
+data.setCell(7, 2, 'tests.ProductListPageTest')
+data.setCell(7, 3, 2906);
 data.setCell(8, 0, 8)
-data.setCell(8, 1, 'login')
-data.setCell(8, 2, 'tests.LoginPageTest')
-data.setCell(8, 3, 3124);
+data.setCell(8, 1, 'addToCart')
+data.setCell(8, 2, 'tests.ProductPageTest')
+data.setCell(8, 3, 2903);
 data.setCell(9, 0, 9)
-data.setCell(9, 1, 'verifyMaterialFilterWorks')
-data.setCell(9, 2, 'tests.ProductListPageTest')
-data.setCell(9, 3, 2982);
+data.setCell(9, 1, 'testCheckoutFlow')
+data.setCell(9, 2, 'tests.CheckoutPageTest')
+data.setCell(9, 3, 2817);
 data.setCell(10, 0, 10)
 data.setCell(10, 1, 'verifySortBy')
 data.setCell(10, 2, 'tests.ProductListPageTest')
-data.setCell(10, 3, 2972);
+data.setCell(10, 3, 2805);
 data.setCell(11, 0, 11)
-data.setCell(11, 1, 'verifyCategoryFilterWorks')
-data.setCell(11, 2, 'tests.ProductListPageTest')
-data.setCell(11, 3, 2957);
+data.setCell(11, 1, 'login')
+data.setCell(11, 2, 'tests.LoginPageTest')
+data.setCell(11, 3, 2660);
 data.setCell(12, 0, 12)
 data.setCell(12, 1, 'testCheckoutFlow')
 data.setCell(12, 2, 'tests.CheckoutPageTest')
-data.setCell(12, 3, 2927);
+data.setCell(12, 3, 2504);
 data.setCell(13, 0, 13)
-data.setCell(13, 1, 'login')
-data.setCell(13, 2, 'tests.LoginPageTest')
-data.setCell(13, 3, 2725);
+data.setCell(13, 1, 'testCheckoutFlow')
+data.setCell(13, 2, 'tests.CheckoutPageTest')
+data.setCell(13, 3, 2488);
 data.setCell(14, 0, 14)
-data.setCell(14, 1, 'addToCart')
-data.setCell(14, 2, 'tests.ProductPageTest')
-data.setCell(14, 3, 2490);
+data.setCell(14, 1, 'testCheckoutFlow')
+data.setCell(14, 2, 'tests.CheckoutPageTest')
+data.setCell(14, 3, 2413);
 data.setCell(15, 0, 15)
-data.setCell(15, 1, 'testPinCodeTest')
-data.setCell(15, 2, 'tests.ProductPageTest')
-data.setCell(15, 3, 872);
+data.setCell(15, 1, 'testCheckoutFlow')
+data.setCell(15, 2, 'tests.CheckoutPageTest')
+data.setCell(15, 3, 2404);
 data.setCell(16, 0, 16)
 data.setCell(16, 1, 'testPinCodeTest')
 data.setCell(16, 2, 'tests.ProductPageTest')
-data.setCell(16, 3, 838);
+data.setCell(16, 3, 854);
 data.setCell(17, 0, 17)
-data.setCell(17, 1, 'login')
-data.setCell(17, 2, 'tests.LoginPageTest')
-data.setCell(17, 3, 810);
+data.setCell(17, 1, 'testPinCodeTest')
+data.setCell(17, 2, 'tests.ProductPageTest')
+data.setCell(17, 3, 847);
 data.setCell(18, 0, 18)
 data.setCell(18, 1, 'testPinCodeTest')
 data.setCell(18, 2, 'tests.ProductPageTest')
-data.setCell(18, 3, 798);
+data.setCell(18, 3, 822);
 data.setCell(19, 0, 19)
-data.setCell(19, 1, 'testPinCodeTest')
+data.setCell(19, 1, 'verifyProductPage')
 data.setCell(19, 2, 'tests.ProductPageTest')
-data.setCell(19, 3, 698);
+data.setCell(19, 3, 780);
 data.setCell(20, 0, 20)
-data.setCell(20, 1, 'testPinCodeTest')
-data.setCell(20, 2, 'tests.ProductPageTest')
-data.setCell(20, 3, 535);
+data.setCell(20, 1, 'login')
+data.setCell(20, 2, 'tests.LoginPageTest')
+data.setCell(20, 3, 480);
 data.setCell(21, 0, 21)
-data.setCell(21, 1, 'verifyCartPage')
-data.setCell(21, 2, 'tests.CartPageTest')
-data.setCell(21, 3, 296);
+data.setCell(21, 1, 'testPinCodeTest')
+data.setCell(21, 2, 'tests.ProductPageTest')
+data.setCell(21, 3, 378);
 data.setCell(22, 0, 22)
 data.setCell(22, 1, 'testPinCodeTest')
 data.setCell(22, 2, 'tests.ProductPageTest')
-data.setCell(22, 3, 264);
+data.setCell(22, 3, 235);
 data.setCell(23, 0, 23)
-data.setCell(23, 1, 'verifyProductPage')
-data.setCell(23, 2, 'tests.ProductPageTest')
-data.setCell(23, 3, 218);
+data.setCell(23, 1, 'verifyCartPage')
+data.setCell(23, 2, 'tests.CartPageTest')
+data.setCell(23, 3, 233);
 data.setCell(24, 0, 24)
-data.setCell(24, 1, 'PriceValidation')
-data.setCell(24, 2, 'tests.CartPageTest')
-data.setCell(24, 3, 107);
+data.setCell(24, 1, 'testPinCodeTest')
+data.setCell(24, 2, 'tests.ProductPageTest')
+data.setCell(24, 3, 222);
 data.setCell(25, 0, 25)
-data.setCell(25, 1, 'wishList')
-data.setCell(25, 2, 'tests.ProductPageTest')
-data.setCell(25, 3, 107);
+data.setCell(25, 1, 'verifyHomePageLogo')
+data.setCell(25, 2, 'tests.HomePageTest')
+data.setCell(25, 3, 135);
 data.setCell(26, 0, 26)
-data.setCell(26, 1, 'LoginPageVerification')
-data.setCell(26, 2, 'tests.LoginPageTest')
-data.setCell(26, 3, 79);
+data.setCell(26, 1, 'verifyWishlistCnt')
+data.setCell(26, 2, 'tests.ProductPageTest')
+data.setCell(26, 3, 127);
 data.setCell(27, 0, 27)
-data.setCell(27, 1, 'verifyProductCount')
+data.setCell(27, 1, 'PriceValidation')
 data.setCell(27, 2, 'tests.CartPageTest')
-data.setCell(27, 3, 70);
+data.setCell(27, 3, 90);
 data.setCell(28, 0, 28)
-data.setCell(28, 1, 'verifySearchFunctionality')
-data.setCell(28, 2, 'tests.HomePageTest')
-data.setCell(28, 3, 0);
+data.setCell(28, 1, 'verifyProductCount')
+data.setCell(28, 2, 'tests.CartPageTest')
+data.setCell(28, 3, 64);
 data.setCell(29, 0, 29)
-data.setCell(29, 1, 'verifyHomePageLogo')
-data.setCell(29, 2, 'tests.HomePageTest')
-data.setCell(29, 3, 0);
+data.setCell(29, 1, 'LoginPageVerification')
+data.setCell(29, 2, 'tests.LoginPageTest')
+data.setCell(29, 3, 36);
+data.setCell(30, 0, 30)
+data.setCell(30, 1, 'verifyWishlistPage')
+data.setCell(30, 2, 'tests.ProductPageTest')
+data.setCell(30, 3, 0);
 window.suiteTableData['NilKamal_Testing']= { tableData: data, tableDiv: 'times-div-NilKamal_Testing'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 54 seconds</span>
+              <span class="suite-total-time">Total running time: 55 seconds</span>
               <div id="times-div-NilKamal_Testing">
               </div> <!-- times-div-NilKamal_Testing -->
             </div> <!-- times-div -->
@@ -791,25 +803,16 @@ return data;
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <div class="ignored-class-div">
-              <span class="ignored-class-name">tests.CartPageTest</span>
-              <div class="ignored-methods-div">
-                <span class="ignored-method-name">tearDown</span>
-                <br/>
-                <span class="ignored-method-name">setUp</span>
-                <br/>
-              </div> <!-- ignored-methods-div -->
-            </div> <!-- ignored-class-div -->
-            <div class="ignored-class-div">
-              <span class="ignored-class-name">tests.ProductListPageTest</span>
-              <div class="ignored-methods-div">
-                <span class="ignored-method-name">setUp</span>
-                <br/>
-                <span class="ignored-method-name">tearDown</span>
-                <br/>
-              </div> <!-- ignored-methods-div -->
-            </div> <!-- ignored-class-div -->
-            <div class="ignored-class-div">
               <span class="ignored-class-name">tests.CheckoutPageTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">tearDown</span>
+                <br/>
+                <span class="ignored-method-name">setUp</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">tests.HomePageTest</span>
               <div class="ignored-methods-div">
                 <span class="ignored-method-name">tearDown</span>
                 <br/>
@@ -829,18 +832,27 @@ return data;
             <div class="ignored-class-div">
               <span class="ignored-class-name">tests.LoginPageTest</span>
               <div class="ignored-methods-div">
-                <span class="ignored-method-name">setUp</span>
-                <br/>
                 <span class="ignored-method-name">tearDown</span>
+                <br/>
+                <span class="ignored-method-name">setUp</span>
                 <br/>
               </div> <!-- ignored-methods-div -->
             </div> <!-- ignored-class-div -->
             <div class="ignored-class-div">
-              <span class="ignored-class-name">tests.HomePageTest</span>
+              <span class="ignored-class-name">tests.CartPageTest</span>
               <div class="ignored-methods-div">
                 <span class="ignored-method-name">tearDown</span>
                 <br/>
                 <span class="ignored-method-name">setUp</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">tests.ProductListPageTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">setUp</span>
+                <br/>
+                <span class="ignored-method-name">tearDown</span>
                 <br/>
               </div> <!-- ignored-methods-div -->
             </div> <!-- ignored-class-div -->
@@ -861,164 +873,172 @@ return data;
             <div class="chronological-class">
               <div class="chronological-class-name">tests.HomePageTest</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
-                <img src="failed.png">
-                </img>
                 <span class="method-name">basic_setup</span>
-                <span class="method-start">8303 ms</span>
+                <span class="method-start">6469 ms</span>
               </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">verifyHomePageLogo</span>
+                <span class="method-start">9253 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifySearchFunctionality</span>
+                <span class="method-start">9671 ms</span>
+              </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">tests.LoginPageTest</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">basic_setup</span>
-                <span class="method-start">14022 ms</span>
+                <span class="method-start">12788 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">LoginPageVerification</span>
-                <span class="method-start">15878 ms</span>
+                <span class="method-start">14889 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">login(abc@yahho.com, thisisthepassword)</span>
-                <span class="method-start">16025 ms</span>
+                <span class="method-start">14978 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">login(wrongusername, Asdf@123)</span>
-                <span class="method-start">18807 ms</span>
+                <span class="method-start">17663 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">login(prabhatsingh27112001@gmail.com, Wrongpassword)</span>
-                <span class="method-start">19652 ms</span>
+                <span class="method-start">18173 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">login(prabhatsingh27112001@gmail.com, Asdf@123)</span>
-                <span class="method-start">22945 ms</span>
+                <span class="method-start">21249 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">tests.ProductListPageTest</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">setup</span>
-                <span class="method-start">26129 ms</span>
+                <span class="method-start">24323 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">verifyPriceFilterWorks</span>
-                <span class="method-start">31759 ms</span>
+                <span class="method-start">29734 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">verifyCategoryFilterWorks</span>
-                <span class="method-start">35215 ms</span>
+                <span class="method-start">33683 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">verifyMaterialFilterWorks</span>
-                <span class="method-start">38207 ms</span>
+                <span class="method-start">36666 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">verifySortBy</span>
-                <span class="method-start">41239 ms</span>
+                <span class="method-start">39597 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">verifyUserNavigatesToProductPage</span>
-                <span class="method-start">44262 ms</span>
+                <span class="method-start">42427 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">tests.ProductPageTest</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">setup</span>
-                <span class="method-start">47513 ms</span>
+                <span class="method-start">45929 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">verifyProductPage</span>
-                <span class="method-start">49617 ms</span>
+                <span class="method-start">45934 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">testPinCodeTest(123, Please enter pincode to continue)</span>
-                <span class="method-start">49998 ms</span>
+                <span class="method-start">46796 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">testPinCodeTest(, Please enter pincode to continue)</span>
-                <span class="method-start">50720 ms</span>
+                <span class="method-start">47046 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">testPinCodeTest(400 01, Please enter pincode to continue)</span>
-                <span class="method-start">51024 ms</span>
+                <span class="method-start">47301 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">testPinCodeTest(999999, Pincode is not serviceable)</span>
-                <span class="method-start">51590 ms</span>
+                <span class="method-start">47702 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">testPinCodeTest(190001, Pincode is not serviceable)</span>
-                <span class="method-start">52493 ms</span>
+                <span class="method-start">48586 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">testPinCodeTest(400001, FREE DELIVERY)</span>
-                <span class="method-start">53375 ms</span>
+                <span class="method-start">49433 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
-                <span class="method-name">wishList</span>
-                <span class="method-start">54208 ms</span>
+                <img src="failed.png">
+                </img>
+                <span class="method-name">verifyWishlistCnt</span>
+                <span class="method-start">50302 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">addToCart</span>
-                <span class="method-start">54346 ms</span>
+                <span class="method-start">50946 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">tests.CartPageTest</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">basic_setup</span>
-                <span class="method-start">56872 ms</span>
+                <span class="method-start">53873 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">verifyCartPage</span>
-                <span class="method-start">56932 ms</span>
+                <span class="method-start">53880 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">verifyProductCount</span>
-                <span class="method-start">57278 ms</span>
+                <span class="method-start">54126 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">PriceValidation</span>
-                <span class="method-start">57379 ms</span>
+                <span class="method-start">54206 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">clickCheckOut</span>
-                <span class="method-start">57518 ms</span>
+                <span class="method-start">54313 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">tests.CheckoutPageTest</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">setup</span>
-                <span class="method-start">62707 ms</span>
+                <span class="method-start">61631 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">testCheckoutFlow(gowtham.dev@gmail.com, India, Gowtham, Reddy, Anna Nagar West, Flat 204, Chennai, Tamil Nadu, 600040...)</span>
-                <span class="method-start">62849 ms</span>
+                <span class="method-start">61661 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">testCheckoutFlow(arjun.kumar01@gmail.com, India, Arjun, Kumar, MG Road, Flat 12B, Bengaluru, Karnataka, 560001,560034...)</span>
-                <span class="method-start">66303 ms</span>
+                <span class="method-start">64087 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">testCheckoutFlow(priya.sharma99@gmail.com, India, Priya, Sharma, Sector 21, Flat 302, Chandigarh, Punjab, 160022,1600...)</span>
-                <span class="method-start">69885 ms</span>
+                <span class="method-start">66936 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">testCheckoutFlow(rahul.verma88@gmail.com, India, Rahul, Verma, Andheri East, Apt 7A, Mumbai, Maharashtra, 400069,4000...)</span>
-                <span class="method-start">73100 ms</span>
+                <span class="method-start">69370 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">testCheckoutFlow(ananya.iyer77@gmail.com, India, Ananya, Iyer, T Nagar, Flat 5C, Chennai, Tamil Nadu, 600017,600033, ...)</span>
-                <span class="method-start">76068 ms</span>
+                <span class="method-start">71885 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">base.BaseTest</div> <!-- chronological-class-name -->
               <div class="configuration-suite after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">79425 ms</span>
+                <span class="method-start">74984 ms</span>
               </div> <!-- configuration-suite after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->

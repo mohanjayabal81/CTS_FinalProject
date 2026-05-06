@@ -13,15 +13,26 @@ public class ProductPage {
     private WebDriver driver;
     private int timeout;
 
-    private By addToCartButton = By.id("dataLayerClickAdd");
-    private By closeSideCartButton = By.xpath("//a[@onclick='mysideCartClose()']");
-    private By pincode=By.id("pincodeSearch");
-    private By errortxt = By.xpath("//div[@id='pincodeError']");
-    private final By WishList_btn = 
+    private final By addToCartButton =
+    		By.id("dataLayerClickAdd");
+    
+    private final By closeSideCartButton = 
+    		By.xpath("//a[@onclick='mysideCartClose()']");
+    
+    private final By pincode = 
+    		By.id("pincodeSearch");
+    
+    private final By errortxt = 
+    		By.xpath("//div[@id='pincodeError']");
+    
+    private final By wishlistBtn = 
  		   By.xpath("(//div[@class='iwishAddWrap']/a[@class='iWishAdd'])[2]");
     
-    private final By WishListcnt = 
+    private final By wishlistCnt = 
     		By.xpath("//span[contains(@class, 'iWishCount')]");
+    
+    private final By wishlistPageBtn = 
+    		By.xpath("//*[@class='new_other__links__header']/a[2]");
     
 
     public ProductPage(WebDriver driver) {
@@ -35,9 +46,7 @@ public class ProductPage {
     }
     
     public void addItemToCart() {
-    	
- 
-    	
+   
         WebElement btn =
                 WaitUtils.waitForClickable(driver, addToCartButton, timeout);
 
@@ -47,7 +56,6 @@ public class ProductPage {
 
     public void closeSideCart() {
 
-     
         WebElement closeBtn =
                 WaitUtils.waitForClickable(driver, closeSideCartButton, timeout);
 
@@ -57,6 +65,7 @@ public class ProductPage {
     
 
 	public void fillpincode(String pincodeValue) {
+		
 		WaitUtils.waitForVisibility(driver, pincode, timeout);
 	    WebElement ele = WaitUtils.waitForClickable(driver, pincode, timeout);
 	    ele.clear();
@@ -66,20 +75,24 @@ public class ProductPage {
 
     
 
-    public String getDeliveryMessage() {
+    public String getDeliveryMessage() {	
     String str =  WaitUtils.waitForVisibility(driver, errortxt, timeout).getText().trim();
-//    System.out.println(str);
     return str;
     }
     
     public void clickWishList() {
-    	WebElement element = WaitUtils.waitForClickable(driver, WishList_btn, timeout);
+    	WebElement element = WaitUtils.waitForClickable(driver, wishlistBtn, timeout);
     	JavascriptExecutor js = (JavascriptExecutor) driver;
     	js.executeScript("arguments[0].click();", element);
     }
     
     public String getWishlistCountText() {
-        return WaitUtils.waitForVisibility(driver, WishListcnt, timeout).getText().trim();
+        return WaitUtils.waitForVisibility(driver, wishlistCnt, timeout).getText().trim();
     }
+
+	public void WishlistPage() {
+		WaitUtils.waitForClickable(driver, wishlistPageBtn, timeout).click();
+		
+	}
 
 }

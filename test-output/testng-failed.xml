@@ -3,19 +3,20 @@
 <suite name="Failed suite [NilKamal Testing]">
   <listeners>
     <listener class-name="listeners.TestListener"/>
+    <listener class-name="listeners.ExtentReportManager"/>
   </listeners>
   <test thread-count="5" name="Test(failed)">
     <parameter name="browser" value="chrome"/>
     <classes>
-      <class name="tests.HomePageTest">
+      <class name="tests.ProductPageTest">
         <methods>
           <include name="setUp"/>
           <include name="tearDown"/>
-          <include name="basic_setup"/>
-          <include name="verifySearchFunctionality"/>
-          <include name="verifyHomePageLogo"/>
+          <include name="verifyWishlistCnt"/>
+          <include name="setup"/>
+          <include name="verifyWishlistPage"/>
         </methods>
-      </class> <!-- tests.HomePageTest -->
+      </class> <!-- tests.ProductPageTest -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [NilKamal Testing] -->
