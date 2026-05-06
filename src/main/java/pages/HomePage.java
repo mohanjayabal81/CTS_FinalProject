@@ -26,6 +26,7 @@ public class HomePage {
 	private final By loginIcon = By.linkText("Login / Register");
 
 	public boolean verifyHomePage() {
+		WaitUtils.waitForPageReady(driver, timeout);
 		String currTitle = driver.getTitle();
 		String expectedTitle = ConfigReader.getHomePageTitle("site.homePage.title");
 

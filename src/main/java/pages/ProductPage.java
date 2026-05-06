@@ -42,9 +42,11 @@ public class ProductPage {
         this.driver = driver;
         this.timeout = Integer.parseInt(ConfigReader.getTimeout("timeout"));
     }
+    
+    
 
     public String checkProductItem(){
-
+    	WaitUtils.waitForPageReady(driver, timeout);
         String txt=WaitUtils.waitForVisibility(driver, addToCartButton, timeout).getText();
         return txt;
     }

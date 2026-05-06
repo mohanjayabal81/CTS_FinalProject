@@ -1,14 +1,8 @@
 package pages;
 
-
-import org.openqa.selenium.By;
-import org.openqa.selenium.Keys;
-import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.WebElement;
-import org.openqa.selenium.support.PageFactory;
-
+import org.openqa.selenium.*;
+import org.openqa.selenium.support.*;
 import utils.WaitUtils;
-
 
 public class CheckoutPage {
 
@@ -19,58 +13,38 @@ public class CheckoutPage {
         this.driver = driver;
         PageFactory.initElements(driver, this);
     }
-    
-    
 
 
-    private final By emailField = By.id("email");
-    private final By pincodeField = By.name("postalCode");
-    private final By phoneField = By.xpath("//input[@name='phone']");
-//    private By appliedPromo = By.id("reduction-tags");
+    private By emailField = By.id("email");
+    private By pincodeField = By.name("postalCode");
+    private By phoneField = By.xpath("//input[@name='phone']");
 
-//    @FindBy(name = "countryCode")
-//    private WebElement countryDropdown;
-    
-    private final By countryDropdown = By.name("countryCode");
+    @FindBy(name = "countryCode")
+    private WebElement countryDropdown;
 
-//    @FindBy(name = "firstName")
-//    private WebElement firstNameInput;
-    private final By firstNameInput = By.name("countryCode");
+    @FindBy(name = "firstName")
+    private WebElement firstNameInput;
 
-//    @FindBy(name = "lastName")
-//    private WebElement lastNameInput;
-    
-    private final By lastNameInput = By.name("countryCode");
+    @FindBy(name = "lastName")
+    private WebElement lastNameInput;
 
-//    @FindBy(name = "address1")
-//    private WebElement addressInput;
-    
-    private final By addressInput = By.name("countryCode");
+    @FindBy(name = "address1")
+    private WebElement addressInput;
 
-//    @FindBy(name = "address2")
-//    private WebElement apartmentInput;
-    
-    private final By apartmentInput = By.name("countryCode");
+    @FindBy(name = "address2")
+    private WebElement apartmentInput;
 
-//    @FindBy(name = "city")
-//    private WebElement cityInput;
-    
-    private final By cityInput = By.name("countryCode");
+    @FindBy(name = "city")
+    private WebElement cityInput;
 
-//    @FindBy(name = "zone")
-//    private WebElement stateDropdown;
-    
-    private final By stateDropdown = By.name("countryCode");
+    @FindBy(name = "zone")
+    private WebElement stateDropdown;
 
-//    @FindBy(name = "reductions")
-//    private WebElement reductions;
-    
-    private final By reductions = By.name("countryCode");
+    @FindBy(name = "reductions")
+    private WebElement reductions;
 
-//    @FindBy(id = "save_shipping_information")
-//    private WebElement saveButton;
-    
-    private final By saveButton = By.name("countryCode");
+    @FindBy(id = "save_shipping_information")
+    private WebElement saveButton;
 
 
     public void handleEmailIfNotLoggedIn(String email) {
@@ -89,25 +63,24 @@ public class CheckoutPage {
     }
 
 
-
     public void selectCountry(String country) {
-        WaitUtils.waitForVisibility(driver, countryDropdown, TIMEOUT).sendKeys(country);
+        WaitUtils.waitForElement(driver, countryDropdown, TIMEOUT).sendKeys(country);
     }
 
     public void enterFirstName(String name) {
-        WebElement el = WaitUtils.waitForVisibility(driver, firstNameInput, TIMEOUT);
+        WebElement el = WaitUtils.waitForElement(driver, firstNameInput, TIMEOUT);
         el.sendKeys(Keys.CONTROL + "a", Keys.DELETE);
         el.sendKeys(name);
     }
 
     public void enterLastName(String name) {
-        WebElement el = WaitUtils.waitForVisibility(driver, lastNameInput, TIMEOUT);
+        WebElement el = WaitUtils.waitForElement(driver, lastNameInput, TIMEOUT);
         el.sendKeys(Keys.CONTROL + "a", Keys.DELETE);
         el.sendKeys(name);
     }
 
     public void enterAddress(String address) {
-        WebElement el = WaitUtils.waitForVisibility(driver, addressInput, TIMEOUT);
+        WebElement el = WaitUtils.waitForElement(driver, addressInput, TIMEOUT);
         el.sendKeys(Keys.CONTROL + "a", Keys.DELETE);
         el.sendKeys(address);
         el.sendKeys(Keys.TAB);
@@ -115,28 +88,28 @@ public class CheckoutPage {
 
     public void enterApartment(String apartment) {
         if (apartment != null && !apartment.isEmpty()) {
-            WebElement el = WaitUtils.waitForVisibility(driver, apartmentInput, TIMEOUT);
+            WebElement el = WaitUtils.waitForElement(driver, apartmentInput, TIMEOUT);
             el.sendKeys(Keys.CONTROL + "a", Keys.DELETE);
             el.sendKeys(apartment);
         }
     }
 
     public void enterCity(String city) {
-        WebElement el = WaitUtils.waitForVisibility(driver, cityInput, TIMEOUT);
+        WebElement el = WaitUtils.waitForElement(driver, cityInput, TIMEOUT);
         el.sendKeys(Keys.CONTROL + "a", Keys.DELETE);
         el.sendKeys(city);
         el.sendKeys(Keys.TAB);
     }
 
     public void selectState(String state) {
-        WaitUtils.waitForVisibility(driver, stateDropdown, TIMEOUT).sendKeys(state);
+        WaitUtils.waitForElement(driver, stateDropdown, TIMEOUT).sendKeys(state);
     }
 
     // ========= PROMO =========
 
     public boolean applyPromoCode(String code) {
 
-        WebElement el = WaitUtils.waitForVisibility(driver, reductions, TIMEOUT);
+        WebElement el = WaitUtils.waitForElement(driver, reductions, TIMEOUT);
 
         el.sendKeys(Keys.CONTROL + "a", Keys.DELETE);
         el.sendKeys(code);
@@ -224,7 +197,7 @@ public class CheckoutPage {
     }
 
     public void clickSave() {
-        WaitUtils.waitForClickable(driver, saveButton, TIMEOUT).click();
+        WaitUtils.waitForClickableElement(driver, saveButton, TIMEOUT).click();
         System.out.println("Shipping info saved");
     }
 }

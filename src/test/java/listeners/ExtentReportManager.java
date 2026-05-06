@@ -48,14 +48,14 @@ public class ExtentReportManager implements ITestListener {
 		test = extent.createTest(result.getName());
 		test.log(Status.FAIL, "Test FAILED: " + result.getName());
 		test.log(Status.FAIL, result.getThrowable());
-
+		
+		
 		Throwable throwable = result.getThrowable();
 
 		if (throwable != null) {
-			test.fail("Reason: " + throwable.getMessage());
-		}
+		        test.fail("Failure Reason: " + throwable.getMessage());
+		 }
 
-		// ✅ Get driver from BaseTest
 		Object testClass = result.getInstance();
 		WebDriver driver = ((BaseTest) testClass).getDriver();
 
