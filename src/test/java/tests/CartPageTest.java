@@ -3,7 +3,6 @@ package tests;
 import base.BaseTest;
 
 import pages.CartPage;
-
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
@@ -32,10 +31,9 @@ public class CartPageTest extends BaseTest {
     }
     
     @Test(priority=11)
-    public void clickCheckOut() throws InterruptedException {
+    public void clickCheckOut() {
     	cartPage.proceedToCheckout();
     }
-    
     
 }
 

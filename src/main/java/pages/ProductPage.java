@@ -30,6 +30,7 @@ public class ProductPage {
 //        return pin;
 //    }
 
+    
     public void addItemToCart() {
         WaitUtils.waitForClickable(driver, addToCartButton, timeout).click();
     }

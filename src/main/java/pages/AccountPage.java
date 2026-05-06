@@ -1,5 +1,6 @@
 package pages;
 
+import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
@@ -13,11 +14,11 @@ public class AccountPage {
 		PageFactory.initElements(driver, this);
 	}
 
-	@FindBy(className = "log_out_opt")
-	private WebElement logoutBtn;
+//	@FindBy(className = "log_out_opt")
+	private By logoutBtn=By.className("log_out_opt");
 
-	@FindBy(className = "new_logo")
-	private WebElement homePageLogo;
+//	@FindBy(className = "new_logo")
+	private By homePageLogo=By.className("new_logo");
 
 	
 	public boolean verifyAccountPage() {
@@ -26,10 +27,10 @@ public class AccountPage {
 		return urlMatch;
 	}
 	public void clickLogoutBtn() {
-		logoutBtn.click();
+		driver.findElement(logoutBtn).click();
 	}
 
 	public void goToHomePage() {
-		homePageLogo.click();
+		driver.findElement(homePageLogo).click();
 	}
 }

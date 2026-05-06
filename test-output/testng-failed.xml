@@ -5,34 +5,27 @@
     <listener class-name="listeners.TestListener"/>
   </listeners>
   <test thread-count="5" name="Test(failed)">
-    <parameter name="browser" value="firefox"/>
+    <parameter name="browser" value="chrome"/>
     <classes>
-      <class name="tests.HomePageTest">
-        <methods>
-          <include name="setUp"/>
-<<<<<<< HEAD
-          <include name="basic_setup"/>
-          <include name="tearDown"/>
-          <include name="testFillShippingInformation"/>
-          <include name="testApplyDiscountCode"/>
-        </methods>
-      </class> <!-- tests.CheckoutPageTest -->
-=======
-          <include name="tearDown"/>
-          <include name="basic_setup"/>
-          <include name="verifySearchFunctionality"/>
-          <include name="verifyHomePageLogo"/>
-        </methods>
-      </class> <!-- tests.HomePageTest -->
-      <class name="tests.ProductListPageTest">
+      <class name="tests.ProductPageTest">
         <methods>
           <include name="setUp"/>
           <include name="tearDown"/>
-          <include name="setup"/>
-          <include name="verifyCategoryFilterWorks"/>
+          <include name="basic_setup"/>
+          <include name="verifyAddToCart"/>
+          <include name="verifyProductPage"/>
         </methods>
-      </class> <!-- tests.ProductListPageTest -->
->>>>>>> 7f432014f63827d6aeb8ef92f230a8d408726435
+      </class> <!-- tests.ProductPageTest -->
+      <class name="tests.CartPageTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="clickCheckOut"/>
+          <include name="tearDown"/>
+          <include name="verifyProductCount"/>
+          <include name="verifyCartPage"/>
+          <include name="PriceValidation"/>
+        </methods>
+      </class> <!-- tests.CartPageTest -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [NilKamal Testing] -->

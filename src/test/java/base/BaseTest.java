@@ -8,11 +8,6 @@ import org.testng.annotations.BeforeSuite;
 
 import config.ConfigReader;
 
-
-//@Listeners(listeners.TestListerner.class)
-
-//@Listeners(listeners.TestListener.class)
-
 public class BaseTest extends BasePage {
     
 
@@ -36,7 +31,6 @@ public class BaseTest extends BasePage {
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(timeout));
         driver.manage().timeouts().pageLoadTimeout(Duration.ofSeconds(timeout));
         driver.manage().window().maximize();
-//        driver.get("https://www.nilkamalfurniture.com/");
         
 
     }
@@ -49,8 +43,9 @@ public class BaseTest extends BasePage {
 
     @AfterSuite
     public void tearDown() {
+    	System.out.println("Quitting the browser");
         if (driver != null) {
-            driver.quit();
+            driver.quit(); 
         }
     }
     

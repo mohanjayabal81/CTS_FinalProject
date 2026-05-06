@@ -23,6 +23,8 @@ public class CheckoutPage {
         this.wait.pollingEvery(Duration.ofMillis(300));
         PageFactory.initElements(driver, this);
     }
+    
+    
 
 
     private By emailField = By.id("email");

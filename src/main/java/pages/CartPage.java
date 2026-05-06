@@ -83,9 +83,8 @@ public class CartPage {
         return Double.parseDouble(price);
     }
     
-    public void proceedToCheckout() throws InterruptedException {
+    public void proceedToCheckout() {
         WaitUtils.waitForClickable(driver, checkoutButton, timeout).click();
-        Thread.sleep(5000);
     }
 }
 
