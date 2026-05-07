@@ -36,9 +36,13 @@ public class TestListener implements ITestListener {
     @Override
     public void onTestSuccess(ITestResult result) {
     	String email = (String)result.getAttribute("email");
+    	String pincode = (String)result.getAttribute("pincode");
         if(email != null ) {
         	System.out.println("test pass:- " + result.getName()+ " with email " + email);
         	write(result.getName()+ "with email " + email , "PASS");
+        }else if(pincode != null) {
+        	System.out.println("test pass:- " + result.getName()+ " with pincode " + pincode);
+        	write(result.getName()+ "with pincode " + pincode , "PASS");
         }
         else {
         	System.out.println("test pass:- " + result.getName());
@@ -58,7 +62,21 @@ public class TestListener implements ITestListener {
     	Object testClass = result.getInstance();
         WebDriver driver = ((BaseTest) testClass).getDriver();
 
-
+	        String email = (String)result.getAttribute("email");
+	        String pincode = (String)result.getAttribute("pincode");
+	        if(email != null ) {
+	        	System.out.println("test fail:- " + result.getName()+ " with email " + email);
+	        	write(result.getName()+ "with email " + email , "FAIL");
+	        }else if(pincode != null) {
+	        	System.out.println("test fail:- " + result.getName()+ " with pincode " + pincode);
+	        	write(result.getName()+ "with pincode " + pincode , "FAIL");
+	        }
+	        else {
+	        	System.out.println("test fail:- " + result.getName());
+	        	write(result.getName() , "FAIL");
+	        }
+	        
+	       
             if (driver != null) {
                 ScreenshotUtils.takeScreenshot(driver, result.getName());
                 System.out.println("Screenshot captured for failed test");
@@ -66,15 +84,7 @@ public class TestListener implements ITestListener {
                 System.out.println("Driver is null. Screenshot not captured.");
                 return;
             }
-            String email = (String)result.getAttribute("email");
-            if(email != null ) {
-            	System.out.println("test fail:- " + result.getName()+ " with email " + email);
-            	write(result.getName()+ "with email " + email , "FAIL");
-            }
-            else {
-            	System.out.println("test fail:- " + result.getName());
-            	write(result.getName() , "FAIL");
-            }
+           
 //        write(result.getName(), "FAIL");
     }
     

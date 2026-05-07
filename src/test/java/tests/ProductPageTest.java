@@ -2,6 +2,7 @@ package tests;
 
 import java.io.IOException;
 import org.testng.Assert;
+import org.testng.Reporter;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.DataProvider;
 import org.testng.annotations.Test;
@@ -41,11 +42,11 @@ import utils.ExcelUtility;
 	}
 	
 	@Test(priority=1,dataProvider = "pincodeData")
-	public void testPinCodeTest(String pincode, String expectedMessage) {
+	public void pinCodeTest(String pincode, String expectedMessage) {
 	
 	    pdp.fillpincode(pincode);
 	    String actualMessage = pdp.getDeliveryMessage();
-	
+	    Reporter.getCurrentTestResult().setAttribute("pincode", pincode);
 	    Assert.assertTrue(actualMessage.contains(expectedMessage),
 	            "Pincode validation failed for: " + pincode);
 	}

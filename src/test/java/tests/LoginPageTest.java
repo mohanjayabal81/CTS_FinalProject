@@ -16,15 +16,13 @@ import pages.HomePage;
 import pages.LoginPage;
 import utils.ExcelUtility;
 
-
-@Test(groups="login")
+@Test(groups = "login")
 public class LoginPageTest extends BaseTest {
 
 	private LoginPage lp;
 	private ExcelUtility excelRead;
 	private HomePage homePage;
 	private AccountPage actPage;
-	
 
 	@BeforeClass
 	public void basic_setup() throws IOException {
@@ -42,7 +40,6 @@ public class LoginPageTest extends BaseTest {
 	public String[][] getLoginData() throws IOException {
 		String[][] data = excelRead.getData();
 		return data;
-
 
 	}
 
@@ -65,14 +62,14 @@ public class LoginPageTest extends BaseTest {
 
 		actPage.goToHomePage();
 		String title = ConfigReader.getHomePageTitle();
-		Assert.assertTrue(driver.getTitle().contains(title),"clicklogo is failed");
+		Assert.assertTrue(driver.getTitle().contains(title), "clicklogo is failed");
 
 	}
-	
+
 	@Test(priority = 0)
-    public void verifyLoginNavigation() {
-        homePage.clickLoginIcon();
-        
-    }
+	public void verifyLoginNavigation() {
+		homePage.clickLoginIcon();
+
+	}
 
 }
