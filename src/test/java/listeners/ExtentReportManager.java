@@ -33,7 +33,11 @@ public class ExtentReportManager implements ITestListener {
 
 		extent.setSystemInfo("Computer Name", "localhost");
 		extent.setSystemInfo("Environment", "QA");
+		extent.setSystemInfo("Tester Name", "Aamir Hasan");
 		extent.setSystemInfo("Tester Name", "Prabhat Kumar");
+		extent.setSystemInfo("Tester Name", "Ashish Raj");
+		extent.setSystemInfo("Tester Name", "Rishab Kumar");
+		extent.setSystemInfo("Tester Name", "Gowtham Kumar Reddy");
 		extent.setSystemInfo("OS", "Windows10");
 		extent.setSystemInfo("Browser", "Chrome");
 	}

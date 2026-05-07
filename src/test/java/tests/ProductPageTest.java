@@ -10,6 +10,8 @@ import base.BaseTest;
 import config.ConfigReader;
 import pages.ProductPage;
 import utils.ExcelUtility;
+
+	@Test(groups="pincode")
 	public class ProductPageTest extends BaseTest {
 		private ProductPage pdp;
 		
@@ -25,10 +27,6 @@ import utils.ExcelUtility;
 			}
 			pdp = new ProductPage(driver);
 		}
-
-
-	
-		
 		
 	@Test(priority=0)
 	public void verifyProductPage(){

@@ -22,7 +22,7 @@ public class ScenarioTest extends BaseTest {
 	
 	@BeforeClass()
 	public void basic_setup() {
-		String url = ConfigReader.getBaseURL("site.homePage.url");
+		String url = ConfigReader.getBaseURL();
 		driver.get(url);
 		homePage = new HomePage(driver);
 		loginPage = new LoginPage(driver);
