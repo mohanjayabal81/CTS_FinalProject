@@ -12,6 +12,7 @@ import config.ConfigReader;
 import pages.ProductPage;
 import utils.ExcelUtility;
 
+	@Test(groups="pincode")
 	public class ProductPageTest extends BaseTest {
 		private ProductPage pdp;
 		
