@@ -40,7 +40,6 @@ public class CheckoutPageTest extends BaseTest {
        checkoutPage = new CheckoutPage(driver);
     }
 
-
     @DataProvider(name = "checkoutData")
     public String[][] getData() throws IOException {
         return new ExcelUtility("checkoutData").getData();

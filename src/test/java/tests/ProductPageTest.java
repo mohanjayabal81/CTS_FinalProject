@@ -8,7 +8,6 @@ import org.testng.annotations.DataProvider;
 import org.testng.annotations.Test;
 
 import base.BaseTest;
-import config.ConfigReader;
 import pages.ProductPage;
 import utils.ExcelUtility;
 
@@ -52,7 +51,6 @@ public void testPinCodeTest(String pincode, String expectedMessage) {
 
     pdp.fillpincode(pincode);
     String actualMessage = pdp.getDeliveryMessage();
-
     Assert.assertTrue(actualMessage.contains(expectedMessage),
             "Pincode validation failed for: " + pincode);
 }
@@ -60,8 +58,7 @@ public void testPinCodeTest(String pincode, String expectedMessage) {
 @Test(priority=8)
     public void verifyAddToCart(){
     	pdp.addItemToCart();
-    	
     	pdp.closeSideCart();
     }
-	
+
 }
