@@ -5,22 +5,61 @@
 		<listener class-name="listeners.TestListener" />
 		<listener class-name="listeners.ExtentReportManager" />
 	</listeners>
+	
+	
+	
+	
+
 	<test thread-count="5" name="Test">
 
 		<parameter name="browser" value="chrome" />
+		
+		
+		<groups>
+            <run>
+                <include name="search"/>
+                <include name="filter"/>
+            </run>
+        </groups>
+
 
 		<classes>
 
 			<class name="tests.HomePageTest"/>
-
-			<class name = "tests.LoginPageTest"/>
 			<class name="tests.ProductListPageTest"/>
-			<class name="tests.ProductPageTest"/>
-			<class name="tests.CartPageTest"/> 
-			<class name="tests.CheckoutPageTest"/>
-
 
 		</classes>
-	</test> <!-- Test -->
+	</test>
+	
+	<test name="Login Test">
+		<groups>
+            <run>
+                <include name="login"/>
+                
+            </run>
+        </groups>
+	
+        <classes>
+        	
+        	<class name = "tests.LoginPageTest"/>
+        </classes>
+    </test>
+    
+    	<test name="checkout Test">
+		<groups>
+            <run>
+                <include name="search"/>
+                <include name="clickon"/>
+                <include name="pincode"/>
+            </run>
+        </groups>
+	
+        <classes>
+        	
+        	<class name="tests.HomePageTest"/>
+			<class name="tests.ProductListPageTest"/>
+			<class name="tests.ProductPageTest"/>
+        </classes>
+    </test>
 </suite> <!--
 Suite -->

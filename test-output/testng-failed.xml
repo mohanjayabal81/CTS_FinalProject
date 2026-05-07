@@ -5,17 +5,8 @@
     <listener class-name="listeners.TestListener"/>
     <listener class-name="listeners.ExtentReportManager"/>
   </listeners>
-  <test thread-count="5" name="Test(failed)">
-    <parameter name="browser" value="chrome"/>
+  <test thread-count="5" name="End-to-End Test(failed)">
     <classes>
-      <class name="tests.ProductListPageTest">
-        <methods>
-          <include name="setUp"/>
-          <include name="tearDown"/>
-          <include name="setup"/>
-          <include name="verifyPriceFilterWorks"/>
-        </methods>
-      </class> <!-- tests.ProductListPageTest -->
       <class name="tests.ProductPageTest">
         <methods>
           <include name="setUp"/>
@@ -25,6 +16,22 @@
           <include name="verifyWishlistPage"/>
         </methods>
       </class> <!-- tests.ProductPageTest -->
+      <class name="tests.ProductListPageTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+          <include name="verifyPriceFilterWorks"/>
+        </methods>
+      </class> <!-- tests.ProductListPageTest -->
+      <class name="tests.HomePageTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="basic_setup"/>
+          <include name="verifySearchFunctionality"/>
+        </methods>
+      </class> <!-- tests.HomePageTest -->
     </classes>
-  </test> <!-- Test(failed) -->
+  </test> <!-- End-to-End Test(failed) -->
 </suite> <!-- Failed suite [NilKamal Testing] -->

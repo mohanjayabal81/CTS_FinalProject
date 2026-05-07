@@ -23,7 +23,7 @@ public class HomePage {
 
 	private final By searchButton = By.xpath("//input[@class='submit-main-search']");
 
-	private final By loginIcon = By.linkText("Login / Register");
+	private final By loginIcon = By.xpath("//ul[@class='menu right']/li/a");
 
 	public boolean verifyHomePage() {
 		WaitUtils.waitForPageReady(driver, timeout);

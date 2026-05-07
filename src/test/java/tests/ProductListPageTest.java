@@ -2,17 +2,15 @@ package tests;
 
 
 import org.testng.Assert;
-
 import org.testng.annotations.BeforeClass;
-
 import org.testng.annotations.Test;
-
 
 import base.BaseTest;
 import config.ConfigReader;
 import pages.HomePage;
 import pages.ProductListPage;
 
+@Test(groups="filter",dependsOnMethods= {"verifySearchFunctionality"})
 public class ProductListPageTest extends BaseTest {
 
     private HomePage homePage;
@@ -20,11 +18,13 @@ public class ProductListPageTest extends BaseTest {
 
     @BeforeClass
     public void setup() {
+    	
+    	Assert.assertNotNull(driver, "Driver is NULL in ProductListPageTest!");
 
         String currentUrl = driver.getCurrentUrl();
 
         if (!currentUrl.contains("/search")) {
-            String baseUrl = ConfigReader.getBaseURL("");
+            String baseUrl = ConfigReader.getBaseURL();
             driver.get(baseUrl);
 
             homePage = new HomePage(driver);
@@ -123,7 +123,7 @@ public class ProductListPageTest extends BaseTest {
     
 
 
-		@Test(priority = 5)
+		@Test(priority = 5,groups="clickon")
 		public void navigatesToProductPage() {
 		
 		    

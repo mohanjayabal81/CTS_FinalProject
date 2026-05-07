@@ -3,8 +3,8 @@ package base;
 import java.time.Duration;
 
 import org.openqa.selenium.WebDriver;
-import org.testng.annotations.AfterSuite;
-import org.testng.annotations.BeforeSuite;
+import org.testng.annotations.AfterTest;
+import org.testng.annotations.BeforeTest;
 
 import config.ConfigReader;
 
@@ -15,16 +15,17 @@ public class BaseTest extends BasePage {
 
 
 //    @Parameters({"browser"})
-    @BeforeSuite
+    @BeforeTest(alwaysRun = true)
     public void setUp() {
         
         // Use static ConfigReader if XML parameter is missing
 //        if (browserName == null || browserName.isEmpty()) {
 //            browserName = ConfigReader.getBrowserName("browser");
 //        }
-        String browserName = ConfigReader.getBrowserName("browser");
+        String browserName = "Chrome";
+//        		ConfigReader.getBrowserName("browser");
         // Initialize driver via BasePage logic
-        BaseTest.driver = setupDriver(browserName); 
+        driver = setupDriver(browserName); 
         
         int timeout = Integer.parseInt(ConfigReader.getTimeout("timeout"));
         driver.manage().deleteAllCookies();
@@ -41,7 +42,7 @@ public class BaseTest extends BasePage {
 
 
 
-    @AfterSuite
+    @AfterTest(alwaysRun = true)
     public void tearDown() {
     	System.out.println("Quitting the browser");
         if (driver != null) {
