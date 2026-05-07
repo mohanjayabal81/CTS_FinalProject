@@ -4,6 +4,7 @@ import java.io.IOException;
 
 import org.openqa.selenium.By;
 import org.testng.Assert;
+import org.testng.Reporter;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.DataProvider;
 import org.testng.annotations.Test;
@@ -55,15 +56,17 @@ public class LoginPageTest extends BaseTest {
 	@Test(priority = 2, dataProvider = "loginData")
 	public void login(String email, String password) {
 		lp.loginWithData(email, password);
+		Reporter.getCurrentTestResult().setAttribute("email", email);
 		Assert.assertTrue(driver.getCurrentUrl().contains("account"));
-
 	}
 
 	@Test(priority = 3)
 	public void clickLogo() {
+
 		actPage.goToHomePage();
 		String title = ConfigReader.getHomePageTitle();
 		Assert.assertTrue(driver.getTitle().contains(title),"clicklogo is failed");
+
 	}
 	
 	@Test(priority = 0)

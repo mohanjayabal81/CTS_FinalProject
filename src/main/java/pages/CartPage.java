@@ -95,6 +95,7 @@ public class CartPage {
         return Double.parseDouble(price);
     }
     
+
     public void proceedToCheckout() {
         WaitUtils.waitForClickable(driver, checkoutButton, timeout).click();
     }

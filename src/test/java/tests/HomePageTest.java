@@ -34,7 +34,7 @@ public class HomePageTest extends BaseTest {
 	    public void verifySearchFunctionality() {
 	    
 	        String searchItem = ConfigReader.getSearchData();
-//	        System.out.println(searchItem);
+
 	        homePage.searchForProduct(searchItem);
 	        Assert.assertTrue(driver.getTitle().contains(searchItem),"Search result page title does not contain the search term.");
 

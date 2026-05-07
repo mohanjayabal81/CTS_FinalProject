@@ -5,14 +5,13 @@
 		<listener class-name="listeners.TestListener" />
 		<listener class-name="listeners.ExtentReportManager" />
 	</listeners>
-	
-	
-	
-	
+
 
 	<test thread-count="5" name="Filter Test">
 
+
 		<parameter name="browser" value="chrome" />
+
 		
 		
 		<groups>
@@ -26,10 +25,12 @@
 		<classes>
 
 			<class name="tests.HomePageTest"/>
+
 			<class name="tests.ProductListPageTest"/>
 
 		</classes>
-	</test>
+
+	</test>-->
 	
 	<test name="Login Test">
 		<groups>
@@ -61,5 +62,5 @@
 			<class name="tests.ProductPageTest"/>
         </classes>
     </test>
-</suite> <!--
-Suite -->
+</suite>
+

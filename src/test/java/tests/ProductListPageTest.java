@@ -9,7 +9,8 @@ import config.ConfigReader;
 import pages.HomePage;
 import pages.ProductListPage;
 
-@Test(groups = "filter")
+
+@Test(groups="filter")
 public class ProductListPageTest extends BaseTest {
 
 	private HomePage homePage;
@@ -22,6 +23,7 @@ public class ProductListPageTest extends BaseTest {
 //
 		String currentUrl = driver.getCurrentUrl();
 
+
 		if (!currentUrl.contains(ConfigReader.getBaseURL())) {
 			String baseUrl = ConfigReader.getBaseURL();
 			driver.get(baseUrl);
@@ -32,6 +34,7 @@ public class ProductListPageTest extends BaseTest {
 		homePage.searchForProduct("bookshelves");
 		productListPage = new ProductListPage(driver);
 	}
+
 
 	// ---------------- TEST CASE 1 ----------------
 	// Price Filter Smoke Test
