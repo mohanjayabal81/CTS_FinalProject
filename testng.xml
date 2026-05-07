@@ -12,13 +12,7 @@
 
 	<test thread-count="5" name="Test">
 		<parameter name="browser" value="chrome" />
-<<<<<<< HEAD
-		<classes>
 
-
-			<class name="tests.HomePageTest"/>
-			<class name="tests.LoginPageTest"/>
-=======
 		
 		
 		<groups>
@@ -32,15 +26,12 @@
 		<classes>
 
 			<class name="tests.HomePageTest"/>
->>>>>>> fb50ad6dda16104b2c4b6be21be2221d97d47218
+
 			<class name="tests.ProductListPageTest"/>
 
 		</classes>
-<<<<<<< HEAD
-	</test> <!-- Test -->
-</suite> <!--Suite -->
-=======
-	</test>
+
+	</test>-->
 	
 	<test name="Login Test">
 		<groups>
@@ -72,6 +63,5 @@
 			<class name="tests.ProductPageTest"/>
         </classes>
     </test>
-</suite> <!--
-Suite -->
->>>>>>> fb50ad6dda16104b2c4b6be21be2221d97d47218
+</suite>
+

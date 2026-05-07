@@ -10,7 +10,7 @@ import config.ConfigReader;
 import pages.HomePage;
 import pages.ProductListPage;
 
-@Test(groups="filter",dependsOnMethods= {"verifySearchFunctionality"})
+@Test(groups="filter")
 public class ProductListPageTest extends BaseTest {
 
     private HomePage homePage;
@@ -23,14 +23,16 @@ public class ProductListPageTest extends BaseTest {
 
         String currentUrl = driver.getCurrentUrl();
 
-        if (!currentUrl.contains("/search")) {
+        if (!currentUrl.contains("https://www.nilkamalfurniture.com/search")) {
             String baseUrl = ConfigReader.getBaseURL();
             driver.get(baseUrl);
 
             homePage = new HomePage(driver);
             homePage.searchForProduct("bookshelves");
         }
-
+//        else if(!currentUrl.equals("https://www.nilkamalfurniture.com/")) {
+//        	driver.
+//        }
         productListPage = new ProductListPage(driver);
     }
 

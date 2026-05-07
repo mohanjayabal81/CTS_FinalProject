@@ -5,9 +5,11 @@ import java.time.Duration;
 import org.openqa.selenium.WebDriver;
 import org.testng.annotations.AfterTest;
 import org.testng.annotations.BeforeTest;
+import org.testng.annotations.Listeners;
 
 import config.ConfigReader;
 
+@Listeners(listeners.TestListener.class)
 public class BaseTest extends BasePage {
     
 
