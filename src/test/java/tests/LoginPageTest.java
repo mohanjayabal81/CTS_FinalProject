@@ -7,8 +7,10 @@ import org.testng.Assert;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.DataProvider;
 import org.testng.annotations.Test;
+
 import base.BaseTest;
 import config.ConfigReader;
+import pages.AccountPage;
 import pages.HomePage;
 import pages.LoginPage;
 import utils.ExcelUtility;
@@ -20,6 +22,7 @@ public class LoginPageTest extends BaseTest {
 	private LoginPage lp;
 	private ExcelUtility excelRead;
 	private HomePage homePage;
+	private AccountPage actPage;
 	
 
 	@BeforeClass
@@ -30,16 +33,15 @@ public class LoginPageTest extends BaseTest {
 		if (!currUrl.contains("login")) {
 			homePage = new HomePage(driver);
 			driver.get(ConfigReader.getBaseURL());
-//			String url = ConfigReader.getLoginPageURL("site.loginPage.url");
-//			driver.get(url);
 		}
+		actPage = new AccountPage(driver);
 	}
 
 	@DataProvider(name = "loginData")
 	public String[][] getLoginData() throws IOException {
 		String[][] data = excelRead.getData();
 		return data;
-//		return new String[][] { { "prabhatsingh27112001@gmail.com" , "Asdf@123" }};
+
 
 	}
 
@@ -57,10 +59,12 @@ public class LoginPageTest extends BaseTest {
 
 	}
 
-//	@Test(priority = 3)
-//	public void clickLogo() {
-//		driver.findElement(By.xpath("//div[@class='new_logo']")).click();
-//	}
+	@Test(priority = 3)
+	public void clickLogo() {
+		actPage.goToHomePage();
+		String title = ConfigReader.getHomePageTitle();
+		Assert.assertTrue(driver.getTitle().contains(title),"clicklogo is failed");
+	}
 	
 	@Test(priority = 0)
     public void verifyLoginNavigation() {

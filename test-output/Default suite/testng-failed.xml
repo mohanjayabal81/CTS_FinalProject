@@ -9,9 +9,11 @@
           <include name="tearDown"/>
           <include name="setup"/>
           <include name="verifySortBy"/>
+          <include name="verifyProductList"/>
+          <include name="navigatesToProductPage"/>
           <include name="verifyMaterialFilterWorks"/>
-          <include name="verifyCategoryFilterWorks"/>
           <include name="verifyPriceFilterWorks"/>
+          <include name="verifyCategoryFilterWorks"/>
         </methods>
       </class> <!-- tests.ProductListPageTest -->
     </classes>

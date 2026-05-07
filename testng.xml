@@ -10,7 +10,7 @@
 	
 	
 
-	<test thread-count="5" name="Test">
+	<test thread-count="5" name="Filter Test">
 
 		<parameter name="browser" value="chrome" />
 		

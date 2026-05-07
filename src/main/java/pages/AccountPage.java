@@ -4,21 +4,25 @@ import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.support.PageFactory;
 
+import config.ConfigReader;
+import utils.WaitUtils;
+
 public class AccountPage {
 	private WebDriver driver;
+	private int timeout;
+	
 
 	public AccountPage(WebDriver driver) {
 		this.driver = driver;
-		PageFactory.initElements(driver, this);
+		this.timeout = Integer.parseInt(ConfigReader.getTimeout("timeout"));
 	}
 
 //	@FindBy(className = "log_out_opt")
 	private final By logoutBtn=
 			By.className("log_out_opt");
-
 //	@FindBy(className = "new_logo")
 	private final By homePageLogo=
-			By.className("new_logo");
+			By.xpath("//div[@class='new_logo']");
 
 	
 	public boolean verifyAccountPage() {
@@ -31,6 +35,7 @@ public class AccountPage {
 	}
 
 	public void goToHomePage() {
-		driver.findElement(homePageLogo).click();
+		WaitUtils.waitForPageReady(driver, timeout);
+		WaitUtils.waitForClickable(driver, homePageLogo,timeout ).click();
 	}
 }

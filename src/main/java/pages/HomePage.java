@@ -28,7 +28,7 @@ public class HomePage {
 	public boolean verifyHomePage() {
 		WaitUtils.waitForPageReady(driver, timeout);
 		String currTitle = driver.getTitle();
-		String expectedTitle = ConfigReader.getHomePageTitle("site.homePage.title");
+		String expectedTitle = ConfigReader.getHomePageTitle();
 
 		boolean titleMatch = currTitle.equals(expectedTitle);
 		boolean logoPresent = isLogoDisplayed();

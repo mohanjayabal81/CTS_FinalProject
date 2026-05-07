@@ -52,8 +52,8 @@ public class ConfigReader {
     }
     
     //home page title
-    public static String getHomePageTitle(String homePageTitle) {
-    	return properties.getProperty(homePageTitle);
+    public static String getHomePageTitle() {
+    	return properties.getProperty("site.homePage.title");
     }
     
     public static String getExcelFilePath(String readOrWrite) {
