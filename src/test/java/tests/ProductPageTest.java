@@ -34,7 +34,7 @@ import utils.ExcelUtility;
 			
 	        String txt=pdp.checkProductItem();
 	        Assert.assertEquals(txt,"ADD TO CART");
-	    }
+	}
 	
 	@DataProvider(name = "pincodeData")
 	public String[][] getData() throws IOException {

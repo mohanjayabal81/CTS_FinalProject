@@ -20,7 +20,6 @@ public class DriverFactory {
             ChromeOptions options = new ChromeOptions();
 
             
-            
             options.setPageLoadStrategy(PageLoadStrategy.EAGER);
 			options.addArguments("--disable-animations");
 			options.addArguments("--disable-gpu");
