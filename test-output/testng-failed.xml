@@ -8,30 +8,13 @@
   <test thread-count="5" name="Test(failed)">
     <parameter name="browser" value="chrome"/>
     <classes>
-<<<<<<< HEAD
-      <class name="tests.HomePageTest">
-        <methods>
-          <include name="setUp"/>
-          <include name="tearDown"/>
-          <include name="basic_setup"/>
-          <include name="verifySearchFunctionality"/>
-        </methods>
-      </class> <!-- tests.HomePageTest -->
       <class name="tests.ProductListPageTest">
         <methods>
           <include name="setUp"/>
           <include name="tearDown"/>
           <include name="setup"/>
+          <include name="verifyMaterialFilterWorks"/>
           <include name="verifyCategoryFilterWorks"/>
-        </methods>
-      </class> <!-- tests.ProductListPageTest -->
-=======
-      <class name="tests.ProductListPageTest">
-        <methods>
-          <include name="setUp"/>
-          <include name="tearDown"/>
-          <include name="setup"/>
-          <include name="verifyPriceFilterWorks"/>
         </methods>
       </class> <!-- tests.ProductListPageTest -->
       <class name="tests.ProductPageTest">
@@ -43,7 +26,6 @@
           <include name="verifyWishlistPage"/>
         </methods>
       </class> <!-- tests.ProductPageTest -->
->>>>>>> 4b0f5e528e6fd76d629cbb7048cdf36c014c7e7e
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [NilKamal Testing] -->
