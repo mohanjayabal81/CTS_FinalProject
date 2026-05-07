@@ -67,9 +67,9 @@ public class ProductListPageTest extends BaseTest {
 //        Assert.assertEquals(, null);
 
 		String filter_list = productListPage.getFilterList();
-		System.out.println(filter_list);
+//		System.out.println(filter_list);
 		boolean f = filter_list.contains(ConfigReader.getCategory());
-		System.out.println(f);
+//		System.out.println(f);
         Assert.assertTrue(f,"Category filter did not show products");
     }
 

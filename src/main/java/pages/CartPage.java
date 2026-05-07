@@ -19,14 +19,26 @@ public class CartPage {
     private WebDriver driver;
     private int timeout;
 
-    private By cartCount = By.xpath("//span[contains(@class, 'cart_count')]");
-    private By wishlistCount=By.xpath("//span[contains(@class, 'iWishCount')]");
-    private By cartIcon = By.xpath("//div[@class='cart_container hi']");
+    private final By cartCount =
+    		By.xpath("//span[contains(@class, 'cart_count')]");
+    
+    private final  By wishlistCount=
+    		By.xpath("//span[contains(@class, 'iWishCount')]");
+    
+    private final By cartIcon = 
+    		By.xpath("//div[@class='cart_container hi']");
 
-    private By checkouttxt = By.xpath("//span[@class='shipping__title']");
-    private By cartItemList=By.xpath("//ul[@class='cart_items js-cart_items clearfix']/li/div[2]/div/strong/span");
-    private By checkoutButton=By.xpath("//input[@value='Checkout']");
-    private By cartactualPrice=By.xpath("//div[@class='mySideCartBtn']/ul/li/span/span");
+    private final By checkouttxt = 
+    		By.xpath("//span[@class='shipping__title']");
+    
+    private final By cartItemList=
+    		By.xpath("//ul[@class='cart_items js-cart_items clearfix']/li/div[2]/div/strong/span");
+    
+    private final By checkoutButton=
+    		By.xpath("//input[@value='Checkout']");
+    
+    private final By cartactualPrice=
+    		By.xpath("//div[@class='mySideCartBtn']/ul/li/span/span");
 
 
     public CartPage(WebDriver driver) {
@@ -78,8 +90,8 @@ public class CartPage {
     }
     
     private static double cleanPrice(String price) {
-        price = price.replace(",", "");       // remove commas
-        price = price.replaceAll("[^0-9.]", ""); // keep only digits + decimal
+        price = price.replace(",", "");       
+        price = price.replaceAll("[^0-9.]", ""); 
         return Double.parseDouble(price);
     }
     

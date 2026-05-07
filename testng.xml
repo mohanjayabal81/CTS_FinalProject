@@ -3,6 +3,7 @@
 
 	<listeners>
 		<listener class-name="listeners.TestListener" />
+		<listener class-name="listeners.ExtentReportManager" />
 	</listeners>
 	<test thread-count="5" name="Test">
 

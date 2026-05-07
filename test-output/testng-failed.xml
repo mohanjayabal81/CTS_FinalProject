@@ -3,10 +3,12 @@
 <suite name="Failed suite [NilKamal Testing]">
   <listeners>
     <listener class-name="listeners.TestListener"/>
+    <listener class-name="listeners.ExtentReportManager"/>
   </listeners>
   <test thread-count="5" name="Test(failed)">
     <parameter name="browser" value="chrome"/>
     <classes>
+<<<<<<< HEAD
       <class name="tests.HomePageTest">
         <methods>
           <include name="setUp"/>
@@ -23,6 +25,25 @@
           <include name="verifyCategoryFilterWorks"/>
         </methods>
       </class> <!-- tests.ProductListPageTest -->
+=======
+      <class name="tests.ProductListPageTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+          <include name="verifyPriceFilterWorks"/>
+        </methods>
+      </class> <!-- tests.ProductListPageTest -->
+      <class name="tests.ProductPageTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="verifyWishlistCnt"/>
+          <include name="setup"/>
+          <include name="verifyWishlistPage"/>
+        </methods>
+      </class> <!-- tests.ProductPageTest -->
+>>>>>>> 4b0f5e528e6fd76d629cbb7048cdf36c014c7e7e
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [NilKamal Testing] -->

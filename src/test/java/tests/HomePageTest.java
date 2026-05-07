@@ -18,21 +18,24 @@ public class HomePageTest extends BaseTest {
 		String url = ConfigReader.getBaseURL("site.homePage.url");
 		driver.get(url);
 	}
-
+	
+ 
+ 
 	    @Test(priority = 1)
 	    public void verifyHomePageLogo() {
-//	    	homePage = new HomePage(driver);
+	    	homePage = new HomePage(driver);
 	        boolean homePageVerified = homePage.verifyHomePage();
 	        Assert.assertTrue(homePageVerified , "Home page logo is not displayed!");
 	    }
-
-	    @Test(priority = 3)
+ 
+	    @Test(priority = 2)
 	    public void verifySearchFunctionality() {
-	        String searchItem = "Study Chair";
+	        String searchItem = ConfigReader.getSearchData();
+	        System.out.println(searchItem);
 	        homePage.searchForProduct(searchItem);
 	        Assert.assertTrue(driver.getTitle().contains(searchItem),"Search result page title does not contain the search term.");
 	    }
-
+ 
 //	    @Test(priority = 3)
 //	    public void verifyLoginNavigation() {
 //	        homePage.clickLoginIcon();
