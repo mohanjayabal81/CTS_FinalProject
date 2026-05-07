@@ -8,9 +8,19 @@
           <include name="LoginPageVerification"/>
           <include name="setUp"/>
           <include name="tearDown"/>
+<<<<<<< HEAD
           <include name="basic_setup"/>
           <include name="verifyLoginNavigation"/>
           <include name="login"/>
+=======
+          <include name="setup"/>
+          <include name="verifySortBy"/>
+          <include name="verifyProductList"/>
+          <include name="navigatesToProductPage"/>
+          <include name="verifyMaterialFilterWorks"/>
+          <include name="verifyPriceFilterWorks"/>
+          <include name="verifyCategoryFilterWorks"/>
+>>>>>>> b5cd4ed186810598b7acd4c46bdb73b74b5de210
         </methods>
       </class> <!-- tests.LoginPageTest -->
     </classes>

@@ -3,6 +3,7 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
+<<<<<<< HEAD
       <class name="tests.LoginPageTest">
         <methods>
           <include name="LoginPageVerification"/>
@@ -13,6 +14,25 @@
           <include name="login"/>
         </methods>
       </class> <!-- tests.LoginPageTest -->
+=======
+      <class name="tests.ProductPageTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="verifyWishlistCnt"/>
+          <include name="setup"/>
+          <include name="verifyWishlistPage"/>
+        </methods>
+      </class> <!-- tests.ProductPageTest -->
+      <class name="tests.CheckoutPageTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="testCheckoutFlow" invocation-numbers="4"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- tests.CheckoutPageTest -->
+>>>>>>> b5cd4ed186810598b7acd4c46bdb73b74b5de210
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

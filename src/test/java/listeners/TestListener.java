@@ -27,6 +27,7 @@ public class TestListener implements ITestListener {
     private void write(String testName, String status) {
         try {
             ex.write(testName, status);
+            
         } catch (IOException e) {
             e.printStackTrace();
         }
@@ -34,8 +35,15 @@ public class TestListener implements ITestListener {
 
     @Override
     public void onTestSuccess(ITestResult result) {
-        System.out.println("test pass:- " + result.getName());
-        write(result.getName(), "PASS");
+    	String email = (String)result.getAttribute("email");
+        if(email != null ) {
+        	System.out.println("test pass:- " + result.getName()+ " with email " + email);
+        	write(result.getName()+ "with email " + email , "PASS");
+        }
+        else {
+        	System.out.println("test pass:- " + result.getName());
+        	write(result.getName() , "PASS");
+        }
     }
 
     @Override
@@ -46,18 +54,28 @@ public class TestListener implements ITestListener {
     
     @Override
     public void onTestFailure(ITestResult result) {
-        System.out.println("test fail:- " + result.getName());
+//        System.out.println("test fail:- " + result.getName());
     	Object testClass = result.getInstance();
         WebDriver driver = ((BaseTest) testClass).getDriver();
 
 
             if (driver != null) {
                 ScreenshotUtils.takeScreenshot(driver, result.getName());
-                System.out.println("Screenshot captured for failed test: ");
+                System.out.println("Screenshot captured for failed test");
             } else {
                 System.out.println("Driver is null. Screenshot not captured.");
+                return;
             }
-        write(result.getName(), "FAIL");
+            String email = (String)result.getAttribute("email");
+            if(email != null ) {
+            	System.out.println("test fail:- " + result.getName()+ " with email " + email);
+            	write(result.getName()+ "with email " + email , "FAIL");
+            }
+            else {
+            	System.out.println("test fail:- " + result.getName());
+            	write(result.getName() , "FAIL");
+            }
+//        write(result.getName(), "FAIL");
     }
     
 

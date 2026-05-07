@@ -87,5 +87,4 @@ public class ConfigReader {
 	public static String getProductPageUrl() {
 		return properties.getProperty("site.productPage.url");
 	}
-    
 }
