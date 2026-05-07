@@ -18,7 +18,6 @@ public class CheckoutPage {
     private By emailField = By.id("email");
     private By pincodeField = By.name("postalCode");
     private By phoneField = By.xpath("//input[@name='phone']");
-    private By appliedPromo = By.id("reduction-tags");
 
     @FindBy(name = "countryCode")
     private WebElement countryDropdown;
@@ -182,7 +181,7 @@ public class CheckoutPage {
 
                 System.out.println("Phone: " + ph + " | value=" + value + " | status=" + invalid);
 
-                if (!value.equals(ph)) continue;
+                if (!value.contains(ph.substring(5))) continue;
 
                 if (invalid == null || invalid.equals("false")) {
                     System.out.println("Phone valid: " + ph);

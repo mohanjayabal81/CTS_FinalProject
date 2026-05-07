@@ -3,16 +3,21 @@
 
 	<listeners>
 		<listener class-name="listeners.TestListener" />
+		<listener class-name="listeners.ExtentReportManager" />
 	</listeners>
 	<test thread-count="5" name="Test">
 		<parameter name="browser" value="chrome" />
 		<classes>
-			<!-- <class name = "tests.LoginPageTest"/> --><class name = "tests.HomePageTest"/>
-			
+
+
+			<class name="tests.HomePageTest"/>
+
+			<class name = "tests.LoginPageTest"/>
 			<class name="tests.ProductListPageTest"/>
 			<class name="tests.ProductPageTest"/>
-			<!--<class name="tests.CheckoutPageTest"/>
-			<class name="tests.CartPageTest"/> -->
+			<class name="tests.CartPageTest"/> 
+			<class name="tests.CheckoutPageTest"/>
+
 
 		</classes>
 	</test> <!-- Test -->

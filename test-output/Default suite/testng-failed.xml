@@ -7,9 +7,17 @@
         <methods>
           <include name="setUp"/>
           <include name="tearDown"/>
+<<<<<<< HEAD
           <include name="basic_setup"/>
           <include name="verifySearchFunctionality"/>
           <include name="verifyHomePageLogo"/>
+=======
+          <include name="setup"/>
+          <include name="verifySortBy"/>
+          <include name="verifyMaterialFilterWorks"/>
+          <include name="verifyCategoryFilterWorks"/>
+          <include name="verifyPriceFilterWorks"/>
+>>>>>>> 4b0f5e528e6fd76d629cbb7048cdf36c014c7e7e
         </methods>
       </class> <!-- tests.HomePageTest -->
     </classes>

@@ -41,18 +41,20 @@ public class TestListener implements ITestListener {
 
     @Override
     public void onTestSkipped(ITestResult result) {
+    	System.out.println("test skipped:- " + result.getName());
     	write(result.getName() , "SKIP");
     }
     
     @Override
     public void onTestFailure(ITestResult result) {
+        System.out.println("test fail:- " + result.getName());
     	Object testClass = result.getInstance();
         WebDriver driver = ((BaseTest) testClass).getDriver();
 
 
             if (driver != null) {
                 ScreenshotUtils.takeScreenshot(driver, result.getName());
-                System.out.println("Screenshot captured for failed test: " + result.getName());
+                System.out.println("Screenshot captured for failed test: ");
             } else {
                 System.out.println("Driver is null. Screenshot not captured.");
             }

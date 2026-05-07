@@ -33,7 +33,8 @@ public class HomePageTest extends BaseTest {
  
 	    @Test(priority = 2)
 	    public void verifySearchFunctionality() {
-	        String searchItem = "Study Chair";
+	        String searchItem = ConfigReader.getSearchData();
+	        System.out.println(searchItem);
 	        homePage.searchForProduct(searchItem);
 	        Assert.assertTrue(driver.getTitle().contains(searchItem),"Search result page title does not contain the search term.");
 	    }

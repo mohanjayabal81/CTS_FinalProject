@@ -5,18 +5,14 @@ import java.time.Duration;
 import org.openqa.selenium.WebDriver;
 import org.testng.annotations.AfterSuite;
 import org.testng.annotations.BeforeSuite;
-import org.testng.annotations.Listeners;
 
-import config.ConfigReader; 
-
-
-//@Listeners(listeners.TestListerner.class)
-
-//@Listeners(listeners.TestListener.class)
+import config.ConfigReader;
 
 public class BaseTest extends BasePage {
     
+
     protected static WebDriver driver;
+
 
 //    @Parameters({"browser"})
     @BeforeSuite
@@ -35,8 +31,8 @@ public class BaseTest extends BasePage {
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(timeout));
         driver.manage().timeouts().pageLoadTimeout(Duration.ofSeconds(timeout));
         driver.manage().window().maximize();
-//        driver.get("https://www.nilkamalfurniture.com/");
         
+
     }
     
     public WebDriver getDriver(){
@@ -44,10 +40,12 @@ public class BaseTest extends BasePage {
     }
 
 
+
     @AfterSuite
     public void tearDown() {
+    	System.out.println("Quitting the browser");
         if (driver != null) {
-            driver.quit();
+            driver.quit(); 
         }
     }
     

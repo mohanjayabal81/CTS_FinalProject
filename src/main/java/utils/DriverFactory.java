@@ -23,10 +23,8 @@ public class DriverFactory {
 
 //            options.addArguments("--remote-allow-origins=*");
 //            options.addArguments("--incognito");
-            
-//            options.setPageLoadStrategy(PageLoadStrategy.EAGER);
-//            options.addArguments("--disable-dev-shm-usage");
-//            options.addArguments("--no-sandbox");
+
+            options.setPageLoadStrategy(PageLoadStrategy.EAGER);
 			options.addArguments("--disable-animations");
 			options.addArguments("--disable-gpu");
 			options.addArguments("--disable-infobars");
@@ -57,6 +55,8 @@ public class DriverFactory {
 //            options.addArguments("user-agent=" + userAgent);
 //
             driver = new ChromeDriver(options);
+
+
 
         } else if (browserName.equalsIgnoreCase("edge")) {
 
