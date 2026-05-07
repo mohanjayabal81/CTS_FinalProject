@@ -30,7 +30,7 @@ public class ConfigReader {
     }
     
     //base url
-    public static String getBaseURL(String baseURL) {
+    public static String getBaseURL() {
     	return properties.getProperty("site.homePage.url");
     	
     }
@@ -52,8 +52,8 @@ public class ConfigReader {
     }
     
     //home page title
-    public static String getHomePageTitle(String homePageTitle) {
-    	return properties.getProperty(homePageTitle);
+    public static String getHomePageTitle() {
+    	return properties.getProperty("site.homePage.title");
     }
     
     public static String getExcelFilePath(String readOrWrite) {
@@ -78,5 +78,13 @@ public class ConfigReader {
     public static String getMaterial() {
     	return properties.getProperty("site.productListPage.material");
     }
-    
+
+	public static String getSearchData() {
+		
+		return properties.getProperty("site.homePage.searItem");
+	}
+
+	public static String getProductPageUrl() {
+		return properties.getProperty("site.productPage.url");
+	}
 }

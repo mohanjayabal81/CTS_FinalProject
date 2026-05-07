@@ -1,20 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="Failed suite [NilKamal Testing]">
-  <listeners>
-    <listener class-name="listeners.TestListener"/>
-  </listeners>
-  <test thread-count="5" name="Test(failed)">
-    <parameter name="browser" value="chrome"/>
+<suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="tests.ProductListPageTest">
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+      <class name="tests.LoginPageTest">
+        <methods>
+          <include name="LoginPageVerification"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="basic_setup"/>
+          <include name="verifyLoginNavigation"/>
+          <include name="login"/>
+        </methods>
+      </class> <!-- tests.LoginPageTest -->
+=======
+>>>>>>> f78df99019b51d0340ae3611931d63c2e3e3d777
+      <class name="tests.ProductPageTest">
         <methods>
           <include name="setUp"/>
           <include name="tearDown"/>
+          <include name="verifyWishlistCnt"/>
           <include name="setup"/>
-          <include name="verifyCategoryFilterWorks"/>
+          <include name="verifyWishlistPage"/>
         </methods>
-      </class> <!-- tests.ProductListPageTest -->
+      </class> <!-- tests.ProductPageTest -->
+<<<<<<< HEAD
+=======
+      <class name="tests.CheckoutPageTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="testCheckoutFlow" invocation-numbers="4"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- tests.CheckoutPageTest -->
+>>>>>>> b5cd4ed186810598b7acd4c46bdb73b74b5de210
+>>>>>>> f78df99019b51d0340ae3611931d63c2e3e3d777
     </classes>
-  </test> <!-- Test(failed) -->
-</suite> <!-- Failed suite [NilKamal Testing] -->
+  </test> <!-- Default test(failed) -->
+</suite> <!-- Failed suite [Default suite] -->

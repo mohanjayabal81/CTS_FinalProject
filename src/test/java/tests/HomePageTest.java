@@ -8,6 +8,8 @@ import base.BaseTest;
 import config.ConfigReader;
 import pages.HomePage;
 
+
+@Test(groups="search")
 public class HomePageTest extends BaseTest {
 	
 	private HomePage homePage;
@@ -15,7 +17,7 @@ public class HomePageTest extends BaseTest {
 	@BeforeClass
 	public void basic_setup() {
 		homePage = new HomePage(driver);
-		String url = ConfigReader.getBaseURL("site.homePage.url");
+		String url = ConfigReader.getBaseURL();
 		driver.get(url);
 	}
 	
@@ -30,14 +32,22 @@ public class HomePageTest extends BaseTest {
  
 	    @Test(priority = 2)
 	    public void verifySearchFunctionality() {
-	        String searchItem = "Study Chair";
+	    
+	        String searchItem = ConfigReader.getSearchData();
+
 	        homePage.searchForProduct(searchItem);
 	        Assert.assertTrue(driver.getTitle().contains(searchItem),"Search result page title does not contain the search term.");
+
+//		Assert.assertTrue(
+//		    driver.getTitle().toLowerCase().contains(searchItem.toLowerCase()),
+//		    "Search result page title does not contain the search term."
+//		);
+	
+
+	    	    
+	  
+
 	    }
  
-//	    @Test(priority = 3)
-//	    public void verifyLoginNavigation() {
-//	        homePage.clickLoginIcon();
-//	        
-//	    }
+	    
 }
