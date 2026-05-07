@@ -27,6 +27,7 @@ public class TestListener implements ITestListener {
     private void write(String testName, String status) {
         try {
             ex.write(testName, status);
+            
         } catch (IOException e) {
             e.printStackTrace();
         }

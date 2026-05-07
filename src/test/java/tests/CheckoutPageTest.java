@@ -7,17 +7,36 @@ import org.testng.annotations.DataProvider;
 import org.testng.annotations.Test;
 
 import base.BaseTest;
+import config.ConfigReader;
+import pages.CartPage;
 import pages.CheckoutPage;
+import pages.ProductPage;
 import utils.ExcelUtility;
 
 public class CheckoutPageTest extends BaseTest {
 
     private CheckoutPage checkoutPage;
-
+    private ProductPage productPage;
+    private CartPage cartPage;
     @BeforeClass
-    public void setup() {
-        checkoutPage = new CheckoutPage(driver);
-        //driver.get("https://www.nilkamalfurniture.com/checkouts/cn/hWNBcZVTfdDA1mPDrDT9Kt8c/en-in?_r=AQABxVwq793YjgtUiH8-cNqNDsBPQVs-1FbkMWPe3tESu3M");
+    public void basic_setup(){
+        String url = driver.getCurrentUrl();
+        if(!url.contains("checkouts")) {
+        	for (int i = 0; i < 1; i++) {
+        	    try {
+        	        driver.get(ConfigReader.getProductPageUrl());
+        	        break;
+        	    } catch (Exception e) {
+        	        driver.navigate().refresh();
+        	    }
+        	}
+//        	driver.get(ConfigReader.getProductPageUrl());
+        	productPage = new ProductPage(driver);
+        	cartPage = new CartPage(driver);
+        	productPage.addItemToCart();
+        	cartPage.proceedToCheckout();
+        }
+       checkoutPage = new CheckoutPage(driver);
     }
 
     @DataProvider(name = "checkoutData")

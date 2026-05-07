@@ -78,5 +78,7 @@ public class ConfigReader {
     public static String getMaterial() {
     	return properties.getProperty("site.productListPage.material");
     }
-    
+    public static String getProductPageUrl() {
+    	return properties.getProperty("site.productPage.url");
+    }
 }

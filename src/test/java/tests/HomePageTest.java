@@ -15,8 +15,11 @@ public class HomePageTest extends BaseTest {
 	@BeforeClass
 	public void basic_setup() {
 		homePage = new HomePage(driver);
+		String currUrl = driver.getCurrentUrl();
 		String url = ConfigReader.getBaseURL("site.homePage.url");
-		driver.get(url);
+		if(!currUrl.equals("https://www.nilkamalfurniture.com/")) {
+			driver.get(url);
+		}
 	}
 	
  

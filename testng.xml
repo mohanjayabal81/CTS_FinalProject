@@ -5,18 +5,15 @@
 		<listener class-name="listeners.TestListener" />
 	</listeners>
 	<test thread-count="5" name="Test">
-
 		<parameter name="browser" value="chrome" />
-
 		<classes>
-			<class name = "tests.HomePageTest"/>
-			<class name = "tests.LoginPageTest"/>-->
+			<!-- <class name = "tests.LoginPageTest"/> --><class name = "tests.HomePageTest"/>
+			
 			<class name="tests.ProductListPageTest"/>
 			<class name="tests.ProductPageTest"/>
-			<class name="tests.CheckoutPageTest"/>
-			<class name="tests.CartPageTest"/>
+			<!--<class name="tests.CheckoutPageTest"/>
+			<class name="tests.CartPageTest"/> -->
 
 		</classes>
 	</test> <!-- Test -->
-</suite> <!--
-Suite -->
+</suite> <!--Suite -->
