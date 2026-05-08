@@ -7,10 +7,7 @@ import org.testng.annotations.DataProvider;
 import org.testng.annotations.Test;
 
 import base.BaseTest;
-import config.ConfigReader;
-import pages.CartPage;
 import pages.CheckoutPage;
-import pages.ProductPage;
 import utils.ExcelUtility;
 
 public class CheckoutPageTest extends BaseTest {
