@@ -38,14 +38,6 @@ public class HomePageTest extends BaseTest {
 	        homePage.searchForProduct(searchItem);
 	        Assert.assertTrue(driver.getTitle().contains(searchItem),"Search result page title does not contain the search term.");
 
-//		Assert.assertTrue(
-//		    driver.getTitle().toLowerCase().contains(searchItem.toLowerCase()),
-//		    "Search result page title does not contain the search term."
-//		);
-	
-
-	    	    
-	  
 
 	    }
  

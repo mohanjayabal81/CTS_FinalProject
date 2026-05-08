@@ -19,8 +19,6 @@ public class ProductListPageTest extends BaseTest {
 	@BeforeClass
 	public void setup() {
 
-//		Assert.assertNotNull(driver, "Driver is NULL in ProductListPageTest!");
-//
 		String currentUrl = driver.getCurrentUrl();
 
 
@@ -89,54 +87,31 @@ public class ProductListPageTest extends BaseTest {
 //     Sorting Smoke Test
 	@Test(priority = 4)
 	public void verifySortBy() {
+		productListPage = new ProductListPage(driver);
 
 		productListPage.sortByHighToLow();
 		productListPage.printFirstThreeProducts();
 
 		Assert.assertTrue(driver.getCurrentUrl().contains("sort_by"), "Sort action caused unexpected page state");
 	}
-
+	
+	
 	// ---------------- TEST CASE 5 ----------------
-	// End-to-End Filter + Sort Flow (Optional)
-//    @Test(priority = 5)
-//    public void verifyCompleteFilterAndSortFlow() {
-//
-//        productListPage.filterByPrice("0", "25000");
-//        productListPage.selectCategory("Storage Cabinets");
-//        productListPage.selectMaterial("Engineered Wood");
-//        productListPage.sortByLowToHigh();
-//
-//        productListPage.printFirstThreeProducts();
-//
-//        Assert.assertTrue(
-//                driver.getCurrentUrl().contains("bookshelves"),
-//                "Complete flow failed due to navigation issue"
-//        );
-//    }
-
-	@Test(priority = 5, groups = "clickon")
+	@Test(priority = 5, groups = "clickOnProduct")
 	public void navigatesToProductPage() {
-
-//		    if(!url.contains("checkouts")) {
-		String url = null;
-		for (int i = 0; i < 1; i++) {
+		
+		productListPage = new ProductListPage(driver);
+		
 			try {
-				if (i == 0) {
-					productListPage.clickOnFirstProductAndWait();
-				} else {
-					driver.get(url);
-				}
-				url = driver.getCurrentUrl();
-				break;
+				productListPage.clickOnFirstProductAndWait();
 			} catch (Exception e) {
 				driver.navigate().refresh();
 			}
-		}
-//		    }
-//		    Assert.assertTrue(
-//		            driver.getCurrentUrl().contains("/products/"),
-//		            "User was not navigated to product detail page"
-//		    );
+
+		    Assert.assertTrue(
+		            driver.getCurrentUrl().contains("/products/"),
+		            "User was not navigated to product detail page"
+		    );
 
 	}
 

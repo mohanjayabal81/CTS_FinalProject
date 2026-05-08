@@ -5,21 +5,19 @@
 		<listener class-name="listeners.TestListener" />
 		<listener class-name="listeners.ExtentReportManager" />
 	</listeners>
+	
+	<!--=========== Filter Scenario ============-->
 
 	<!--<test thread-count="5" name="Filter Test">
 
-
 		<parameter name="browser" value="chrome" />
 
-		
-		
 		<groups>
             <run>
                 <include name="search"/>
                 <include name="filter"/>
             </run>
         </groups>
-
 
 		<classes>
 
@@ -29,9 +27,11 @@
 
 		</classes>
 
-	</test>
+	</test>-->
 	
-	<test name="Login Test">
+	<!--=========== login Scenario ============-->
+	
+	<!--<test name="Login Test">
 		<groups>
             <run>
                 <include name="login"/>
@@ -45,11 +45,14 @@
         </classes>
     </test>-->
     
-    	<test name="checkout Test">
+    
+    <!--=========== Pincode Scenario ============-->
+    
+    <test name="Pincode Test">
 		<groups>
             <run>
                 <include name="search"/>
-                <include name="clickon"/>
+                <include name="clickOnProduct"/>
                 <include name="pincode"/>
             </run>
         </groups>
@@ -61,5 +64,7 @@
 			<class name="tests.ProductPageTest"/>
         </classes>
     </test>
+    
+    
 </suite>
 

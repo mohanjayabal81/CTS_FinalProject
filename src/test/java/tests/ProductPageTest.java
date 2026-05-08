@@ -19,8 +19,6 @@ import utils.ExcelUtility;
 		@BeforeClass
 		public void setup()  {
 			
-//			driver.get("https://www.nilkamalfurniture.com/collections/best-sellers/products/nilkamal-willy-3-door-wardrobe-with-mirror-new-wenge");
-			
 			String currentUrl = driver.getCurrentUrl();
 			
 			if (!currentUrl.contains("/products")) {
