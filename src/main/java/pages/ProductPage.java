@@ -40,7 +40,7 @@ public class ProductPage {
 
     public ProductPage(WebDriver driver) {
         this.driver = driver;
-        this.timeout = Integer.parseInt(ConfigReader.getTimeout("timeout"));
+        this.timeout = Integer.parseInt(ConfigReader.getTimeout());
     }
     
     

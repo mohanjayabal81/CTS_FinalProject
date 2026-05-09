@@ -1,9 +1,6 @@
 package pages;
 
 
-
-
-
 import java.util.List;
 
 import org.openqa.selenium.By;
@@ -43,7 +40,7 @@ public class CartPage {
 
     public CartPage(WebDriver driver) {
         this.driver = driver;
-        this.timeout = Integer.parseInt(ConfigReader.getTimeout("timeout"));
+        this.timeout = Integer.parseInt(ConfigReader.getTimeout());
     }
 
 

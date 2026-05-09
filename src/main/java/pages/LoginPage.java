@@ -21,11 +21,11 @@ public class LoginPage {
 
 	public boolean verifyLoginPage() {
 		String currUrl = driver.getCurrentUrl();
-		String expectedUrl = ConfigReader.getLoginPageURL("site.loginPage.url");
+		String expectedUrl = ConfigReader.getLoginPageURL();
 		boolean urlMatch = currUrl.equals(expectedUrl);
 
 		String currTitle = driver.getTitle();
-		String expectedTitle = ConfigReader.getLoginPageTitle("site.loginPage.title");
+		String expectedTitle = ConfigReader.getLoginPageTitle();
 		boolean titleMatch = currTitle.equals(expectedTitle);
 
 		return (titleMatch && urlMatch);

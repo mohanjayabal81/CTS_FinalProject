@@ -12,6 +12,7 @@ import com.aventstack.extentreports.reporter.ExtentSparkReporter;
 import com.aventstack.extentreports.reporter.configuration.Theme;
 
 import base.BaseTest;
+import config.ConfigReader;
 import utils.ScreenshotUtils;
 
 public class ExtentReportManager implements ITestListener {
@@ -38,8 +39,8 @@ public class ExtentReportManager implements ITestListener {
 		extent.setSystemInfo("Tester Name", "Ashish Raj");
 		extent.setSystemInfo("Tester Name", "Rishab Kumar");
 		extent.setSystemInfo("Tester Name", "Gowtham Kumar Reddy");
-		extent.setSystemInfo("OS", "Windows10");
-		extent.setSystemInfo("Browser", "Chrome");
+		extent.setSystemInfo("OS", "Windows11");
+		extent.setSystemInfo("Browser", ConfigReader.getBrowserName());
 	}
 
 	public void onTestSuccess(ITestResult result) {

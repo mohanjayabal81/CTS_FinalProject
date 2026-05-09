@@ -25,8 +25,8 @@ public class ConfigReader {
     }
     
     //getting browser Name
-    public static String getBrowserName(String browser) {
-        return properties.getProperty(browser);
+    public static String getBrowserName() {
+        return properties.getProperty("browser");
     }
     
     //base url
@@ -36,19 +36,19 @@ public class ConfigReader {
     }
     
     //timeout
-    public static String getTimeout(String timeout) {
-    	return properties.getProperty(timeout);
+    public static String getTimeout() {
+    	return properties.getProperty("timeout");
     	
     }
     
     // login page URL
-    public static String getLoginPageURL(String loginPageUrl) {
-    	return properties.getProperty(loginPageUrl);
+    public static String getLoginPageURL() {
+    	return properties.getProperty("site.loginPage.url");
     }
     
     //login page title
-    public static String getLoginPageTitle(String loginPageTitle) {
-    	return properties.getProperty(loginPageTitle);
+    public static String getLoginPageTitle() {
+    	return properties.getProperty("site.loginPage.title");
     }
     
     //home page title
@@ -63,8 +63,8 @@ public class ConfigReader {
     		return properties.getProperty("excelWriteFilePath");
     }
     
-    public static String getFilterSorter(String filter){
-        return properties.getProperty(filter);
+    public static String getFilterSorter(){
+        return properties.getProperty("filter");
     }
     
     public static String getPrice() {

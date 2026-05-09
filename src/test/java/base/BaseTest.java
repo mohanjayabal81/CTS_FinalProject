@@ -29,7 +29,7 @@ public class BaseTest extends BasePage {
         // Initialize driver via BasePage logic
         driver = setupDriver(browserName); 
         
-        int timeout = Integer.parseInt(ConfigReader.getTimeout("timeout"));
+        int timeout = Integer.parseInt(ConfigReader.getTimeout());
         driver.manage().deleteAllCookies();
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(timeout));
         driver.manage().timeouts().pageLoadTimeout(Duration.ofSeconds(timeout));
