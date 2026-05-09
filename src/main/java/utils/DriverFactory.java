@@ -20,11 +20,8 @@ public class DriverFactory {
             ChromeOptions options = new ChromeOptions();
             options.setPageLoadStrategy(PageLoadStrategy.EAGER);
 			options.addArguments("--disable-animations");
-			options.addArguments("--disable-gpu");
-			options.addArguments("--disable-infobars");
+            options.addArguments("--disable-extensions");
 			options.addArguments("--disable-notifications");
-
-
             options.addArguments("--disable-blink-features=AutomationControlled");
 
 

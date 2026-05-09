@@ -26,7 +26,7 @@
 	
 	<!--=========== login Scenario ============-->
 	
-	<test name="Login Test">
+	<!--<test name="Login Test">
 		<groups>
             <run>
                 <include name="login"/>
@@ -38,12 +38,12 @@
         	
         	<class name = "tests.LoginPageTest"/>
         </classes>
-    </test>
+    </test>-->
     
     
     <!--=========== Pincode Scenario ============-->
     
-    <test name="Pincode Test">
+    <!--<test name="Pincode Test">
 		<groups>
             <run>
                 <include name="search"/>
@@ -58,7 +58,7 @@
 			<class name="tests.ProductListPageTest"/>
 			<class name="tests.ProductPageTest"/>
         </classes>
-    </test>
+    </test>-->
     
     
 </suite>

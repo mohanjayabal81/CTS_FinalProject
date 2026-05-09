@@ -19,15 +19,8 @@ public class BaseTest extends BasePage {
 //    @Parameters({"browser"})
     @BeforeTest(alwaysRun = true)
     public void setUp() {
-        
-        // Use static ConfigReader if XML parameter is missing
-//        if (browserName == null || browserName.isEmpty()) {
-//            browserName = ConfigReader.getBrowserName("browser");
-//        }
-        String browserName = "Chrome";
-//        		ConfigReader.getBrowserName("browser");
-        // Initialize driver via BasePage logic
-        driver = setupDriver(browserName); 
+
+        driver = setupDriver(ConfigReader.getBrowserName()); 
         
         int timeout = Integer.parseInt(ConfigReader.getTimeout());
         driver.manage().deleteAllCookies();
