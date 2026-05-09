@@ -70,7 +70,7 @@ public class WaitUtils {
 	// Waits for document + Ajax 
 	public static void waitForPageReady(WebDriver driver, int timeoutInSeconds) {
 
-		getWait(driver, timeoutInSeconds).until(d -> ((JavascriptExecutor) d).executeScript("return document.readyState").equals("complete"));
+		getWait(driver, timeoutInSeconds).until(d -> ((JavascriptExecutor) d).executeScript("return document.readyState").toString().equals("complete"));
 
 		try {
 			getWait(driver, timeoutInSeconds).until(d -> (Boolean) ((JavascriptExecutor) d)
@@ -78,6 +78,14 @@ public class WaitUtils {
 		} catch (TimeoutException ignored) {
 			// site may not expose jQuery reliably
 		}
+		
+//		
+//		    JavascriptExecutor js = (JavascriptExecutor) driver;
+//		    // 'complete' ka matlab hai DOM aur saare resources load ho chuke hain
+//		    if (js.executeScript("return document.readyState").toString().equals("complete")) {
+//		        System.out.println("Page loaded successfully!");
+//		    }
+		
 	}
 
 	// Waits until at least one price is rendered 

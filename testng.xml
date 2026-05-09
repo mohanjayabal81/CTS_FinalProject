@@ -8,30 +8,25 @@
 	
 	<!--=========== Filter Scenario ============-->
 
-	<!--<test thread-count="5" name="Filter Test">
+	<test thread-count="5" name="Filter Test">
 
 		<parameter name="browser" value="chrome" />
 
 		<groups>
             <run>
-                <include name="search"/>
                 <include name="filter"/>
             </run>
         </groups>
 
 		<classes>
-
-			<class name="tests.HomePageTest"/>
-
 			<class name="tests.ProductListPageTest"/>
-
 		</classes>
 
-	</test>-->
+	</test>
 	
 	<!--=========== login Scenario ============-->
 	
-	<!--<test name="Login Test">
+	<test name="Login Test">
 		<groups>
             <run>
                 <include name="login"/>
@@ -43,7 +38,7 @@
         	
         	<class name = "tests.LoginPageTest"/>
         </classes>
-    </test>-->
+    </test>
     
     
     <!--=========== Pincode Scenario ============-->

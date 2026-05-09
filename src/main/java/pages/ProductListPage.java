@@ -53,47 +53,7 @@ public class ProductListPage {
 
 	private final By CLICK_PRODUCT = By.xpath("//div[@class='new_product__image']/ancestor::a");
 
-	// ========= BASIC WAIT HELPERS =========
-//    private WebElement waitClickable(By locator) {
-//        return wait.until(ExpectedConditions.elementToBeClickable(locator));
-//    }
 
-//    private WebElement waitVisible(By locator) {
-//        return wait.until(ExpectedConditions.visibilityOfElementLocated(locator));
-//    }
-
-//    // ========= NILKAMAL‑SPECIFIC STABILIZATION =========
-//
-//    /** Waits for document + Ajax */
-//    private void waitForPageReady() {
-//        wait.until(d ->
-//                ((JavascriptExecutor) d)
-//                        .executeScript("return document.readyState")
-//                        .equals("complete")
-//        );
-//
-//        try {
-//            wait.until(d ->
-//                    (Boolean) ((JavascriptExecutor) d)
-//                            .executeScript("return window.jQuery ? jQuery.active === 0 : true"));
-//        } catch (TimeoutException ignored) {
-//            // site may not expose jQuery reliably
-//        }
-//    }
-//
-//    /** Waits until at least one price is rendered */
-//    private void waitForPrices() {
-//        wait.until(d -> {
-//            List<WebElement> prices = d.findElements(PRODUCT_PRICES);
-//            return prices.size() > 0 &&
-//                    prices.get(0).getText().trim().length() > 0;
-//        });
-//    }
-
-	/**
-	 * FINAL stabilization step. YES: Thread.sleep on purpose. NO: Removing this
-	 * will bring flakiness back.
-	 */
 	private void stabilizeGrid() {
 		WaitUtils.waitForPageReady(driver, TIMEOUT);
 		WaitUtils.waitForPrices(driver, PRODUCT_PRICES, TIMEOUT);
@@ -119,8 +79,10 @@ public class ProductListPage {
 			maxInput.clear();
 			maxInput.sendKeys(max);
 		}
-
+		
+		
 		WaitUtils.waitForClickable(driver, APPLY_PRICE_BUTTON, TIMEOUT).click();
+		
 		stabilizeGrid();
 
 	}
@@ -220,10 +182,8 @@ public class ProductListPage {
 
 	public void clickOnFirstProductAndWait() {
 
-		// Ensure products are present
 		wait.until(driver -> driver.findElements(CLICK_PRODUCT).size() > 0);
 
-		// Click first product
 		driver.findElements(CLICK_PRODUCT).get(0).click();
 	}
 

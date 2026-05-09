@@ -5,6 +5,24 @@
     <listener class-name="listeners.TestListener"/>
     <listener class-name="listeners.ExtentReportManager"/>
   </listeners>
+  <test thread-count="5" name="Filter Test(failed)">
+    <parameter name="browser" value="chrome"/>
+    <groups>
+      <run>
+        <include name="filter"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="tests.ProductListPageTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+          <include name="verifyPriceFilterWorks"/>
+        </methods>
+      </class> <!-- tests.ProductListPageTest -->
+    </classes>
+  </test> <!-- Filter Test(failed) -->
   <test thread-count="5" name="Pincode Test(failed)">
     <groups>
       <run>

@@ -25,17 +25,16 @@ public class ProductListPageTest extends BaseTest {
 		if (!currentUrl.contains(ConfigReader.getBaseURL())) {
 			String baseUrl = ConfigReader.getBaseURL();
 			driver.get(baseUrl);
-
+			
 		}
-
 		homePage = new HomePage(driver);
 		homePage.searchForProduct("bookshelves");
+		
 		productListPage = new ProductListPage(driver);
 	}
 
 
 	// ---------------- TEST CASE 1 ----------------
-	// Price Filter Smoke Test
 
 	@Test(priority = 0)
 	public void verifyProductList() {
@@ -49,42 +48,39 @@ public class ProductListPageTest extends BaseTest {
 
 		productListPage.filterByPrice("0", "20000");
 
-//        Assert.assertTrue(false);
 		Assert.assertTrue(productListPage.getFilterList().contains(ConfigReader.getPrice()),
 				"Price filter caused page navigation issue");
 
 	}
 
 	// ---------------- TEST CASE 2 ----------------
-	// Category Filter Smoke Test
+	
 	@Test(priority = 2)
 	public void verifyCategoryFilterWorks() {
 
 		productListPage.selectCategory("Storage Cabinets");
 
-//        Assert.assertEquals(, null);
 
 		String filter_list = productListPage.getFilterList();
-//		System.out.println(filter_list);
+
 		boolean f = filter_list.contains(ConfigReader.getCategory());
-//		System.out.println(f);
+
 		Assert.assertTrue(f, "Category filter did not show products");
 	}
 
 	// ---------------- TEST CASE 3 ----------------
-	// Material Filter Smoke Test
+
 	@Test(priority = 3)
 	public void verifyMaterialFilterWorks() {
 
 		productListPage.selectMaterial("Engineered Wood");
-//        productListPage.printFirstThreeProducts();
 
 		Assert.assertTrue(productListPage.getFilterList().contains(ConfigReader.getMaterial()),
 				"Material filter did not render prices");
 	}
 
 	// ---------------- TEST CASE 4 ----------------
-//     Sorting Smoke Test
+
 	@Test(priority = 4)
 	public void verifySortBy() {
 		productListPage = new ProductListPage(driver);
