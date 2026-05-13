@@ -18,6 +18,9 @@
           <include name="setUp"/>
           <include name="tearDown"/>
           <include name="setup"/>
+          <include name="verifySortBy"/>
+          <include name="verifyMaterialFilterWorks"/>
+          <include name="verifyCategoryFilterWorks"/>
           <include name="verifyPriceFilterWorks"/>
         </methods>
       </class> <!-- tests.ProductListPageTest -->

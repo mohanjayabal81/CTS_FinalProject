@@ -46,15 +46,10 @@ public class ProductPage {
     
 
     public String checkProductItem(){
-    	WaitUtils.waitForPageReady(driver, timeout);
         String txt=WaitUtils.waitForVisibility(driver, addToCartButton, timeout).getText();
         return txt;
     }
 
-//    public String checkPinCode(){
-//        String pin=driver.findElement(pincode).getText();
-//        return pin;
-//    }
 
     
     public void addItemToCart() {

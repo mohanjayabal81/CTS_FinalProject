@@ -26,7 +26,7 @@ public class HomePage {
 	private final By loginIcon = By.xpath("//ul[@class='menu right']/li/a");
 
 	public boolean verifyHomePage() {
-		WaitUtils.waitForPageReady(driver, timeout);
+		
 		String currTitle = driver.getTitle();
 		String expectedTitle = ConfigReader.getHomePageTitle();
 

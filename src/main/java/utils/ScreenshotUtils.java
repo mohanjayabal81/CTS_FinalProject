@@ -25,7 +25,7 @@ public class ScreenshotUtils {
 	
 	private static File getScreenshotDir() {
 		File dir = new File(SCREENSHOT_DIR);
-		if (dir.exists()) {
+		if (!dir.exists()) {
 			dir.mkdirs();
 		}
 
